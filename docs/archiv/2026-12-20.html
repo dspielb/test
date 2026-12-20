@@ -1,0 +1,454 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Nachrichten – 20.12.2026</title><style>:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --surface-alt: #f0f2f5;
+  --border: #dfe3e8;
+  --text: #14181d;
+  --text-muted: #5b6672;
+  --text-faint: #8a939e;
+  --accent: #a03c2f;
+  --accent-soft: #f5e7e4;
+  --shadow: 0 1px 2px rgba(16, 22, 28, 0.06), 0 4px 12px rgba(16, 22, 28, 0.04);
+  --radius: 10px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14171b;
+    --surface: #1c2026;
+    --surface-alt: #232830;
+    --border: #303740;
+    --text: #e8ebef;
+    --text-muted: #a3adb9;
+    --text-faint: #78828e;
+    --accent: #e8836f;
+    --accent-soft: #33231f;
+    --shadow: none;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.wrap {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 20px 72px;
+}
+
+/* --- Kopfbereich --- */
+
+header.page {
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+  margin-bottom: 28px;
+}
+
+header.page .wrap { padding-top: 34px; padding-bottom: 22px; }
+
+h1 {
+  margin: 0;
+  font-size: 1.9rem;
+  letter-spacing: -0.02em;
+}
+
+.dateline {
+  margin: 6px 0 0;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.meta {
+  margin: 14px 0 0;
+  color: var(--text-faint);
+  font-size: 0.82rem;
+}
+
+nav.categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+nav.categories a {
+  display: inline-block;
+  padding: 5px 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface-alt);
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+nav.categories a:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* --- Abschnitte --- */
+
+section { margin-bottom: 40px; scroll-margin-top: 16px; }
+
+h2 {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0 0 4px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--text);
+  font-size: 1.2rem;
+  letter-spacing: -0.01em;
+}
+
+h2 .count {
+  margin-left: auto;
+  color: var(--text-faint);
+  font-size: 0.78rem;
+  font-weight: 400;
+}
+
+.section-note {
+  margin: 8px 0 14px;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+/* --- Artikel --- */
+
+ol.stories {
+  list-style: none;
+  margin: 14px 0 0;
+  padding: 0;
+}
+
+li.story {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+li.story:last-child { border-bottom: none; }
+
+li.story h3 {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+li.story h3 a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+li.story h3 a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+p.summary {
+  margin: 6px 0 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.byline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  font-size: 0.78rem;
+  color: var(--text-faint);
+}
+
+.source {
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: var(--surface-alt);
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.also {
+  color: var(--text-faint);
+}
+
+.also a {
+  color: var(--text-faint);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.also a:hover { color: var(--accent); }
+
+/* --- Top-Themen --- */
+
+section.top {
+  padding: 20px 22px;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+section.top h2 {
+  border-bottom-color: var(--accent);
+  color: var(--accent);
+}
+
+section.top li.story { border-bottom-color: var(--border); }
+
+.badge {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* --- Fuß --- */
+
+footer.page {
+  margin-top: 48px;
+  padding-top: 22px;
+  border-top: 1px solid var(--border);
+  color: var(--text-faint);
+  font-size: 0.82rem;
+}
+
+footer.page h2 {
+  border: none;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  padding-bottom: 0;
+}
+
+ul.status {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+}
+
+ul.status li::before {
+  content: "●";
+  margin-right: 6px;
+  color: #3f9a52;
+}
+
+ul.status li.failed::before { color: #c2503f; }
+
+.empty {
+  margin: 14px 0;
+  padding: 16px;
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* --- Archiv --- */
+
+ul.archive {
+  list-style: none;
+  margin: 20px 0 0;
+  padding: 0;
+}
+
+ul.archive li {
+  padding: 11px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+ul.archive a {
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+ul.archive a:hover { color: var(--accent); }
+
+ul.archive .weekday {
+  margin-left: 8px;
+  color: var(--text-faint);
+  font-weight: 400;
+  font-size: 0.85rem;
+}
+
+a.back {
+  display: inline-block;
+  margin-top: 6px;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 560px) {
+  h1 { font-size: 1.5rem; }
+  .wrap { padding: 0 16px 48px; }
+}
+
+@media print {
+  body { background: #fff; }
+  nav.categories, footer.page { display: none; }
+  li.story { break-inside: avoid; }
+}
+</style></head><body>
+<header class="page"><div class="wrap"><h1>Nachrichtenüberblick</h1><p class="dateline">Sonntag, 20. Dezember 2026 · Stand 10:54 Uhr</p><p class="meta">134 Meldungen aus 21 Quellen · Zeitfenster 24 Stunden</p><nav class="categories"><a href="#agenturen">Agenturen</a><a href="#deutschland">Deutschland &amp; Welt</a><a href="#wirtschaft">Wirtschaft &amp; Finanzen</a><a href="#tech">Tech &amp; IT</a></nav></div></header>
+<main class="wrap">
+<section class="top" id="top-themen"><h2>Top-Themen</h2><p class="section-note">Meldungen, über die mehrere Quellen gleichzeitig berichten.</p><ol class="stories"><li class="story"><h3><a href="https://www.deutschlandfunk.de/afd-verbotsverfahren-oezdemir-gruene-appelliert-an-bund-und-laender-100.html" rel="noopener">Nach Bundesrat-Entscheidung - AfD-Verbotsverfahren: Özdemir (Grüne) appelliert an Bund und Länder</a></h3><p class="summary">Baden-Württembergs Ministerpräsident Özdemir hat Bund und Länder zu Kompromissbereitschaft aufgefordert, was ein Prüfverfahren für ein AfD-Verbot anbelangt. Der Grünen-Politiker sagte der &quot;Bild am Sonntag&quot;, die Länder hätten im Bundesrat ein klares Signal gesendet.</p><div class="byline"><span class="source">Deutschlandfunk</span><span class="badge">2 Quellen</span><time datetime="2026-12-20T10:36:52+01:00">10:36 Uhr</time><span class="also">auch bei <a href="https://www.sueddeutsche.de/politik/bundesregierung-liveblog-afd-verbot-verfahren-bundesrat-dobrindt-oezdemir-li.3587609" rel="noopener">Süddeutsche</a></span></div></li>
+<li class="story"><h3><a href="https://www.manager-magazin.de/unternehmen/mobilitaet/tesla-autobauer-plant-tausende-neue-mitarbeiter-fuer-werksausbau-in-gruenheide-a-7d215590-7e7c-4cd7-9556-1580347b335f#ref=rss" rel="noopener">Tesla: Autobauer plant Tausende neue Mitarbeiter für Werksausbau in Grünheide</a></h3><p class="summary">20.000 Pfähle und viele neue Beschäftigte: Der US-Elektroautobauer Tesla will in seiner „Gigafactory“ in Grünheide mit den Vorbereitungen zum Ausbau der Cybercab-Produktion beginnen. 2027 soll zudem ein „Meilenstein“ erreicht werden.</p><div class="byline"><span class="source">manager magazin</span><span class="badge">2 Quellen</span><time datetime="2026-12-20T10:25:00+01:00">10:25 Uhr</time><span class="also">auch bei <a href="https://www.handelsblatt.com/unternehmen/industrie/e-autos-tesla-braucht-tausende-neue-mitarbeiter-fuer-werksausbau/100279227.html" rel="noopener">Handelsblatt</a></span></div></li>
+<li class="story"><h3><a href="https://www.spiegel.de/wirtschaft/deutsche-bahn-verkehrsminister-bilger-will-ticketschranken-an-bahnhoefen-testen-a-d3c153ed-ca7e-4868-b13f-f8d07e5dd609#ref=rss" rel="noopener">Deutsche Bahn: Verkehrsminister Bilger will Ticketschranken an Bahnhöfen testen</a></h3><p class="summary">In Ländern wie Frankreich oder Großbritannien kommen Reisende im Fernverkehr nur mit einem gültigen Ticket auf den Bahnsteig. Der Bundesverkehrsminister will das nun auch in Deutschland probieren.</p><div class="byline"><span class="source">SPIEGEL Wirtschaft</span><span class="badge">2 Quellen</span><time datetime="2026-12-20T09:27:00+01:00">09:27 Uhr</time><span class="also">auch bei <a href="https://www.handelsblatt.com/politik/deutschland/bahn-bilger-will-ticketschranken-an-deutschen-bahnhoefen-testen/100279222.html" rel="noopener">Handelsblatt</a></span></div></li></ol></section>
+<section id="agenturen"><h2>Agenturen<span class="count">14 Meldungen</span></h2><ol class="stories"><li class="story"><h3><a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaGRxX0pXTEZPY1JYVjhfOGNKcjdSaHMyX2hVSUFUQjAzdnYyQlFHeWk3a0psTlFkRXlvZVE0Nkw3bHdKaGZZVFk1a0pCbE94amRFdDlwTlJfY0JsaUsxNGp0TzIxTzFsU0ZaTGUwM3FKTmo2Umh2aUI2R1BlemdCMDdvRzZyeTc3NmhNM3MzMFlJc1lCX2hXdjM1Y0NydGpLeWVleUN4RnpJaXdFUFNTSERjcEtwTVc3aUY1c09HWmRrcWtKT1A2dGcxQmVyVEM30gHWAUFVX3lxTE16VDVmRkhwZm9iU0xJbE9BcGt5UlRzMTcweFBVVHpFaXpWM0RQcV9odHVsNmZwZTNxaDdERlNwVHBtZVZrZlZ3eTlzY1FnZmZiamFSMC0ybHlFYWZlYWVpcEtkRWZ4YnhQMi05Z3VHMnJyYUwyTzh0V05RRnN6RWN0MGVXQlc5alhTYy1kUGJ4TjlBU21Qc0ZLd1BIZ1pMcjNKY1g0THZPczZ5VWhwM05fbzh3REdhTWlGVzJrbmVUX3NhYmd3SF9pYmlHU3Z4Zjd1aTFnMFE?oc=5" rel="noopener">Microsoft Speeds Up Post-Quantum Encryption Overhaul After NSA Warning On AI Threats - Deccan Chronicle</a></h3><p class="summary">Microsoft Speeds Up Post-Quantum Encryption Overhaul After NSA Warning On AI Threats Deccan Chronicle</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2026-12-20T10:21:43+01:00">10:21 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZm5vMEM2VXluX2xwWE5aUklHUGxsWDF3Vkp3SGN5bURDQVJXUEFpSTgxZWVTS1MwY1ZwSnJHQmhyd29VemJDUUhrazdsNmZ6cXVvNHNRaXZIVTdBNmpmcnRuV2RwWmtDVURGVUZtaGN4cGF3VFBVTDlIMVNXX1BuTkdsa29YbnZacWZxTGhJMlRnVWItcURGeWptYk5mNERGaTViMVl2SFlmVHQ1TW9YZ2NmaEJXLTEzbHlzZnpTRS1qdllpZFBLY0h6ZFJ1VWZIUXFrY2M1c2FCd9IB3wFBVV95cUxOanViSWg4dEVKa3BqWm85Zk9fQ293Q3N1WjZqaTAtQU8wV1J1MWpZQ2pSaTVkRTkxZlIzTjh6LVBpUFdWcnVGMlctTlNmejVHejhkVTlEQWE3ckRjTXFhbTF2QzB2dl9xYmZPY1NiNFpmVm40RU8xWWppQVhJdG5sRklwWkxFSVBGN2dPd0FzS3dlbWlXY2pFZ3NaVmd1dmpVb19MN193WWJLbDJ4NjZacER1NTdnaFJVZjZLTFJwcTNhbWV6eVRCcnhuaHVsV1RuUkNTRnd1a2hrUmE3NUZN?oc=5" rel="noopener">OpenAI Says Its Researchers Often Can&#x27;t Tell What Their AI Tools Decided, Even On Key Choices - Deccan Chronicle</a></h3><p class="summary">OpenAI Says Its Researchers Often Can&#x27;t Tell What Their AI Tools Decided, Even On Key Choices Deccan Chronicle</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2026-12-20T09:57:36+01:00">09:57 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5" rel="noopener">Netanyahu calls for toppling of Eisenkot&#x27;s government, as Tel Aviv protests again turn violent - Reuters</a></h3><p class="summary">Netanyahu calls for toppling of Eisenkot&#x27;s government, as Tel Aviv protests again turn violent Reuters</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2026-12-20T09:41:14+01:00">09:41 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxPc3JVOGlUdF9CYjUzS1B5WGlGMTBVdWtmTHVCeENuY2x1Q1lnSDlFbHNLejF5aHBCOVdFdm14Y0dxWlV3QkJVT3BrV0NDaWFlZ0kwMkZ1cEFjTHJWb3AzMF9JR1NraW5Wdjk4aVRMRGdpQ0t4RHVCRU1fVTZSVkdSYXR3?oc=5" rel="noopener">Putin’s spies behind deadly blast at European explosives factory days before Ukraine shipment, US intel reveals - The Sun</a></h3><p class="summary">Putin’s spies behind deadly blast at European explosives factory days before Ukraine shipment, US intel reveals The Sun</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2026-12-20T09:19:41+01:00">09:19 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTEVxVXFVd0FSdXRVdEo1dGctbXJ6dFpWUGtxY3FoTUUyNHlXTm03dFpSSlJuVUpodU9iV3ZTQWdYNmFORS1XelRaVC16Uy1wYk1lRWJFZk5NUk15THpSVmRDZzNKQjcxaFowSnB6MGcyLTc4X1g1RlZxTzVMMFR1Q3l1bVkwQS0yd1g5TDlzbFV0cnk1dUhoSVRZWnlmbW51WkVyVXo4QTdzVERmQ3JDcWlteFZ3d1hIWmVha3B1dzRXekZtRDd6cllZYnVZNHZIMk5BdVpfZlctVThyZm8tNmd0LXNRbnA2VFp0eGhlUllzM1RlM213?oc=5" rel="noopener">Teslawerk in Grünheide: Produktion von Robotaxis erfordert Tausende Mitarbeiter - Spiegel</a></h3><p class="summary">Teslawerk in Grünheide: Produktion von Robotaxis erfordert Tausende Mitarbeiter Spiegel</p><div class="byline"><span class="source">dpa</span><time datetime="2026-12-20T08:31:00+01:00">08:31 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYl9qSTE1VzloUVNvMnRzdEhGYzk1UldfYnI0WGUyaDNXSEczZUVEVjhyNEx0QUl5eVV2WVZQS0x1VkMtZ2N0dHppR3AzamlVT2pBbXJ2akVLUDBhbmFYSldxdTE4ckhOWlczYjQ1TjFMaWpOa0FBQ2hYZUNGYURaajVoSUtySEY0eExZRzZQV1J6LV9QLVZ0ak5ISGQyV245OHU4dzNCRU5RaGY0VE1XU2psZHpjVmFDbHhIcFRNRWs?oc=5" rel="noopener">Australien meldet Hackerangriff auf Innenministerium - Spiegel</a></h3><p class="summary">Australien meldet Hackerangriff auf Innenministerium Spiegel</p><div class="byline"><span class="source">AFP</span><time datetime="2026-12-20T08:09:00+01:00">08:09 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQaFRyeHVoQkRvSklZbmJnel9abzNfU1Z1alFnRmhzVG9FbFQyZzJhaWdselFoVUt5Wnp2N29pNTR0THhFWmYybmJTNHBGMEJQVk1Fb2p4WnZEeEM1UjNBQVo4ZjNpcV9qclo5a1pqdGV0TXo0WDN0NzFLOGg2bVBtX1NocTRmcGZMOGc4bWJlNWJtS3dkdl9qVGJtekVMQ0xPckE?oc=5" rel="noopener">Manchester United: Ein Klub von Welt als Aktie im freien Fall - Kurier</a></h3><p class="summary">Manchester United: Ein Klub von Welt als Aktie im freien Fall Kurier</p><div class="byline"><span class="source">Reuters (DE)</span><time datetime="2026-12-20T05:30:00+01:00">05:30 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxNT0NkemdWTDN2SGNZSzdvbUpuaTRIMjZQR3JrSTU1VWFmc0JiUExVQlZrTGFYNnZHVXllbUkwNnI4Sy1nQjZtbW10T0ZMeUZOMjJZRTZNVHd6cjR5WGZKUV9NZ2xUZEs5Um12cmxFNk9vdk9qRnBWc0JnbERRQkw3RDR0NWhza3k0bmZOdGxybDE?oc=5" rel="noopener">Grief and anger mount as death toll rises to 50 in India mine blast, Asia News - AsiaOne.com</a></h3><p class="summary">Grief and anger mount as death toll rises to 50 in India mine blast, Asia News AsiaOne.com</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2026-12-20T02:28:00+01:00">02:28 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5" rel="noopener">Yemen&#x27;s Houthis threaten Saudi ports after Ras Isa operation - Reuters</a></h3><p class="summary">Yemen&#x27;s Houthis threaten Saudi ports after Ras Isa operation Reuters</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2026-12-19T23:28:08+01:00">23:28 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UQUFwdXdlRHNfbmZUazEwZGZCOFd2czJWSUxfMzhaWVQ0TlJZTW95UGpuUmRLWHV1Wnh2S2MxOWNVOVdrbHkxZUtWZXl0QmNDcEE?oc=5" rel="noopener">Anthropic launches Claude desktop dictation and live translation betas, Reuters reports - Digg</a></h3><p class="summary">Anthropic launches Claude desktop dictation and live translation betas, Reuters reports Digg</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2026-12-19T18:57:29+01:00">18:57 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZNGlHT1BmUm9jOGVCb0Z2bV9Sd0hEZjkzbjRjaXk0UmFTeEhvaEcxV0F3SE9halhhRVoxQ2dxYl9xQ3dneWRiVGg4YUF6OWtWa2c?oc=5" rel="noopener">US jobless claims fall to 181,000, but cyberattacks cloud the drop, Reuters reports - Digg</a></h3><p class="summary">US jobless claims fall to 181,000, but cyberattacks cloud the drop, Reuters reports Digg</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2026-12-19T17:30:09+01:00">17:30 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5" rel="noopener">Trump administration moves to send Israel nearly $7 billion in arms, officials say - Reuters</a></h3><p class="summary">Trump administration moves to send Israel nearly $7 billion in arms, officials say Reuters</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2026-12-19T16:53:20+01:00">16:53 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxOTkZxaG04aEU1dkNSVEF0dVB4bzlVSEFzZ3BRZ045Rkw5a0RqcmhlT2RKRVpPZXAwSDB1S3FOa0hNS19ad3ZpTlI3Z2pDVFl2V2gxSTNDYVZoRjJEWHZ3RlNiRDRWWUUtaW5fLTdlX0xKVFZ5UlpIdnhjc05NbWFXeVdIZDAyVlJDSUllSTFYbzdDYy01Ym1rQVBzVVR6aG5kVTRZcXFaOUdrNDhUTnI0QWNPcEpjUEU?oc=5" rel="noopener">Four more bodies recovered off Lampedusa island after migrant shipwreck - Reuters</a></h3><p class="summary">Four more bodies recovered off Lampedusa island after migrant shipwreck Reuters</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2026-12-19T16:33:20+01:00">16:33 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcHlLUURzVGU1a3gyMG5tRDIzRmlkdGtPX1J3M1FHY1Y0Z3kzRmRkZzh4WkFnV3QtNE41S2RhRmVYSkozZGxUXzRfbGNERlNVOVlNY2szMDJKWGMtSThXQ240bm5zMnBZLWNUQ2lNYmtSeVhFcTU3N0JiMW00RHViQ18xQjAtckFlbENCWGE1UkVGdjFyd2ZlWldReFZJclVOTVpXOEJ5ckt6Q2ZCWFZPTXEyYTAwUFBRZ1F5VHN3UWF0WFJiUS1mcUgxY3lPYTRidG9oY3pfNlIwTU0?oc=5" rel="noopener">Gelsenkirchen: Gutachten wirft Sparkasse gravierende Sicherheitsmängel vor - Spiegel</a></h3><p class="summary">Gelsenkirchen: Gutachten wirft Sparkasse gravierende Sicherheitsmängel vor Spiegel</p><div class="byline"><span class="source">dpa</span><time datetime="2026-12-19T16:27:00+01:00">16:27 Uhr</time></div></li></ol></section>
+<section id="deutschland"><h2>Deutschland &amp; Welt<span class="count">40 Meldungen</span></h2><ol class="stories"><li class="story"><h3><a href="https://www.deutschlandfunk.de/afd-verbotsverfahren-oezdemir-gruene-appelliert-an-bund-und-laender-100.html" rel="noopener">Nach Bundesrat-Entscheidung - AfD-Verbotsverfahren: Özdemir (Grüne) appelliert an Bund und Länder</a></h3><p class="summary">Baden-Württembergs Ministerpräsident Özdemir hat Bund und Länder zu Kompromissbereitschaft aufgefordert, was ein Prüfverfahren für ein AfD-Verbot anbelangt. Der Grünen-Politiker sagte der &quot;Bild am Sonntag&quot;, die Länder hätten im Bundesrat ein klares Signal gesendet.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2026-12-20T10:36:52+01:00">10:36 Uhr</time><span class="also">auch bei <a href="https://www.sueddeutsche.de/politik/bundesregierung-liveblog-afd-verbot-verfahren-bundesrat-dobrindt-oezdemir-li.3587609" rel="noopener">Süddeutsche</a></span></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/2026/55/essen-zug-knigge-laerm-geruch-ruhewagen-ice" rel="noopener">Essen im Zug: Packen Sie Ihr Bärlauchbrot in eine Tüte vom Aufbackshop</a></h3><p class="summary">Sie sind unsicher, was Sie im Zug essen können, ohne von den anderen Fahrgästen gehasst zu werden? Befolgen Sie einfach diese fünf Tipps.</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2026-12-20T10:51:06+01:00">10:51 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.n-tv.de/politik/Eisenkot-ermahnt-israelische-Opposition-nach-Gewalt-zur-Verantwortung-id31665032.html" rel="noopener">Reaktion auf Ausschreitungen: Eisenkot ermahnt israelische Opposition nach Gewalt zur Verantwortung</a></h3><p class="summary">Steine, Feuer, blockierte Autobahnen: Tel Aviv erlebt eine Nacht der Gewalt. Israels neuer Regierungschef Eisenkot wirft den Anhängern seines Vorgängers Netanjahu vor, das Land zu spalten, und mahnt: &quot;Worte haben eine Bedeutung&quot;.</p><div class="byline"><span class="source">n-tv</span><time datetime="2026-12-20T10:47:22+01:00">10:47 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/news/2026-12/20/drei-menschen-bei-streit-vor-bar-durch-schuesse-verletzt" rel="noopener">Kriminalität: Drei Menschen bei Streit vor Bar durch Schüsse verletzt</a></h3><p class="summary">None</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2026-12-20T10:46:23+01:00">10:46 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/news/2026-12/20/ausgebuextes-wallaby-hansi-wieder-zu-hause" rel="noopener">Känguru-Suche beendet: Ausgebüxtes Wallaby «Hansi» wieder zu Hause</a></h3><p class="summary">None</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2026-12-20T10:46:16+01:00">10:46 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/news/2026-12/20/drei-maenner-ueberfallen-37-jaehrigen-in-seiner-wohnung" rel="noopener">Zeugen gesucht: Drei Männer überfallen 37-Jährigen in seiner Wohnung</a></h3><p class="summary">None</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2026-12-20T10:45:45+01:00">10:45 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.faz.net/aktuell/rhein-main/falschfahrer-verursacht-unfall-auf-autobahnabfahrt-eschborn-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html" rel="noopener">Rhein-Main-Liveblog: Falschfahrer verursacht Unfall auf Autobahnabfahrt</a></h3><p class="summary">Was ist los in Frankfurt &amp; Hessen? Lesen Sie aktuelle News &amp; Nachrichten im News-Ticker von heute ► Was heute wichtig ist, erfahren Sie bei der F.A.Z.</p><div class="byline"><span class="source">FAZ</span><time datetime="2026-12-20T10:44:15+01:00">10:44 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html" rel="noopener">Neuer ukrainischer Angriff auf Krim-Brücke</a></h3><p class="summary">Das Prestige-Projekt von Kremlchef Putin, ist offenbar erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.</p><div class="byline"><span class="source">tagesschau</span><time datetime="2026-12-20T10:43:35+01:00">10:43 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/news/2026-12/20/20-jaehriger-soll-mann-geboxt-und-hitlergruss-gezeigt-haben" rel="noopener">Kriminalität: 20-Jähriger soll Mann geboxt und Hitlergruß gezeigt haben</a></h3><p class="summary">None</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2026-12-20T10:42:28+01:00">10:42 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/news/2026-12/20/acht-verletzte-bei-unfall-ursache-illegales-strassenrennen" rel="noopener">Unfall in Wuppertal: Acht Verletzte bei Unfall - Ursache illegales Straßenrennen?</a></h3><p class="summary">None</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2026-12-20T10:39:16+01:00">10:39 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/tonio-schachingers-roman-echtzeitalter-als-hoerspiel-accg-201784285.html" rel="noopener">Hörspiel „Echtzeitalter“: Videospieler sind auch nur Menschen</a></h3><p class="summary">Tonio Schachingers Roman „Echtzeitalter“ ist zum Hörspiel verdichtet worden. Es handelt von einem Außenseiter, der als Videospieler reüssiert. Seine Mutter versucht, ihn zu verstehen, und er sie. Das lässt sich gut anhören.</p><div class="byline"><span class="source">FAZ</span><time datetime="2026-12-20T10:39:00+01:00">10:39 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/news/2026-12/20/wuppertal-stimmt-ueber-pina-bausch-zentrum-ab" rel="noopener">Tanz: Wuppertal stimmt über Pina Bausch Zentrum ab</a></h3><p class="summary">None</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2026-12-20T10:38:18+01:00">10:38 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/cdu-kommission-in-sachsen-anhalt-soll-ab-januar-ueber-umgang-mit-afd-beraten-106.html" rel="noopener">Nach Wahlniederlage - CDU-Kommission in Sachsen-Anhalt soll ab Januar über Umgang mit AfD beraten</a></h3><p class="summary">Eine Kommission der CDU in Sachsen-Anhalt soll ab Januar über den künftigen Umgang mit der AfD beraten. Der designierte Leiter der Kommission, der ehemalige Landesinnenminister Stahlknecht, forderte im Magazin &quot;Stern&quot; eine Anpassung des CDU-Kurses gegenüber der AfD.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2026-12-20T10:36:52+01:00">10:36 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/ukraine-greift-erneut-krim-bruecke-an-104.html" rel="noopener">Russische Behördenangaben - Ukraine greift erneut Krim-Brücke an</a></h3><p class="summary">Die Ukraine hat nach russischen Behördenangaben erneut die Krim-Brücke angegriffen.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2026-12-20T10:36:52+01:00">10:36 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/us-geheimdienste-vermuten-russland-hinter-explosionskatastrophe-in-serbischer-sprengstoff-fabrik-114.html" rel="noopener">&quot;New York Times&quot; - US-Geheimdienste vermuten Russland hinter Explosionskatastrophe in serbischer Sprengstoff-Fabrik</a></h3><p class="summary">US-Geheimdienste vermuten Russland hinter der Explosionskatastrophe in Serbien. Die &quot;New York Times&quot; berichtet unter Berufung auf Geheimdienstkreise und US-Regierungsvertreter, dass der russische Militärgeheimdienst GRU für die Zerstörungen in dem Ort Baric verantwortlich sei.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2026-12-20T10:36:52+01:00">10:36 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/eisenkot-spricht-mit-vae-praesident-al-nahjan-100.html" rel="noopener">Diplomatie - Eisenkot spricht mit VAE-Präsident al-Nahjan</a></h3><p class="summary">Israels neue Regierung und die Vereinigten Arabischen Emirate wollen weiter eng zusammenarbeiten.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2026-12-20T10:36:52+01:00">10:36 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/polizisten-bei-protest-gegen-eisenkot-regierung-verletzt-110.html" rel="noopener">Ausschreitungen in Israel - Polizisten bei Protest gegen Eisenkot-Regierung verletzt</a></h3><p class="summary">Bei Protesten gegen die neue Regierung in Israel ist es in Tel Aviv zu Ausschreitungen gekommen.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2026-12-20T10:36:52+01:00">10:36 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/steinmeier-beklagt-versagen-des-staates-gedenkfeier-heute-in-magdeburg-100.html" rel="noopener">Erinnerung an Breitscheidplatz-Attentat - Steinmeier beklagt Versagen des Staates - Gedenkfeier heute in Magdeburg</a></h3><p class="summary">Bundespräsident Steinmeier hat bei der Gedenkfeier für die Opfer des Breitscheidplatz-Attentates in Berlin ein Versagen des Staates beklagt. Steinmeier sagte, den Angehörigen sei zu ihrem Verlust und ihren Traumata auch noch der Kampf um Hilfe und Anerkennung abverlangt worden. Der Staat habe sein Versprechen von …</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2026-12-20T10:36:52+01:00">10:36 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/mehrere-festnahmen-bei-demo-rund-um-rigaer-strasse-102.html" rel="noopener">Berlin - Mehrere Festnahmen bei Demo rund um Rigaer Straße</a></h3><p class="summary">In Berlin-Friedrichshain ist es am Abend rund um die Rigaer Straße zu Auseinandersetzungen gekommen.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2026-12-20T10:36:52+01:00">10:36 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/bundesverkehrsminister-bilger-will-ticketschranken-an-deutsche-bahnhoefen-testen-100.html" rel="noopener">Fernverkehr - Bundesverkehrsminister Bilger will Ticketschranken an deutsche Bahnhöfen testen</a></h3><p class="summary">Bundesverkehrsminister Bilger zeigt sich offen für Ticketschranken an deutschen Bahnhöfen.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2026-12-20T10:36:52+01:00">10:36 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/weiteres-skirennen-in-st-moritz-abgesagt-102.html" rel="noopener">Heftiger Schneefall - Weiteres Skirennen in St. Moritz abgesagt</a></h3><p class="summary">Heftiger Schneefall in den Alpen beeinträchtigt auch heute den Skisport.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2026-12-20T10:36:52+01:00">10:36 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/deutsche-handballerinnen-spielen-heute-gegen-frankreich-um-den-titel-100.html" rel="noopener">EM - Deutsche Handballerinnen spielen heute gegen Frankreich um den Titel</a></h3><p class="summary">Deutschlands Handballerinnen stehen heute erstmals seit 32 Jahren im Endspiel einer Europameisterschaft. Gegner im Finale ist um 18 Uhr Frankreich. Beide Teams sind in diesem Turnier schon einmal aufeinandergetroffen: In der Hauptrunde gewannen die deutschen Frauen mit 23:22.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2026-12-20T10:36:52+01:00">10:36 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/australien-meldet-hackerangriff-auf-innenministerium-100.html" rel="noopener">Cybersicherheit - Australien meldet Hackerangriff auf Innenministerium</a></h3><p class="summary">Das australische Innenministerium ist Ziel eines Hackerangriffs geworden.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2026-12-20T10:36:52+01:00">10:36 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/news/2026-12/20/mann-stirbt-in-aufzugschacht" rel="noopener">Notfälle: Mann stirbt in Aufzugschacht</a></h3><p class="summary">None</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2026-12-20T10:35:52+01:00">10:35 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.tagesschau.de/ausland/amerika/us-angriff-drogenboot-100.html" rel="noopener">US-Militär tötet erneut mutmaßliche Drogenschmuggler</a></h3><p class="summary">Die US-Armee hat erneut ein mutmaßliches Boot von Drogenschmugglern vor der Küste Südamerikas angegriffen und vier Menschen getötet. Kritiker bezweifeln die Rechtmäßigkeit der Aktionen in internationalen Gewässern.</p><div class="byline"><span class="source">tagesschau</span><time datetime="2026-12-20T10:35:21+01:00">10:35 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/news/2026-12/20/grummelnd-in-die-weihnachtsferien-mainz-05-fehlt-konstanz" rel="noopener">Bundesliga: Grummelnd in die Weihnachtsferien: Mainz 05 fehlt Konstanz</a></h3><p class="summary">None</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2026-12-20T10:34:50+01:00">10:34 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.tagesschau.de/video/video-1704366.html" rel="noopener">&quot;Laut US-Militär Schmugglerboot&quot;, Anina Pommerenke, ARD-aktuell, zu US-Angriff auf mutmaßliches Drogenboot</a></h3><p class="summary">&quot;Laut US-Militär Schmugglerboot&quot;, Anina Pommerenke, ARD-aktuell, zu US-Angriff auf mutmaßliches Drogenboot</p><div class="byline"><span class="source">tagesschau</span><time datetime="2026-12-20T10:34:24+01:00">10:34 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.faz.net/aktuell/gesellschaft/kriminalitaet/reporterin-in-brasilien-waehrend-live-sendung-handy-gestohlen-accg-201792767.html" rel="noopener">In Brasilien: Dieb stiehlt Reporterin während Live-Sendung das Handy</a></h3><p class="summary">Absurde Szene im brasilianischen Fernsehen: Eine Reporterin berichtet live über eine kriminelle Bande. Dann reißt ein Mann auf einem Motorrad ihr das Handy aus dem Stativ – und filmt weiter.</p><div class="byline"><span class="source">FAZ</span><time datetime="2026-12-20T10:30:46+01:00">10:30 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.tagesschau.de/video/video-1704364.html" rel="noopener">Anina Pommerenke, ARD-aktuell, zu den ukrainischen Angriffen auf die Krim-Brücke</a></h3><p class="summary">Anina Pommerenke, ARD-aktuell, zu den ukrainischen Angriffen auf die Krim-Brücke</p><div class="byline"><span class="source">tagesschau</span><time datetime="2026-12-20T10:28:38+01:00">10:28 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/video/2026-12/buecher-des-jahres-2026-shafak-vowinckel-weidermann" rel="noopener">»Was sollen wir lesen?«: Das sind die 13 besten Bücher des Jahres</a></h3><p class="summary">Ein Jahr, 13 Bücher: Volker Weidermann kürt seine Favoriten, von Judith Hermann bis Siri Hustvedt. Sein Buch des Jahres ist eine Liebesgeschichte aus Berlin.</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2026-12-20T10:27:06+01:00">10:27 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.n-tv.de/sport/fussball/Hat-Infantino-seine-Mehrheit-praktisch-schon-sicher-id31656311.html" rel="noopener">Umstrittener FIFA-Präsident: Hat Infantino seine Mehrheit praktisch schon sicher?</a></h3><p class="summary">Kontinentalverband für Kontinentalverband verspricht FIFA-Präsident Gianni Infantino seine Unterstützung. Für die Wahl im kommenden Jahr stehen seine Chancen gut. Aber ganz hoffnungslos sind die Europäer nicht.</p><div class="byline"><span class="source">n-tv</span><time datetime="2026-12-20T10:22:29+01:00">10:22 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.faz.net/aktuell/rhein-main/region-und-hessen/koepfe-des-jahres-2026-diese-menschen-brachten-frankfurt-und-rhein-main-voran-accg-201784090.html" rel="noopener">Frankfurt und Region: Das sind unsere Köpfe des Jahres</a></h3><p class="summary">Viele Menschen haben in diesem Jahr Außergewöhnliches geleistet und Frankfurt und die Region vorangebracht. Durch ihr Wirken beweisen sie Mut und Zuversicht.</p><div class="byline"><span class="source">FAZ</span><time datetime="2026-12-20T10:22:27+01:00">10:22 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.faz.net/aktuell/sport/fussball-wm/fussball-wm-2030-und-2034-bei-netflix-arm-von-abos-kommentar-201788020.html" rel="noopener">WM Bei Netflix: Arm von Abos</a></h3><p class="summary">Das letzte Lagerfeuer endet im Aschehaufen. Netflix überträgt jetzt auch die Fußball-WM. Die neue Welt der Sportzuschauer: Wer nur Free-TV schaut, schaut immer öfter in die Röhre.</p><div class="byline"><span class="source">FAZ</span><time datetime="2026-12-20T10:22:00+01:00">10:22 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.spiegel.de/ausland/ukraine-krieg-russland-berichtet-neuen-angriff-auf-krimbruecke-a-6b038cf2-5b35-4835-a7ae-4ce15f85211a#ref=rss" rel="noopener">Ukraine-Krieg: Russland berichtet neuen Angriff auf Krimbrücke</a></h3><p class="summary">Erst im November stürzte ein Teil von Wladimir Putins Prestigeprojekt ein. Nun haben die Ukrainer offenbar auch die verbliebene Verkehrsverbindung unter Feuer genommen.</p><div class="byline"><span class="source">SPIEGEL</span><time datetime="2026-12-20T10:21:00+01:00">10:21 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/wirtschaft/2026-12/gasspeicher-fuellstand-gasversorgung-bundesnetzagentur-ines-reiche-gxe" rel="noopener">Gasspeicher: Branchenverband sieht Gasversorgung für diesen Winter gesichert</a></h3><p class="summary">Die deutschen Gasspeicher sind derzeit nicht einmal zur Hälfte gefüllt. Laut dem Branchenverband drohen in diesem Winter dennoch keine Engpässe.</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2026-12-20T10:21:00+01:00">10:21 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.faz.net/aktuell/sport/fussball/bundesliga/braucht-der-fc-bayern-fuers-neue-jahr-neue-spieler-201789925.html" rel="noopener">Wintertransfers: Braucht der FC Bayern fürs neue Jahr neue Spieler?</a></h3><p class="summary">Im Winter werden Fußballklubs für ihre Probleme so gut wie nie perfekte Lösungen finden. Doch die Bayern haben sich mit ihren bisherigen Entscheidungen in eine Lage gebracht, in der sie handeln sollten.</p><div class="byline"><span class="source">FAZ</span><time datetime="2026-12-20T10:21:00+01:00">10:21 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.faz.net/aktuell/sport/rhein-main-sport/volleyball-bundesliga-die-rolle-von-rachel-gomez-beim-vc-wiesbaden-accg-201760136.html" rel="noopener">VCW-Spielerin Gomez: Die Kapitänin, die immer vorangeht</a></h3><p class="summary">Mit ihrer erfahrenen Kapitänin Rachel Joy Gomez steht die junge und internationale Truppe des VC Wiesbaden so gut wie lange nicht da. Die Team-Energie ist das entscheidende Element.</p><div class="byline"><span class="source">FAZ</span><time datetime="2026-12-20T10:20:50+01:00">10:20 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.faz.net/aktuell/rhein-main/region-und-hessen/hessens-ministerpraesident-rhein-mit-der-afd-werde-ich-nicht-koalieren-accg-201792721.html" rel="noopener">Boris Rhein zur AfD: „Ich werde mit dieser Partei nicht koalieren“</a></h3><p class="summary">Der hessische Regierungschef Boris Rhein warnt vor Entwicklungen wie in Frankreich: Dort sei die politische Mitte zerrieben worden, schließlich hätten Straßen gebrannt. Wie er den Unzufriedenen Brücken bauen möchte.</p><div class="byline"><span class="source">FAZ</span><time datetime="2026-12-20T10:13:00+01:00">10:13 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.faz.net/aktuell/rhein-main/region-und-hessen/neu-isenburg-mann-faehrt-betrunken-in-neun-geparkte-autos-accg-201792763.html" rel="noopener">Autofahrer festgenommen: Mann fährt betrunken in neun geparkte Autos</a></h3><p class="summary">Neun geparkte Autos sind in Neu-Isenburg beschädigt. Die Polizei nimmt den Halter des Unfallwagens fest und sucht nach Zeugen.</p><div class="byline"><span class="source">FAZ</span><time datetime="2026-12-20T10:12:20+01:00">10:12 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.n-tv.de/wirtschaft/Trumpf-Chefin-kritisiert-Bundesregierung-scharf-id31664890.html" rel="noopener">Standort Deutschland in Gefahr: Trumpf-Chefin kritisiert Bundesregierung scharf</a></h3><p class="summary">Zerreden, verschieben, schlecht übereinander sprechen: Trumpf-Chefin Leibinger-Kammüller geht mit der Koalition hart ins Gericht. Vor allem die SPD sieht die CDU-Frau als Problem. Der Wirtschaftsstandort Deutschland werde so geschwächt.</p><div class="byline"><span class="source">n-tv</span><time datetime="2026-12-20T10:09:10+01:00">10:09 Uhr</time></div></li></ol></section>
+<section id="wirtschaft"><h2>Wirtschaft &amp; Finanzen<span class="count">40 Meldungen</span></h2><ol class="stories"><li class="story"><h3><a href="https://www.manager-magazin.de/unternehmen/mobilitaet/tesla-autobauer-plant-tausende-neue-mitarbeiter-fuer-werksausbau-in-gruenheide-a-7d215590-7e7c-4cd7-9556-1580347b335f#ref=rss" rel="noopener">Tesla: Autobauer plant Tausende neue Mitarbeiter für Werksausbau in Grünheide</a></h3><p class="summary">20.000 Pfähle und viele neue Beschäftigte: Der US-Elektroautobauer Tesla will in seiner „Gigafactory“ in Grünheide mit den Vorbereitungen zum Ausbau der Cybercab-Produktion beginnen. 2027 soll zudem ein „Meilenstein“ erreicht werden.</p><div class="byline"><span class="source">manager magazin</span><time datetime="2026-12-20T10:25:00+01:00">10:25 Uhr</time><span class="also">auch bei <a href="https://www.handelsblatt.com/unternehmen/industrie/e-autos-tesla-braucht-tausende-neue-mitarbeiter-fuer-werksausbau/100279227.html" rel="noopener">Handelsblatt</a></span></div></li>
+<li class="story"><h3><a href="https://www.spiegel.de/wirtschaft/deutsche-bahn-verkehrsminister-bilger-will-ticketschranken-an-bahnhoefen-testen-a-d3c153ed-ca7e-4868-b13f-f8d07e5dd609#ref=rss" rel="noopener">Deutsche Bahn: Verkehrsminister Bilger will Ticketschranken an Bahnhöfen testen</a></h3><p class="summary">In Ländern wie Frankreich oder Großbritannien kommen Reisende im Fernverkehr nur mit einem gültigen Ticket auf den Bahnsteig. Der Bundesverkehrsminister will das nun auch in Deutschland probieren.</p><div class="byline"><span class="source">SPIEGEL Wirtschaft</span><time datetime="2026-12-20T09:27:00+01:00">09:27 Uhr</time><span class="also">auch bei <a href="https://www.handelsblatt.com/politik/deutschland/bahn-bilger-will-ticketschranken-an-deutschen-bahnhoefen-testen/100279222.html" rel="noopener">Handelsblatt</a></span></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/politik/deutschland/stimmungsbild-umfrage-zeigt-es-war-es-ein-schlechtes-jahr-fuer-deutschland/100279239.html" rel="noopener">Stimmungsbild: Umfrage zeigt – Es war es ein schlechtes Jahr für Deutschland</a></h3><p class="summary">Krisen und Kriege im Ausland, hohe Energiepreise und AfD-Debatten im Inland: Die Deutschen schauen eher negativ auf 2026. Auf sich persönlich und das Land blicken sie dabei unterschiedlich.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2026-12-20T10:48:31+01:00">10:48 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/technologie/wirtschaft-von-oben/lng-in-der-eu-von-russland-befreit-jetzt-abhaengig-von-den-usa/100278063.html" rel="noopener">Wirtschaft von oben: Von Russland befreit – jetzt abhängig von den USA</a></h3><p class="summary">Europa ist wieder abhängig von einer einzigen LNG-Exportnation: den USA. Exklusive Satellitenbilder zeigen den massiven Ausbau der Industrie in Texas.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2026-12-20T10:22:00+01:00">10:22 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/unternehmen/industrie-grohe-fuehrte-lixil-in-die-krise-jetzt-waechst-die-marke/100278593.html" rel="noopener">Industrie: Grohe führte den japanischen Badhersteller Lixil einst in die Krise – jetzt wächst die Marke</a></h3><p class="summary">Drei Milliarden Euro zahlte der Bau- und Sanitärkonzern Lixil für die deutsche Marke. Zu viel, sagt der Chef. Der Deal zahlt sich langfristig aber aus – auch wegen Toilettentechnik aus Japan.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2026-12-20T10:19:53+01:00">10:19 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/unternehmen/industrie/maschinenbau-warum-die-regierung-der-trumpf-chefin-wenig-hoffnung-macht/100279235.html" rel="noopener">Maschinenbau: Warum die Regierung der Trumpf-Chefin „wenig Hoffnung“ macht</a></h3><p class="summary">Die Chefin des Laserspezialisten ist besorgt um die Lage des Landes. Die Bundesregierung helfe nicht weiter, vor allem an der SPD übt Nicola Leibinger-Kammüller Kritik.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2026-12-20T10:15:18+01:00">10:15 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/politik/europa/krise-des-liberalismus-warum-die-mitte-von-zwei-seiten-wankt/100278552.html" rel="noopener">Tauchsieder: Krise des Liberalismus – warum die Mitte von zwei Seiten wankt</a></h3><p class="summary">Die liberale Demokratie ist nicht nur von Rechtspopulisten bedroht. Sondern sie wird 2027 aufgrund mangelnder Selbstkritik in der Kritik stehen: von rechts wie links.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2026-12-20T10:05:00+01:00">10:05 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1" rel="noopener">Dozens injured in Israel as anti-government protests turn violent</a></h3><p class="summary">Supporters of Benjamin Netanyahu clash with police, block major highway and start fires</p><div class="byline"><span class="source">Financial Times</span><time datetime="2026-12-20T09:41:59+01:00">09:41 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.manager-magazin.de/politik/weltwirtschaft/nostalgie-und-pessimismus-frueher-war-alles-besser-bullshit-a-f1d58614-4a7e-4abd-8df1-d4f1adba7ce9#ref=rss" rel="noopener">Nostalgie und Pessimismus: Früher war alles besser? Bullshit!</a></h3><p class="summary">Kaum eine Nation ist so pessimistisch wie die deutsche. Nostalgie breitet sich aus, manche steigern sich gar in eine düstere Endzeitstimmung hinein. Eine gemeingefährliche Haltung: Ohne Hoffnung auf eine gute Zukunft sind Menschen nicht handlungsfähig.</p><div class="byline"><span class="source">manager magazin</span><time datetime="2026-12-20T09:37:00+01:00">09:37 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/technik/forschung-innovation/ebola-im-kongo-who-chef-in-ebola-region-frieden-ist-die-beste-medizin/100279229.html" rel="noopener">Ebola im Kongo: WHO-Chef in Ebola-Region: Frieden ist die beste Medizin</a></h3><p class="summary">Anhaltende Unsicherheit und bewaffnete Konflikte erschweren im Kongo die Bekämpfung des Ebola-Ausbruchs. Das hat auch WHO-Chef Tedros bei seinem Besuch in der Region festgestellt.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2026-12-20T09:36:04+01:00">09:36 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/politik/international/explosion-in-ruestungsfabrik-us-bericht-moskau-nach-explosion-in-serbien-verdaechtigt/100279228.html" rel="noopener">Explosion in Rüstungsfabrik: US-Bericht: Moskau nach Explosion in Serbien verdächtigt</a></h3><p class="summary">Die Ursache für die verheerende Explosion in einer Rüstungsfabrik in Serbien mit 16 Toten ist noch nicht bekannt. Jetzt bringt ein Medienbericht Russland ins Spiel.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2026-12-20T09:30:31+01:00">09:30 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.manager-magazin.de/unternehmen/handel/playmobil-niedergang-einer-spielzeugikone-a-e58b09ce-f028-432c-93e8-a1bb84f7bef9#ref=rss" rel="noopener">Playmobil: Niedergang einer Spielzeugikone</a></h3><p class="summary">Seit 1974 wohnen Playmobilfiguren in Kinderzimmern, auf Dachböden und in Kita-Regalen. Doch mit dem Spielzeugklassiker Playmobil geht es seit Jahren rasant bergab. Eine Analyse in Grafiken.</p><div class="byline"><span class="source">manager magazin</span><time datetime="2026-12-20T09:28:00+01:00">09:28 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.manager-magazin.de/hbm/selbstmanagement/kuenstliche-intelligenz-welche-eigenschaften-erfolgreiche-ki-teams-auszeichnen-a-68f2628a-5401-4a6c-ad2c-602ca6f18e38#ref=rss" rel="noopener">Künstliche Intelligenz: Welche Eigenschaften erfolgreiche KI-Teams auszeichnen</a></h3><p class="summary">Alle Unternehmen können inzwischen dieselben KI-Systeme kaufen. Ob sie damit vorankommen, hängt jedoch von ihren Leuten ab, sagt Managementprofessor Stefan Kemp. Er erklärt, auf welche Eigenschaften Führungskräfte achten sollten.</p><div class="byline"><span class="source">manager magazin</span><time datetime="2026-12-20T09:25:00+01:00">09:25 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/politik/international/usa-us-vizepraesident-vance-auf-konservativer-konferenz-ausgebuht/29669594.html" rel="noopener">+++ Newsblog USA +++: US-Vizepräsident Vance auf konservativer Konferenz ausgebuht</a></h3><p class="summary">Oklahoma verklagt US-Regierung wegen Epstein-Akten +++ Demokraten planen Untersuchung zu Iran-Krieg +++ Trump will Kabinettsstreit um Nvidia-Chips geschlichtet haben +++ Der Newsblog.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2026-12-20T08:50:20+01:00">08:50 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/erfolg/management/spd-doppelspitze-was-fuehrungskraefte-von-schwesig-und-heil-lernen/100278691.html" rel="noopener">Management-Moment: Diese fünf Faktoren entscheiden darüber, ob eine Doppelspitze durchhält</a></h3><p class="summary">Manuela Schwesig und Hubertus Heil wollen die SPD gemeinsam führen. Schon an der Genese lässt sich viel darüber lernen, was es für den Erfolg eines solchen Tandems braucht.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2026-12-20T08:43:52+01:00">08:43 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/politik/deutschland/bundespolitik-ruestungsdirektor-kritisiert-industrie-scharf/100137034.html" rel="noopener">+++ Bundespolitik +++: „Lieferketten lassen zu wünschen übrig“ – Rüstungsdirektor kritisiert Industrie scharf</a></h3><p class="summary">CDU Sachsen-Anhalt will in Kommission über neuen Kurs beraten +++ MDR-Intendant: „Wir sind kein Regierungsfunk“ +++ Merz: „Wir tun alles, damit Weihnachtsmärkte sicher bleiben“ +++ Der Newsblog.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2026-12-20T08:41:59+01:00">08:41 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/politik/international/nach-machtwechsel-in-israel-netanjahu-ruft-zu-protesten-bis-zum-regierungssturz-auf/100279198.html" rel="noopener">Nach Machtwechsel in Israel: Netanjahu ruft zu Protesten bis zum Regierungssturz auf</a></h3><p class="summary">Tausende demonstrieren in Tel Aviv erneut gegen die neue Regierung unter Gadi Eisenkot. Polizisten werden mit Steinen beworfen – und Demonstranten blockieren stundenlang das Haus des Parlamentschefs.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2026-12-20T08:35:34+01:00">08:35 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.spiegel.de/wirtschaft/unternehmen/teslawerk-in-gruenheide-produktion-von-robotaxis-erfordert-tausende-mitarbeiter-a-e887a470-62ff-4880-ad3e-79f070559ad6#ref=rss" rel="noopener">Tesla in Grünheide: Neue Halle für Robotaxis, Tausende Jobs geplant</a></h3><p class="summary">Tesla plant eine neue Produktionshalle in Grünheide bei Berlin, in der langfristig bis zu einer Million Robotaxis entstehen könnten. Dazu will das Unternehmen Tausende Beschäftigte einstellen.</p><div class="byline"><span class="source">SPIEGEL Wirtschaft</span><time datetime="2026-12-20T08:31:00+01:00">08:31 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/politik/international/serbien-us-geheimdienste-sehen-offenbar-russland-hinter-explosionen/100279220.html" rel="noopener">Verdacht: Bericht: US-Geheimdienste machen Russland für Explosionen in Serbien verantwortlich</a></h3><p class="summary">Laut „New York Times“ gehen US-Ermittler davon aus, dass russische Agenten hinter den Explosionen in der Sprengstofffabrik bei Belgrad stecken. Damit wäre eine neue Eskalationsstufe erreicht.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2026-12-20T07:45:59+01:00">07:45 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/audio/bto/beyond-the-obvious-was-fuer-ein-jahr-2026-1/100279217.html" rel="noopener">Beyond the obvious: Was für ein Jahr 2026 (1)</a></h3><p class="summary">Der bto-Jahresrückblick: Januar bis Juni.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2026-12-20T06:30:00+01:00">06:30 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/unternehmen/auto/mega-investition-tesla-plant-tausende-neue-mitarbeiter-fuer-werksausbau/100279214.html" rel="noopener">Mega-Investition: Tesla plant Tausende neue Mitarbeiter für Werksausbau in Deutschland</a></h3><p class="summary">20.000 Pfähle und viele neue Beschäftigte: Der US-Elektroautobauer will in der „Gigafactory“ in Grünheide mit Vorbereitungen zum Ausbau der Cybercab-Produktion beginnen.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2026-12-20T06:00:11+01:00">06:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.ft.com/content/c6c96241-599a-4dd7-ac33-cf2b481f24d3?syn-25a6b1a6=1" rel="noopener">Gratitude doesn’t have to be a platitude</a></h3><p class="summary">This is a good time of year for remembering that your ability to make the most of your life is partly in your own hands</p><div class="byline"><span class="source">Financial Times</span><time datetime="2026-12-20T06:00:11+01:00">06:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.ft.com/content/25f78881-262a-4393-836e-08d777bb4e1b?syn-25a6b1a6=1" rel="noopener">Foie gras, turkey and politics: France gears up for divisive Christmas</a></h3><p class="summary">Presidential candidates arm supporters for festive dinner table debates ahead of wide-open 2027 presidential election</p><div class="byline"><span class="source">Financial Times</span><time datetime="2026-12-20T06:00:11+01:00">06:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://ig.ft.com/iran-fightback?syn-25a6b1a6=1" rel="noopener">How Iran fought back</a></h3><p class="summary">The US and Israeli assaults have left Tehran badly damaged. But these are the reasons it is still fighting</p><div class="byline"><span class="source">Financial Times</span><time datetime="2026-12-20T06:00:02+01:00">06:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.ft.com/content/79613771-f00b-4610-b659-63df6dae857a?syn-25a6b1a6=1" rel="noopener">Year in a word: P(doom)</a></h3><p class="summary">Quasi-statistical attempt to rate humanity’s chances of surviving an AI apocalypse</p><div class="byline"><span class="source">Financial Times</span><time datetime="2026-12-20T06:00:02+01:00">06:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1" rel="noopener">Europe warned of threat to tax revenues from AI revolution</a></h3><p class="summary">Governments must ‘urgently’ game-plan how they would replace income from labour if more jobs are automated, experts warn</p><div class="byline"><span class="source">Financial Times</span><time datetime="2026-12-20T06:00:02+01:00">06:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.ft.com/content/2ba074c7-1482-4c4f-a9a8-9b54684b099a?syn-25a6b1a6=1" rel="noopener">Sovereign wealth funds review UK property investments ahead of new tax</a></h3><p class="summary">Major investors in real estate such as Norway’s Norges Investment Bank and Singapore’s GIC consider impact on future projects</p><div class="byline"><span class="source">Financial Times</span><time datetime="2026-12-20T06:00:02+01:00">06:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/politik/deutschland/gesundheitsversorgung-umfrage-viel-unmut-ueber-hoehere-zuzahlungen-fuer-medikamente/100279197.html" rel="noopener">Umfrage: Viel Unmut über höhere Zuzahlungen für Medikamente</a></h3><p class="summary">Ein Spargesetz soll die Krankenkassenbeiträge im neuen Jahr stabil halten. Damit kommt für gesetzlich Versicherte zum 1. Januar eine ziemlich unpopuläre Maßnahme.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2026-12-20T03:00:07+01:00">03:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/politik/ausland/missbrauchsskandal-melania-trump-wehrt-sich-gegen-spekulation-zu-epstein/100279187.html" rel="noopener">Missbrauchsskandal: Melania Trump wehrt sich gegen Spekulation zu Epstein</a></h3><p class="summary">Warum will Trump unbedingt vermeiden, dass die geschwärzten Epstein-Akten veröffentlicht werden? Ein prominenter Republikaner bringt eine Spekulation auf. Die First Lady wehrt sich dagegen.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2026-12-19T23:40:49+01:00">23:40 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1" rel="noopener">Vance booed by Republican activists as 2028 shadow campaign heats up</a></h3><p class="summary">Tough reception at Turning Point conference highlights challenge for US vice-president and Marco Rubio as they ponder presidential runs</p><div class="byline"><span class="source">Financial Times</span><time datetime="2026-12-19T23:08:57+01:00">23:08 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/erfolg/beruf/nach-der-abfindung-fahrplan-fuer-die-umorientierung-so-sieht-er-aus/100278007.html" rel="noopener">Berufliche Neuerfindung: Fahrplan für die Umorientierung nach der Abfindung – so sieht er aus</a></h3><p class="summary">In der Autobranche sieht es für viele Beschäftigte düster aus, Abfindungen bieten ihnen eine Chance zum Neustart. Manche nutzen sie – und finden eine ganz neue Bestimmung.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2026-12-19T18:30:00+01:00">18:30 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/unternehmen/auto/volkswagen-moodys-senkt-ausblick-fuer-volkswagen-auf-negativ/100279164.html" rel="noopener">Autoindustrie: Moody&#x27;s senkt Ausblick für Volkswagen auf negativ</a></h3><p class="summary">Volkswagen verliert bei der Ratingagentur an Kreditwürdigkeit. Wettbewerb in China, US-Zölle und Elektroautos setzen die Ertragskraft unter Druck.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2026-12-19T16:00:59+01:00">16:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/politik/konjunktur/konjunktur-2027-die-deutschen-entwickeln-eine-notgroschen-mentalitaet/100276026.html" rel="noopener">Konjunktur 2027: „Die Deutschen entwickeln eine Notgroschen-Mentalität“</a></h3><p class="summary">Konsumforscher Rolf Bürkl über die Kaufzurückhaltung der Verbraucher – und die wirtschaftspolitischen Ursachen.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2026-12-19T15:39:29+01:00">15:39 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/finanzen/boerse/ki-aktien-warum-der-ki-optimismus-seinen-hoehepunkt-erreicht-haben-koennte/100278224.html" rel="noopener">Leben mit Aktien: Warum der KI-Optimismus seinen Höhepunkt erreicht haben könnte</a></h3><p class="summary">Vieles rund um Künstliche Intelligenz war in den vergangenen Jahren mit Euphorie verbunden. Doch die Stimmung hat sich gedreht. Anleger sollten reagieren.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2026-12-19T15:23:27+01:00">15:23 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/erfolg/management/friedrichstadt-palast-chef-ich-scheiterte-im-scheinwerferlicht/100278027.html" rel="noopener">Mein Wendepunkt: „Ich scheiterte im Scheinwerferlicht“</a></h3><p class="summary">Eine frühe berufliche Station verlief für den Chef des Berliner Friedrichstadt-Palasts schmerzhaft. Doch letztlich half das Berndt Schmidt bei der Rettung des Traditionshauses.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2026-12-19T15:22:09+01:00">15:22 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/unternehmen/dienstleister/zwilling-beauty-warum-die-traditionsmarke-auf-tierpflege-setzt/100278384.html" rel="noopener">Pet Grooming: Zwilling greift zur Krallenschere</a></h3><p class="summary">Von der Traditionsmarke Zwilling gibt es jetzt auch Produkte für Hund und Katz. Was erhofft sich der Weltmarktführer für Premium-Beauty-Tools davon?</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2026-12-19T15:20:23+01:00">15:20 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.spiegel.de/wirtschaft/unternehmen/cyberattacken-auf-aldi-filialen-in-australien-betroffen-a-e20bd149-9c41-4012-a227-c44446ee24ea#ref=rss" rel="noopener">Aldi: Cyberattacke legt Filialen in Australien teilweise lahm</a></h3><p class="summary">Die Welle an Hackerangriffen geht weiter, nun ist auch Aldi betroffen. Der Lebensmitteldiscounter meldete einen Sicherheitsvorfall in Australien. Ein Konkurrent hat ebenfalls Probleme.</p><div class="byline"><span class="source">SPIEGEL Wirtschaft</span><time datetime="2026-12-19T14:37:00+01:00">14:37 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.spiegel.de/wirtschaft/unternehmen/volkswagen-ratingagentur-moodys-blickt-duester-in-die-zukunft-a-8219c603-8fa5-4f35-bc06-802c26eee86c#ref=rss" rel="noopener">VW: Ratingagentur Moody&#x27;s blickt düster in die Zukunft von Volkswagen</a></h3><p class="summary">Für Volkswagen tickt die Uhr: Wenn der größte europäische Autobauer seine Finanzlage nicht bald verbessert, könnte sein Rating abrutschen. Das würde den Krisenkonzern auf Dauer Milliarden kosten.</p><div class="byline"><span class="source">SPIEGEL Wirtschaft</span><time datetime="2026-12-19T12:10:00+01:00">12:10 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1" rel="noopener">Iran stand-off threatens to derail US defence bill for first time in 65 years</a></h3><p class="summary">Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic</p><div class="byline"><span class="source">Financial Times</span><time datetime="2026-12-19T12:00:00+01:00">12:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.manager-magazin.de/unternehmen/tech/nvidia-skandal-usa-verhaengen-sanktionen-gegen-47-firmen-a-d39a3299-fc8b-4f96-aa4d-bc2efb3d8871#ref=rss" rel="noopener">Nvidia-Skandal: USA verhängen Sanktionen gegen 47 Firmen</a></h3><p class="summary">Im Spionageskandal um Nvidia haben die USA Exportbeschränkungen gegen zahlreiche weitere Unternehmen verhängt. Davon betroffen ist auch ein Ableger von Megaspeed – dem Unternehmen, das wegen seiner Ex-Chefin Alice Huang seit Wochen im Fokus steht.</p><div class="byline"><span class="source">manager magazin</span><time datetime="2026-12-19T11:51:00+01:00">11:51 Uhr</time></div></li></ol></section>
+<section id="tech"><h2>Tech &amp; IT<span class="count">40 Meldungen</span></h2><ol class="stories"><li class="story"><h3><a href="https://www.golem.de/news/anzeige-balkonkraftwerk-mit-bifazialen-modulen-fuer-golem-leser-nur-289-euro-bei-kleines-kraftwerk-2612-216553.html" rel="noopener">Anzeige: Balkonkraftwerk mit bifazialen Modulen für Golem-Leser nur 289 Euro bei Kleines Kraftwerk</a></h3><p class="summary">Mit einem Balkonkraftwerk lassen sich die Stromkosten reduzieren. Golem-Leser profitieren bei Kleines Kraftwerk jetzt von 70 Euro Exklusiv-Rabatt. (Balkonkraftwerk, Solarenergie)</p><div class="byline"><span class="source">Golem</span><time datetime="2026-12-20T10:40:02+01:00">10:40 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.golem.de/news/kochsalzbatterie-eisen-zink-statt-nickel-fuer-guenstige-grossbatterie-getestet-2612-216561.html" rel="noopener">Kochsalzbatterie: Eisen-Zink statt Nickel für günstige Großbatterie getestet</a></h3><p class="summary">In einer seit Jahrzehnten etablierten Batterie ist Nickel durch Eisen ersetzt worden. Das senkt Kosten und erhöht die Verfügbarkeit. (Akku, Smart Meter)</p><div class="byline"><span class="source">Golem</span><time datetime="2026-12-20T10:33:01+01:00">10:33 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/news/Buchungsplattform-Trivago-Deals-Offenbar-Datenleck-11567124.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">Buchungsplattform Trivago Deals: Offenbar Datenleck</a></h3><p class="summary">Phishing-Nachrichten zu Hotelbuchungen treffen nun auch Kunden, die bei Trivago Deals gebucht haben. Offenbar gab es einen IT-Vorfall.</p><div class="byline"><span class="source">heise online</span><time datetime="2026-12-20T10:01:00+01:00">10:01 Uhr</time></div></li>
+<li class="story"><h3><a href="https://t3n.de/news/6-prozent-aufs-tagesgeld-warum-banken-ploetzlich-so-hohe-zinsen-zahlen-1779314/?utm_source=rss&amp;utm_medium=newsFeed&amp;utm_campaign=newsFeed" rel="noopener">6 Prozent aufs Tagesgeld? Warum Banken plötzlich so hohe Zinsen zahlen</a></h3><p class="summary">Banken wie Scalable Capital oder Trade Republic überbieten sich mit neuen Top-Zinsen beim Tagesgeld. Worauf Sparer dabei achten sollten. weiterlesen auf t3n.de</p><div class="byline"><span class="source">t3n</span><time datetime="2026-12-20T10:00:42+01:00">10:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.golem.de/news/selfhosting-im-praxiseinsatz-was-es-kostet-die-kontrolle-ueber-seine-daten-zurueckzuholen-2612-216554.html" rel="noopener">(g+) Selfhosting im Praxiseinsatz: Was es kostet, die Kontrolle über seine Daten zurückzuholen</a></h3><p class="summary">Unser Autor betreibt seine Dienste auf einem Heimserver. Er zeigt, wie er ihn absichert und wo er Kompromisse eingehen muss. Ein Erfahrungsbericht von Alex Mansour (Souveränität, Datenschutz)</p><div class="byline"><span class="source">Golem</span><time datetime="2026-12-20T10:00:01+01:00">10:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/news/iX-Workshop-Make-com-und-n8n-Geschaeftsprozesse-mit-KI-Agenten-automatisieren-11550265.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">heise-Angebot: iX-Workshop: Make.com und n8n – Geschäftsprozesse mit KI-Agenten automatisieren</a></h3><p class="summary">Lernen Sie, wie Sie mit Make.com und n8n intelligente KI-Agenten für die Automatisierung Ihrer Geschäftsprozesse einsetzen, ohne selbst zu programmieren.</p><div class="byline"><span class="source">heise online</span><time datetime="2026-12-20T10:00:00+01:00">10:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/news/Ueber-3-Millionen-Batteriespeicher-in-Deutschland-registriert-11567020.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">Über 3 Millionen Batteriespeicher in Deutschland registriert</a></h3><p class="summary">In Deutschland sind über drei Millionen Batteriespeicher aktiv. Vor allem Großspeicher verzeichnen laut Branchenverband BSB ein Rekordplus.</p><div class="byline"><span class="source">heise online</span><time datetime="2026-12-20T08:08:00+01:00">08:08 Uhr</time></div></li>
+<li class="story"><h3><a href="https://t3n.de/news/samsung-galaxy-wlan-funkloecher-1778471/?utm_source=rss&amp;utm_medium=newsFeed&amp;utm_campaign=newsFeed" rel="noopener">Auf fast allen Galaxy-Handys: Diese versteckte WLAN-Funktion kennen trotzdem nur die wenigsten</a></h3><p class="summary">Mit einer versteckten Funktion in neueren Samsung-Galaxy-Smartphones lassen sich Funklöcher im WLAN aufspüren. Apps von Drittanbietern sind damit nicht mehr notwendig. Wie Samsungs „Home Wi-Fi Inspection“ funktioniert.weiterlesen auf t3n.de</p><div class="byline"><span class="source">t3n</span><time datetime="2026-12-20T08:00:00+01:00">08:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/hintergrund/Missing-Link-Ein-Ring-sie-zu-knechten-25-Jahre-Der-Herr-der-Ringe-im-Kino-11565999.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">Missing Link: Ein Ring, sie zu knechten – 25 Jahre „Der Herr der Ringe“ im Kino</a></h3><p class="summary">Am 19. Dezember 2001 kommt „Der Herr der Ringe“ weltweit ins Kino – der erste von drei Teilen. Das Fantasy-Epos wird ein Milliarden-Erfolg mit enormem Einfluss.</p><div class="byline"><span class="source">heise online</span><time datetime="2026-12-20T07:51:00+01:00">07:51 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.golem.de/news/gta-6-im-test-grand-theft-auto-zwischen-ganz-grosser-freiheit-und-quicktime-2612-216518.html" rel="noopener">GTA 6 im Test: Grand Theft Auto zwischen ganz großer Freiheit und Quicktime</a></h3><p class="summary">Rockstar Games hat mit GTA 6 eine sensationelle Spielwelt geschaffen. Schade nur, dass uns die Entwickler darin so wenig zutrauen. Ein Test von Peter Steinlechner (GTA 6, Spieletest)</p><div class="byline"><span class="source">Golem</span><time datetime="2026-12-20T07:30:02+01:00">07:30 Uhr</time></div></li>
+<li class="story"><h3><a href="https://t3n.de/news/domain-aus-2007-microsoft-1777940/?utm_source=rss&amp;utm_medium=newsFeed&amp;utm_campaign=newsFeed" rel="noopener">Vergessene Domain aus 2007: Microsoft ließ eine alte Werbe-Webseite auslaufen – jetzt gehört sie einer Entwicklerin</a></h3><p class="summary">Eine Web-Entwicklerin hat einen ganz besonderen Fund gemacht: Sie konnte eine alte Microsoft-Webseite aufspüren, die der Konzern vor Jahren aus den Augen verloren hat – und sie für sich registrieren. Was sie mit der Seite jetzt macht. weiterlesen auf t3n.de</p><div class="byline"><span class="source">t3n</span><time datetime="2026-12-20T06:40:00+01:00">06:40 Uhr</time></div></li>
+<li class="story"><h3><a href="https://t3n.de/news/klage-wegen-fahrlaessiger-toetung-spacex-hat-mir-den-vater-meiner-kinder-genommen-1779405/?utm_source=rss&amp;utm_medium=newsFeed&amp;utm_campaign=newsFeed" rel="noopener">Klage wegen fahrlässiger Tötung: „SpaceX hat mir den Vater meiner Kinder genommen“</a></h3><p class="summary">Grok hat schon mehrfach für Skandale gesorgt. Jetzt steht der Chatbot im Verdacht, einen Nutzer zu Spielwetten animiert zu haben. Der daraus resultierende Schuldenberg sei „unüberwindbar“ für ihn gewesen. weiterlesen auf t3n.de</p><div class="byline"><span class="source">t3n</span><time datetime="2026-12-20T06:05:02+01:00">06:05 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Die-besten-Restaurationen-2026-11566559.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">Heimkino-Jahresrückblick: Die besten Restaurationen 2026</a></h3><p class="summary">Wenn Streaming-Slop nervt, locken aufpolierte Klassiker in 4K. Wir stellen die wichtigsten Restaurationen des Jahres vor.</p><div class="byline"><span class="source">heise online</span><time datetime="2026-12-20T06:02:00+01:00">06:02 Uhr</time></div></li>
+<li class="story"><h3><a href="https://compute.cheap/models/deepseek-v4-1-flash" rel="noopener">Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s</a></h3><p class="summary">Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 385 # Comments: 160</p><div class="byline"><span class="source">Hacker News</span><time datetime="2026-12-20T03:44:21+01:00">03:44 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.daniellitt.com/research-preview/" rel="noopener">Claudnt: A chatbot that refuses every request</a></h3><p class="summary">Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 293 # Comments: 56</p><div class="byline"><span class="source">Hacker News</span><time datetime="2026-12-20T03:16:33+01:00">03:16 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture" rel="noopener">The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q</a></h3><p class="summary">https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 258 # Comments: 215</p><div class="byline"><span class="source">Hacker News</span><time datetime="2026-12-20T01:59:15+01:00">01:59 Uhr</time></div></li>
+<li class="story"><h3><a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html" rel="noopener">Don&#x27;t pay Claude API rates</a></h3><p class="summary">Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 757 # Comments: 355</p><div class="byline"><span class="source">Hacker News</span><time datetime="2026-12-19T23:47:07+01:00">23:47 Uhr</time></div></li>
+<li class="story"><h3><a href="https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/" rel="noopener">Review: With Dune Part III, we have a sci-fi trilogy for the ages</a></h3><p class="summary">The vibes are great. Just don&#x27;t think too hard about the glaring inconsistencies in plot, Paul Atreides&#x27;s arc</p><div class="byline"><span class="source">Ars Technica</span><time datetime="2026-12-19T22:46:30+01:00">22:46 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.golem.de/news/ios-27-4-siri-ai-koennte-auf-den-homepod-kommen-2612-216574.html" rel="noopener">iOS 27.4: Siri AI könnte auf den HomePod kommen</a></h3><p class="summary">Der Code der ersten Beta von iOS 27.4 deutet auf Siri AI auf dem Homepod und acht neue Sprachen für Apple Intelligence hin. (iOS, Apple)</p><div class="byline"><span class="source">Golem</span><time datetime="2026-12-19T21:03:02+01:00">21:03 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.ycombinator.com/item?id=50968901" rel="noopener">Tell HN: LinkedIn is resorting to fraud to sell premium</a></h3><p class="summary">I offer &quot;services&quot; - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It&#x27;s arbitrary. You can have multiple service offerings. And for each of these, people can &quot;request&quot; services. This goes into a request queue that …</p><div class="byline"><span class="source">Hacker News</span><time datetime="2026-12-19T20:18:21+01:00">20:18 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-dockingstation-im-test-strom-bild-und-daten-per-usb-c/nvxfwxg?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">Top 10: Die beste Dockingstation im Test – Strom, Bild &amp; Daten über ein Kabel</a></h3><p class="summary">Egal, ob Macbook oder Windows-Laptop: Anschlüsse für LAN, USB-A oder HDMI sind Mangelware. Wir zeigen die zehn besten USB-C-Dockingstations.</p><div class="byline"><span class="source">heise online</span><time datetime="2026-12-19T20:00:00+01:00">20:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.ycombinator.com/item?id=50968353" rel="noopener">Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code</a></h3><p class="summary">I&#x27;m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I&#x27;ve been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro …</p><div class="byline"><span class="source">Hacker News</span><time datetime="2026-12-19T19:29:30+01:00">19:29 Uhr</time></div></li>
+<li class="story"><h3><a href="http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html" rel="noopener">Brilliant computer chip Diné weaving</a></h3><p class="summary">Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 165 # Comments: 19</p><div class="byline"><span class="source">Hacker News</span><time datetime="2026-12-19T18:58:06+01:00">18:58 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/news/Europas-XXL-Batteriespeicher-kommt-nach-Baden-Wuerttemberg-11567026.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">Baugenehmigung für Gigawatt-Batteriespeicher in Baden-Württemberg erteilt</a></h3><p class="summary">Ein gigantischer Batteriespeicher bei Pulverdingen soll eine Strommenge vorhalten, die dem Tagesstromverbrauch hunderttausender Einfamilienhäuser entspricht.</p><div class="byline"><span class="source">heise online</span><time datetime="2026-12-19T17:54:00+01:00">17:54 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/news/Student-rekonstruiert-mit-GPT-6-3-geschredderte-Dokumente-zu-90-Prozent-11567040.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">Student rekonstruiert mit GPT 6.3 geschredderte Dokumente zu 90 Prozent</a></h3><p class="summary">Ein Stanford-Student hat einen Teil der öffentlichen Epstein-Akten aus einem PDF des FBI zu weiten Teilen lesbar gemacht. Sie sind weiterhin geschwärzt.</p><div class="byline"><span class="source">heise online</span><time datetime="2026-12-19T17:47:00+01:00">17:47 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/news/Influencer-muessen-Hunderttausende-Euro-Steuern-nachzahlen-11567032.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">Influencer müssen Hunderttausende Euro Steuern nachzahlen</a></h3><p class="summary">Rund 560.000 Euro Nachzahlungen: Baden-Württembergs Fiskus prüft Influencer. Auch Gratis-Reisen und Geschenke können steuerliche Folgen haben.</p><div class="byline"><span class="source">heise online</span><time datetime="2026-12-19T17:39:00+01:00">17:39 Uhr</time></div></li>
+<li class="story"><h3><a href="https://t3n.de/news/openai-stellt-gpt-live-1-2-vor-wie-dir-das-neue-ki-modell-den-alltag-erleichtern-soll-1779402/?utm_source=rss&amp;utm_medium=newsFeed&amp;utm_campaign=newsFeed" rel="noopener">OpenAI stellt GPT-Live-1.2 vor: Wie dir das neue KI-Modell den Alltag erleichtern soll</a></h3><p class="summary">Dank des Vollduplex-Modells können Nutzer:innen ein Live-Video starten und ChatGPT ihre Umgebung zeigen. So soll der Chatbot beispielsweise Speisekarten übersetzen oder dabei helfen, einen Reifen zu wechseln. weiterlesen auf t3n.de</p><div class="byline"><span class="source">t3n</span><time datetime="2026-12-19T17:22:17+01:00">17:22 Uhr</time></div></li>
+<li class="story"><h3><a href="https://github.com/the-shop/mitnc" rel="noopener">MIT + NO CLAUDE License (MITNC-1.0)</a></h3><p class="summary">Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1899 # Comments: 447</p><div class="byline"><span class="source">Hacker News</span><time datetime="2026-12-19T17:14:51+01:00">17:14 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662" rel="noopener">1Password to stop using Linux devices after fake job interview led to breach</a></h3><p class="summary">Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 361 # Comments: 329</p><div class="byline"><span class="source">Hacker News</span><time datetime="2026-12-19T16:15:45+01:00">16:15 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/bestenlisten/testbericht/bluetti-elite-400-im-test-leise-powerstation-mit-2600-watt-und-384-kwh/wh2f2xz?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">Bluetti Elite 400 im Test: Leise Powerstation mit 2600 Watt und 3,84 kWh</a></h3><p class="summary">Räder und Teleskopgriff machen die 40-kg-Powerstation auf ebenem Untergrund beweglich. Im Test: USV, Effizienz und App in der Praxis.</p><div class="byline"><span class="source">heise online</span><time datetime="2026-12-19T16:00:00+01:00">16:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://t3n.de/news/radlader-faehrt-auf-zwei-reifen-wie-ki-einem-baufahrzeug-tricks-beibringt-1778505/?utm_source=rss&amp;utm_medium=newsFeed&amp;utm_campaign=newsFeed" rel="noopener">Radlader auf zwei Reifen: Wie KI einem Baufahrzeug das Balancieren beibringt</a></h3><p class="summary">Ein Team der ETH Zürich hat einem Radlader mithilfe künstlicher Intelligenz beigebracht, selbstständig auf zwei Rädern zu fahren. Die akrobatischen Kunststücke sollen zeigen, wie sich schwere Maschinen autonom steuern lassen.weiterlesen auf t3n.de</p><div class="byline"><span class="source">t3n</span><time datetime="2026-12-19T15:45:00+01:00">15:45 Uhr</time></div></li>
+<li class="story"><h3><a href="https://t3n.de/news/weihnachtsurlaub-warum-staendige-erreichbarkeit-die-erholung-stoeren-kann-1779396/?utm_source=rss&amp;utm_medium=newsFeed&amp;utm_campaign=newsFeed" rel="noopener">Weihnachtsurlaub: Warum ständige Erreichbarkeit die Erholung stören kann</a></h3><p class="summary">Den meisten ist bewusst, wie wichtig es ist, im Urlaub abzuschalten – trotzdem sind viele auch zwischen den Jahren beruflich erreichbar. Das kann Gesundheit und Leistungsfähigkeit langfristig beeinträchtigen. weiterlesen auf t3n.de</p><div class="byline"><span class="source">t3n</span><time datetime="2026-12-19T15:28:06+01:00">15:28 Uhr</time></div></li>
+<li class="story"><h3><a href="https://quin.fyi/posts/what-code-looks-like.html" rel="noopener">What code looks like when you&#x27;re blind</a></h3><p class="summary">Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110 Points: 364 # Comments: 42</p><div class="byline"><span class="source">Hacker News</span><time datetime="2026-12-19T15:10:05+01:00">15:10 Uhr</time></div></li>
+<li class="story"><h3><a href="https://twitter.com/mark_k/status/2134189805395120497" rel="noopener">Anthropic is becoming one of the greatest threats to scientific freedom</a></h3><p class="summary">See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2421 # Comments: 816</p><div class="byline"><span class="source">Hacker News</span><time datetime="2026-12-19T15:06:24+01:00">15:06 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.golem.de/news/helium-google-ersetzt-hydrogen-nach-einem-monat-2612-216573.html" rel="noopener">Helium: Google ersetzt Hydrogen nach einem Monat</a></h3><p class="summary">Google stellt das Modell Gemini Helium vor. Es soll schneller und günstiger arbeiten und deutlich weniger Token verbrauchen. (Gemini, Google)</p><div class="byline"><span class="source">Golem</span><time datetime="2026-12-19T14:37:01+01:00">14:37 Uhr</time></div></li>
+<li class="story"><h3><a href="https://t3n.de/news/biologische-lichtquelle-als-werkstoff-wie-ein-pilz-holz-zum-leuchten-bringt-1778431/?utm_source=rss&amp;utm_medium=newsFeed&amp;utm_campaign=newsFeed" rel="noopener">Biologische Lichtquelle als Werkstoff: Wie ein Pilz Holz zum Leuchten bringt</a></h3><p class="summary">Forschende untersuchen die Leuchtkräfte von holzzersetzenden Pilzen. Ihr Ziel sind innovative, umweltfreundliche Lichtquellen.weiterlesen auf t3n.de</p><div class="byline"><span class="source">t3n</span><time datetime="2026-12-19T14:30:56+01:00">14:30 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.golem.de/news/anzeige-it-jobs-in-erp-beratung-systemadministration-und-datenanalyse-2612-216540.html" rel="noopener">Anzeige: IT-Jobs in ERP-Beratung, Systemadministration und Datenanalyse</a></h3><p class="summary">Internationale ERP-Projekte, IT-Infrastruktur für die Astrophysik oder der Einstieg ins IT-Berufsleben - sechs Stellen bieten neue Perspektiven. (Golem Karrierewelt, Unternehmenssoftware)</p><div class="byline"><span class="source">Golem</span><time datetime="2026-12-19T14:00:02+01:00">14:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/news/Node-js-26-15-1-schliesst-kritische-Sicherheitsluecke-11566952.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">Node.js 26.15.1 wird zum kritischen Sicherheitsupdate</a></h3><p class="summary">Das Node.js-Projekt sieht sich gezwungen, während der Randzeiten die neue Version 26.15.1 zum kritischen Sicherheitsupdate zu erklären.</p><div class="byline"><span class="source">heise online</span><time datetime="2026-12-19T13:51:00+01:00">13:51 Uhr</time></div></li>
+<li class="story"><h3><a href="https://t3n.de/news/festplatten-zukunft-ki-materialforschung-1777665/?utm_source=rss&amp;utm_medium=newsFeed&amp;utm_campaign=newsFeed" rel="noopener">KI-Revolution bei Festplatten: Wie neue Materialien Speicherriesen schaffen</a></h3><p class="summary">Die jährlich generierten Datenmengen steigen stetig an, aber die Optimierung der Speicherdichte gestaltet sich schwierig. Haben japanische Forscher:innen jetzt eine Lösung für dieses Problem gefunden? weiterlesen auf t3n.de</p><div class="byline"><span class="source">t3n</span><time datetime="2026-12-19T13:35:00+01:00">13:35 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.golem.de/news/faa-flugsicherung-in-den-usa-bereitet-offenbar-umfassenden-ki-einsatz-vor-2612-216571.html" rel="noopener">FAA: Flugsicherung in den USA bereitet offenbar umfassenden KI-Einsatz vor</a></h3><p class="summary">Die FAA plant, in der Flugsicherung umfangreich KI einzusetzen. Dabei sollen Menschen nur noch in Notfällen eingreifen. (Luftfahrt, KI)</p><div class="byline"><span class="source">Golem</span><time datetime="2026-12-19T13:17:01+01:00">13:17 Uhr</time></div></li></ol></section>
+<footer class="page"><h2>Quellen-Status</h2><ul class="status"><li>dpa (2)</li><li>Reuters (DE) (1)</li><li>Reuters (EN) (10)</li><li>AFP (1)</li><li>tagesschau (57)</li><li>SPIEGEL (19)</li><li>ZEIT ONLINE (15)</li><li>n-tv (50)</li><li>Süddeutsche (15)</li><li>FAZ (165)</li><li>Deutschlandfunk (31)</li><li>Handelsblatt (50)</li><li>SPIEGEL Wirtschaft (20)</li><li>manager magazin (30)</li><li>WirtschaftsWoche (20)</li><li>Financial Times (9)</li><li>heise online (150)</li><li>Golem (40)</li><li>t3n (20)</li><li>Hacker News (16)</li><li>Ars Technica (20)</li></ul><p>Automatisch erzeugt am 20.12.2026 um 10:54 Uhr (CET). Alle Rechte an den verlinkten Inhalten liegen bei den jeweiligen Anbietern. <a href="archiv/index.html">Archiv</a></p></footer>
+</main></body></html>
