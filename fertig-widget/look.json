@@ -1,0 +1,6 @@
+{"level": 2, "use": "personal", "core": "which scheduled Claude tasks are finished, when, a short result, a link to the conversation; overdue or open ones in words", "asked": "none", "theme": null, "manner": null, "play": false, "build": "digest", "ideas": [
+{"name": "Task rows", "body": "list, one row per task with a state tag", "move": "tag", "holds": "the tag shows done, open or overdue", "own": false, "rows": "task name and time, under it the short result", "fit": 5, "calm": false},
+{"name": "Day lane", "body": "list with a lane of the day, a mark per task", "move": "lane", "holds": "the position on the lane shows the finish time", "own": false, "rows": "name, time, result", "fit": 3, "calm": false},
+{"name": "Task keys", "body": "keys, one filled field per task", "move": "keys", "holds": "a filled key shows a finished task", "own": false, "rows": "name over time in a key", "fit": 3, "calm": false},
+{"name": "Calm count", "body": "count of finished tasks over 1 box with rows", "move": "plate", "holds": "the number shows finished of all", "own": false, "rows": "name and time, result below", "fit": 4, "calm": true}
+]}
