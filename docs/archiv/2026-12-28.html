@@ -1,0 +1,458 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Nachrichten – 28.12.2026</title><style>:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --surface-alt: #f0f2f5;
+  --border: #dfe3e8;
+  --text: #14181d;
+  --text-muted: #5b6672;
+  --text-faint: #8a939e;
+  --accent: #a03c2f;
+  --accent-soft: #f5e7e4;
+  --shadow: 0 1px 2px rgba(16, 22, 28, 0.06), 0 4px 12px rgba(16, 22, 28, 0.04);
+  --radius: 10px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14171b;
+    --surface: #1c2026;
+    --surface-alt: #232830;
+    --border: #303740;
+    --text: #e8ebef;
+    --text-muted: #a3adb9;
+    --text-faint: #78828e;
+    --accent: #e8836f;
+    --accent-soft: #33231f;
+    --shadow: none;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.wrap {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 20px 72px;
+}
+
+/* --- Kopfbereich --- */
+
+header.page {
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+  margin-bottom: 28px;
+}
+
+header.page .wrap { padding-top: 34px; padding-bottom: 22px; }
+
+h1 {
+  margin: 0;
+  font-size: 1.9rem;
+  letter-spacing: -0.02em;
+}
+
+.dateline {
+  margin: 6px 0 0;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.meta {
+  margin: 14px 0 0;
+  color: var(--text-faint);
+  font-size: 0.82rem;
+}
+
+nav.categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+nav.categories a {
+  display: inline-block;
+  padding: 5px 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface-alt);
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+nav.categories a:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* --- Abschnitte --- */
+
+section { margin-bottom: 40px; scroll-margin-top: 16px; }
+
+h2 {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0 0 4px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--text);
+  font-size: 1.2rem;
+  letter-spacing: -0.01em;
+}
+
+h2 .count {
+  margin-left: auto;
+  color: var(--text-faint);
+  font-size: 0.78rem;
+  font-weight: 400;
+}
+
+.section-note {
+  margin: 8px 0 14px;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+/* --- Artikel --- */
+
+ol.stories {
+  list-style: none;
+  margin: 14px 0 0;
+  padding: 0;
+}
+
+li.story {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+li.story:last-child { border-bottom: none; }
+
+li.story h3 {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+li.story h3 a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+li.story h3 a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+p.summary {
+  margin: 6px 0 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.byline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  font-size: 0.78rem;
+  color: var(--text-faint);
+}
+
+.source {
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: var(--surface-alt);
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.also {
+  color: var(--text-faint);
+}
+
+.also a {
+  color: var(--text-faint);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.also a:hover { color: var(--accent); }
+
+/* --- Top-Themen --- */
+
+section.top {
+  padding: 20px 22px;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+section.top h2 {
+  border-bottom-color: var(--accent);
+  color: var(--accent);
+}
+
+section.top li.story { border-bottom-color: var(--border); }
+
+.badge {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* --- Fuß --- */
+
+footer.page {
+  margin-top: 48px;
+  padding-top: 22px;
+  border-top: 1px solid var(--border);
+  color: var(--text-faint);
+  font-size: 0.82rem;
+}
+
+footer.page h2 {
+  border: none;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  padding-bottom: 0;
+}
+
+ul.status {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+}
+
+ul.status li::before {
+  content: "●";
+  margin-right: 6px;
+  color: #3f9a52;
+}
+
+ul.status li.failed::before { color: #c2503f; }
+
+.empty {
+  margin: 14px 0;
+  padding: 16px;
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* --- Archiv --- */
+
+ul.archive {
+  list-style: none;
+  margin: 20px 0 0;
+  padding: 0;
+}
+
+ul.archive li {
+  padding: 11px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+ul.archive a {
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+ul.archive a:hover { color: var(--accent); }
+
+ul.archive .weekday {
+  margin-left: 8px;
+  color: var(--text-faint);
+  font-weight: 400;
+  font-size: 0.85rem;
+}
+
+a.back {
+  display: inline-block;
+  margin-top: 6px;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 560px) {
+  h1 { font-size: 1.5rem; }
+  .wrap { padding: 0 16px 48px; }
+}
+
+@media print {
+  body { background: #fff; }
+  nav.categories, footer.page { display: none; }
+  li.story { break-inside: avoid; }
+}
+</style></head><body>
+<header class="page"><div class="wrap"><h1>Nachrichtenüberblick</h1><p class="dateline">Montag, 28. Dezember 2026 · Stand 13:46 Uhr</p><p class="meta">138 Meldungen aus 20 Quellen · Zeitfenster 24 Stunden · 1 Quelle nicht erreichbar</p><nav class="categories"><a href="#agenturen">Agenturen</a><a href="#deutschland">Deutschland &amp; Welt</a><a href="#wirtschaft">Wirtschaft &amp; Finanzen</a><a href="#tech">Tech &amp; IT</a></nav></div></header>
+<main class="wrap">
+<section class="top" id="top-themen"><h2>Top-Themen</h2><p class="section-note">Meldungen, über die mehrere Quellen gleichzeitig berichten.</p><ol class="stories"><li class="story"><h3><a href="https://www.deutschlandfunk.de/deutsche-ruestungsexporte-erreichen-2026-rekordwert-100.html" rel="noopener">Anfrage der Linken - Deutsche Rüstungsexporte erreichen 2026 Rekordwert</a></h3><p class="summary">Die Bundesregierung hat in diesem Jahr Rüstungsexporte im Umfang von mehr als 20 Milliarden Euro genehmigt.</p><div class="byline"><span class="source">Deutschlandfunk</span><span class="badge">2 Quellen</span><time datetime="2026-12-28T13:32:51+01:00">13:32 Uhr</time><span class="also">auch bei <a href="https://www.sueddeutsche.de/politik/bundesregierung-ruestungsexporte-rekord-ukraine-israel-li.3600890" rel="noopener">Süddeutsche</a></span></div></li>
+<li class="story"><h3><a href="https://www.manager-magazin.de/unternehmen/tech/sam-altman-baut-der-openai-chef-seine-ranch-in-kalifornien-zu-einer-doomsday-festung-um-a-09f8e6c2-9e50-4c3e-a33e-92bc27711cca#ref=rss" rel="noopener">Sam Altman: Baut der OpenAI-Chef seine Ranch in Kalifornien zu einer Doomsday-Festung um?</a></h3><p class="summary">Immer wieder warnt er vor den Gefahren künstlicher Intelligenz. Nun schildert die „New York Times“, wie OpenAI-Chef Sam Altman sein Anwesen in Kalifornien offenbar zu einer Prepper-Burg umbaut.</p><div class="byline"><span class="source">manager magazin</span><span class="badge">2 Quellen</span><time datetime="2026-12-28T10:58:00+01:00">10:58 Uhr</time><span class="also">auch bei <a href="https://www.spiegel.de/wirtschaft/sam-altman-baut-der-openai-chef-seine-ranch-in-kalifornien-zu-einer-doomsday-festung-um-a-9219d756-b1e1-473a-9519-5705702c5fa6#ref=rss" rel="noopener">SPIEGEL Wirtschaft</a></span></div></li>
+<li class="story"><h3><a href="https://www.manager-magazin.de/finanzen/geldanlage/carl-icahn-grossinvestor-ist-offenbar-kein-milliardaer-mehr-a-8e09da09-fc35-466f-aa37-53681d3c4f39#ref=rss" rel="noopener">Carl Icahn: Großinvestor ist offenbar kein Milliardär mehr</a></h3><p class="summary">Einst stand er Pate für den skrupellosen Börsenspekulanten Gordon Gekko im Hollywoodstreifen „Wall Street“. Inzwischen hat der US-Amerikaner Carl Icahn offenbar den Großteil seines Vermögens verloren.</p><div class="byline"><span class="source">manager magazin</span><span class="badge">2 Quellen</span><time datetime="2026-12-28T07:47:00+01:00">07:47 Uhr</time><span class="also">auch bei <a href="https://www.spiegel.de/wirtschaft/carl-icahn-grossinvestor-ist-offenbar-kein-milliardaer-mehr-a-6446ff4c-d6ed-4629-9a41-6e9b541799e5#ref=rss" rel="noopener">SPIEGEL Wirtschaft</a></span></div></li></ol></section>
+<section id="agenturen"><h2>Agenturen<span class="count">18 Meldungen</span></h2><ol class="stories"><li class="story"><h3><a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVU5XWUs4cmNBOHljZUhlbFZjQXlnWHFQMkMxSlNZbkFWajQ0b2FiVlRBYm1LUU5HbHE1UHRvcVpCYTVpanA4TFBzSlBpcTYwcGRNbkhSbEQ0enVuSDg0X2pMNXJ1XzBoUG9mVHI3eWM2X29Ya1ZCSlJVbXlOVlRNTG5WRWtSZUlkR1lyU0JLOHkwaU5FZXNxakk4WE5FcGRMX243VW9sTGNsT3VKRW1YNVRFN0NXRTZaalNLcGFxMDVvV0hRS3kyWERYTFQwMEZNbUYwaFgyYi1WT0k?oc=5" rel="noopener">Badischer »Lake Ontario« wird zum Medienspektakel – und soll bleiben - Spiegel</a></h3><p class="summary">Badischer »Lake Ontario« wird zum Medienspektakel – und soll bleiben Spiegel</p><div class="byline"><span class="source">dpa</span><time datetime="2026-12-28T13:28:00+01:00">13:28 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5" rel="noopener">US strikes Cuban military targets in long-threatened operation - Reuters</a></h3><p class="summary">US strikes Cuban military targets in long-threatened operation Reuters</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2026-12-28T13:27:38+01:00">13:27 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxPVGJBcVdpc19veWFuVXZYVDlaaXRKTmdQekJrcGprX2ZXVHJ3R2lDYjBncEhlSUk1MnhvVVhtdkFWaHVMcXZVSmdiWklDSTVqemhWbERuTGRMLV83S2JCMDdKS0JpQlVRVGxNYlc3TE5oaV9Kd3dCY0tKUzI4SFhSQXdUcjA?oc=5" rel="noopener">China banks lift cybersecurity as firm says ‘we did come under attack’ - The Next Web</a></h3><p class="summary">China banks lift cybersecurity as firm says ‘we did come under attack’ The Next Web</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2026-12-28T12:13:39+01:00">12:13 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5" rel="noopener">Singapore prosecutors charge Megaspeed in case linked to Nvidia chips - Reuters</a></h3><p class="summary">Singapore prosecutors charge Megaspeed in case linked to Nvidia chips Reuters</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2026-12-28T11:56:26+01:00">11:56 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxNWFFEVXZqUkVEVldjSzhOVTVpQUhqenlOb0tuYTlaVWdZSkNyUk1FTDYxXy1WcF80Mi1qdFpEOW9QS3NuV04ybWZIQk8xSlV1Zk9PU3lYUTVvdnpmYzU2MDA3M2REdUE3TjFnVkZ0RzdkNzhZeFFwM01kYlYtYVJGZGJEbTdUYy1MeXpLcEFQenhJNlpjX0ZQcmtEcU5yTUdvQnc?oc=5" rel="noopener">Ousted PM Sheikh Hasina is barred from entering Bangladesh as 7 are killed in clashes - NBC News</a></h3><p class="summary">Ousted PM Sheikh Hasina is barred from entering Bangladesh as 7 are killed in clashes NBC News</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2026-12-28T11:36:00+01:00">11:36 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOdzlfaDFKRnBhSERhTWtoc3RQNXRoQThsWDU0R1ZTbnBPWnE4MjNTQy1pNFU0cEVDZUNVdUQwNkM4RzFtandfVVRJUlpUNUxJV3JXc0FhZW1DM2VfZ3U3aVlKNzdkYkdjZVJWa201cXBzQ29ocDU1Mmdwd3o5a1kwV0tPbFdtbldFNDlvVWpKdU9ESFNFY1BlbkYxdVNkd0RWZVJCeHR6OXpNWkpyakEtY0xDYXotUXpCaTI4eQ?oc=5" rel="noopener">EXCLUSIVE: Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say - Reuters</a></h3><p class="summary">EXCLUSIVE: Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say Reuters</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2026-12-28T11:10:57+01:00">11:10 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxQb3pKN0U0VzNBNnJva3lubm1lY21pUjE5dmFYbk5XLXRBZEVmTUlvZmh2RDhsTXZheUVTNW9sRWl0YVk3YkRWdHUyTnFuM29qWXBXNU55RUlFOElDQjdGc2xHYTk1ZVoyeGx1UjNVZ3gyMG56cTVweURsUTdSSU5RNnVKU1VhUEMxRWQ3VXAzZ2FhZFRtTU5MRGNkZTNCTkZJZkNORUI5NExJWE5JZlJyM2pkaEdLTkhodkJhV1RveDBXa0VqM2wwLXI0LTY3SjZvSFl6VzhTRmttdlBHLWl6SXFR?oc=5" rel="noopener">d-you«: Wie der neue App-Ausweis Geldwäschern Tür und Tor öffnet - Spiegel</a></h3><p class="summary">d-you«: Wie der neue App-Ausweis Geldwäschern Tür und Tor öffnet Spiegel</p><div class="byline"><span class="source">dpa</span><time datetime="2026-12-28T11:03:00+01:00">11:03 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5" rel="noopener">Stocks falter on chip worries; US attack on Cuba lifts dollar - Reuters</a></h3><p class="summary">Stocks falter on chip worries; US attack on Cuba lifts dollar Reuters</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2026-12-28T11:01:06+01:00">11:01 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMHhjX1BBOTBPVzJqWnhLQjBmMUQ4M3pYUmFDbUVKZU5hZjQ4Q2J4RURhRlZ3S2lDSXFtM1FIbHFwSTNYZzRSd21ESW5pWUxoWmtReFRBY1B2R2N0alBXbGpfWlZBNUtiM0dCNXdOa0trWTVDaU5uTlllVVBqd3o4am5mbHg4RTJncjBnZUZ0d1FIX1ZSZnQxRXBWRTEtXzE1ZURRUFByV0g?oc=5" rel="noopener">Russia to redirect LNG supplies away from Europe as EU ban looms - Reuters</a></h3><p class="summary">Russia to redirect LNG supplies away from Europe as EU ban looms Reuters</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2026-12-28T10:13:43+01:00">10:13 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ2tyZ0w1c2oxRFNMaDI2blB0Q3RQQU9JdURTc0FlNC1HN193aEZobTM2SFJhTFBGT2ZTS1Z6RnJpUE12THM0MnRpZXYyb3NuMFV3SlVNM1pUX1RLSU85SnRzZGpWZzdLNDBNVWg0MHdfdWZ0Vl9iWFVjSDJvNGVHMFRobmdqQWlQenRyNnNNY1JtSGFNbnBGQkxTNm0wd0RvZm8teW4xRnk4Zlp4aWlxNktsSUxYdzkxTEpFbGZpdGFONGIyQnhEYnc4aG8?oc=5" rel="noopener">Hauseinsturz in Leverkusen – toter Mensch in Trümmern gefunden - Spiegel</a></h3><p class="summary">Hauseinsturz in Leverkusen – toter Mensch in Trümmern gefunden Spiegel</p><div class="byline"><span class="source">Reuters (DE)</span><time datetime="2026-12-28T09:46:00+01:00">09:46 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUEpfS0lWMU1zQmtXZHdlLUpmSXJOOHEyTHR1OUpDOEg4QlN2LWxwbUhReFZXSlRONFlTc3pQa2VIOWNJTHI2a1pTaDRIMGdfZ0lUOTF3aGNLNm12Q1hBbWp3aTZMUXc4SFNXS2dqQUZYZlIxd095ZHR3NmR2ajlvQVdia1VoMTEtR2ZCdUhSbmxaSW10QVB5NnNKWXFiLXo4T1VseUtQT0E?oc=5" rel="noopener">Ein Jahr nach dem Blackout in Berlin: Giffey will stillgelegtes ICC zum Lagezentrum machen - Tagesspiegel</a></h3><p class="summary">Ein Jahr nach dem Blackout in Berlin: Giffey will stillgelegtes ICC zum Lagezentrum machen Tagesspiegel</p><div class="byline"><span class="source">dpa</span><time datetime="2026-12-28T07:44:00+01:00">07:44 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDVBU2FmeGFhTzlGUjBhMmxkU0lzM1JZZ2d1YlNrRkJ2cEdmM0V3dE9oTnBpTmdJUnNueUZzYk9tam1XUTlMd2tsSlJfNDdsd2U3WTFhdGVzOEJ1WmpUdzYyU0FhQldnTWlxYUxuVlFYMGZPOUJEWC1BampQNVVGT3gwVVpyQURFWkI4Q2JzNWh5b1lIQ1VTakM0R2R2NkFBRVMyVmIzd1lhcDBBYzBtWVpZd1dVMUp2UHBpbVV2MjdjVFdjbzA5Sg?oc=5" rel="noopener">Israel military denies strikes that caused large fire near Beirut - Reuters</a></h3><p class="summary">Israel military denies strikes that caused large fire near Beirut Reuters</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2026-12-28T06:36:14+01:00">06:36 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZUgyS09fVm16V2E0Wnk2SnRuc0dFM3ZVOURPc1lDbWoxSF9Cc2EwOUdwa3QteGJkWlFILWdocEtkalExTUZWX2Y2dWtjeDdZbVR6X3prSS1HRXlBZlJpamJlTlYzZXc3cW14T1VrT3hfcl94aGpUd1lzdERaVG5xYjRHZnJFcUlpRm1YWG01bndsVFpPS29qMmdscmhWMkNlbjdwNGlaX0JyUQ?oc=5" rel="noopener">Nuggets&#x27; stars play big in cruising to win over Pacers - Reuters</a></h3><p class="summary">Nuggets&#x27; stars play big in cruising to win over Pacers Reuters</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2026-12-28T05:55:32+01:00">05:55 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTmF3a00xRDRHUGNhbHFjTzdIczNZQ3U3bmsyUXlEelFoSFpRbEZiNDd0N1lsVXhfS2p4LTNVd09DajhXTVA0cGRDRUtWMEhHSVNyRHFXQkY5bjBURWo0NW9JOHlIaXpIN0JZQ2ZKSURtZWpzRHVTQnJuWE8wZ2NDZWVwZHJCMlViUlRDekJCZTJUX2N6Q291ckVwTHZDeVBmU2ZpTmk3UktoYkk?oc=5" rel="noopener">Tyrese Maxey powers 76ers past Clippers for L.A. sweep - Reuters</a></h3><p class="summary">Tyrese Maxey powers 76ers past Clippers for L.A. sweep Reuters</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2026-12-28T05:52:46+01:00">05:52 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxObEJPNUJWRmxsLTNlSVhJMDhET0lSVUstYlhlNGZJWVMweHpVY0E2RkJOUUZrWUMtRGxScGlsZ2JCcW9CZGliaUdESTZFOG9XZ0t5TVNYUzJEWnZSU21LenRfaktjbXJuekNfN3VsWG9PVGFTM2ppbUhoTGJKNHZfYUx3VG93S3JUeUxkdlYzSGxnOFdEN3VUMzBZRVkzZUl3RWR3?oc=5" rel="noopener">India&#x27;s Yes Bank rises as Japan&#x27;s SMFG aims to increase stake - Reuters</a></h3><p class="summary">India&#x27;s Yes Bank rises as Japan&#x27;s SMFG aims to increase stake Reuters</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2026-12-28T05:23:51+01:00">05:23 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5" rel="noopener">Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters</a></h3><p class="summary">Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander Reuters</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2026-12-28T04:37:25+01:00">04:37 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxOYkJpLXpoWHI2MXNLeDdqSTVGVTQ0Ui0xRU4tbW04ZjhOdmw5dDUwMUNHVkVGdndPX1RmM2plTXV0YzVBX2NEMlZybDNKVG1MNGljUldmMmNIZ1FWZWtMLXZQS3VNWFlkeE1vdl9XdlhNNHgwOERNNGxZbjJJNUdHOEl3X09nMmM3SEIzQg?oc=5" rel="noopener">34 Menschen im Norden Mosambiks enthauptet - Politik - SZ.de - SZ.de</a></h3><p class="summary">34 Menschen im Norden Mosambiks enthauptet - Politik - SZ.de SZ.de</p><div class="byline"><span class="source">dpa</span><time datetime="2026-12-27T20:54:43+01:00">20:54 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxQUlRmbmxTTG15eWVFaTFHSWVzb2xWMzRSWGxhNVNVSEpTZllaUU5FeGp0S054R1NnOTlyNFdFYzlEX29mRXFtYnNsTW9fTTh1aHcyRTVGckd6aDFwS2k2VmVLTmkzWTZHaUNyRWp3ZkVxdEowc1EtVzgwZExVWkl1UHhTOEpha1RKbVhXYTRqeXEtOGxmbWp1OWlzNm1IVVlzZGktUm40X1Z4enFBLUE?oc=5" rel="noopener">„Stehe für politische Inszenierung nicht zur Verfügung“ Vonovia-Chef will nicht mehr mit Berliner Linke sprechen - Tagesspiegel</a></h3><p class="summary">„Stehe für politische Inszenierung nicht zur Verfügung“ Vonovia-Chef will nicht mehr mit Berliner Linke sprechen Tagesspiegel</p><div class="byline"><span class="source">dpa</span><time datetime="2026-12-27T15:15:00+01:00">15:15 Uhr</time></div></li></ol></section>
+<section id="deutschland"><h2>Deutschland &amp; Welt<span class="count">40 Meldungen</span></h2><ol class="stories"><li class="story"><h3><a href="https://www.deutschlandfunk.de/deutsche-ruestungsexporte-erreichen-2026-rekordwert-100.html" rel="noopener">Anfrage der Linken - Deutsche Rüstungsexporte erreichen 2026 Rekordwert</a></h3><p class="summary">Die Bundesregierung hat in diesem Jahr Rüstungsexporte im Umfang von mehr als 20 Milliarden Euro genehmigt.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2026-12-28T13:32:51+01:00">13:32 Uhr</time><span class="also">auch bei <a href="https://www.sueddeutsche.de/politik/bundesregierung-ruestungsexporte-rekord-ukraine-israel-li.3600890" rel="noopener">Süddeutsche</a></span></div></li>
+<li class="story"><h3><a href="https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-kubas-praesident-begrenzter-brand-und-ein-verletzter-faz-19444916.html" rel="noopener">USA unter Trump: Kubas Präsident: „begrenzter Brand“ und ein Verletzter</a></h3><p class="summary">Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ</p><div class="byline"><span class="source">FAZ</span><time datetime="2026-12-28T13:40:09+01:00">13:40 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html" rel="noopener">Liveblog zum US-Angriff: ++ Kuba will militärische Eskalation vermeiden ++</a></h3><p class="summary">Kubas Präsident Diaz-Canel will eine militärische Eskalation vermeiden - und hat die US-Begründung für die Angriffe zurückgewiesen. Laut US-Außenminister Rubio richtete sich die Attacke gegen ein Drohnenprogramm.</p><div class="byline"><span class="source">tagesschau</span><time datetime="2026-12-28T13:40:03+01:00">13:40 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/news/2026-12/28/suche-nach-ueberlebenden-uns-laeuft-die-zeit-davon" rel="noopener">Hauseinsturz in Leverkusen: Suche nach Überlebenden: «Uns läuft die Zeit davon»</a></h3><p class="summary">None</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2026-12-28T13:36:53+01:00">13:36 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-lufthansa-kabinenpersonal-laesst-tarifpaket-scheitern-faz-200452404.html" rel="noopener">Business-Ticker: Lufthansa-Kabinenpersonal lässt Tarifpaket scheitern</a></h3><p class="summary">Macht Sam Altman aus seiner Ranch eine Prepper-Burg? +++ Nahles: „2027 ⁠wird für den Arbeitsmarkt ein maues Jahr“ +++ alle Neuigkeiten im Unternehmen-Liveblog</p><div class="byline"><span class="source">FAZ</span><time datetime="2026-12-28T13:36:19+01:00">13:36 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/politik/ausland/2026-12/us-angriff-kuba-donald-trump-militaerschlag-havanna-reaktionen-gxe" rel="noopener">US-Angriff auf Kuba: US-Angriff auf Kuba stößt international auf Kritik</a></h3><p class="summary">China, Russland und der Iran verurteilen das US-Vorgehen gegen Kuba, Frankreich ruft zur Mäßigung auf. Kubas Staatschef pocht auf das Recht auf Selbstverteidigung.</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2026-12-28T13:35:13+01:00">13:35 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/news/2026-12/28/autofahrerin-mit-4-33-promille-hinter-dem-steuer" rel="noopener">Auffällige Fahrweise: Autofahrerin mit 4,33 Promille hinter dem Steuer</a></h3><p class="summary">None</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2026-12-28T13:33:29+01:00">13:33 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/us-praesident-trump-haben-ziele-in-havanna-angegriffen-kuba-wirft-usa-verstoss-gegen-das-voelkerrech-100.html" rel="noopener">Militäroperation - US-Präsident Trump: Haben Ziele in Havanna angegriffen - Kuba wirft USA Verstoß gegen das Völkerrecht vor</a></h3><p class="summary">Die USA haben nach Angaben von Präsident Trump Ziele in Kuba angegriffen. Er erklärte auf seinem Online-Dienst Truth Social, das US-Militär habe eine Militäranlage und eine Marinewerft im Hafen von Havanna zerstört. Kuba warf den USA einen Verstoß gegen das Völkerrecht vor.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2026-12-28T13:32:51+01:00">13:32 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/union-spricht-bei-us-attacke-auf-kuba-von-ernst-zu-nehmenden-sorgen-spd-sieht-voelkerrechtsbruch-100.html" rel="noopener">Militärische Eskalation - Union spricht bei US-Attacke auf Kuba &quot;von ernst zu nehmenden Sorgen&quot;, SPD sieht Völkerrechtsbruch</a></h3><p class="summary">In Deutschland hat der US-Angriff auf Kuba unterschiedliche Reaktionen hervorgerufen.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2026-12-28T13:32:51+01:00">13:32 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/vierstoeckiges-haus-in-leverkusen-eingestuerzt-suche-nach-vermissten-dauert-an-100.html" rel="noopener">Nordrhein-Westfalen - Vierstöckiges Haus in Leverkusen eingestürzt - Suche nach Vermissten dauert an</a></h3><p class="summary">Nach dem Einsturz eines Mehrfamilienhauses in Leverkusen suchen Einsatzkräfte in den Trümmern weiter nach Vermissten. Nordrhein-Westfalens Innenminister Reul sagte am Unglücksort, ein Toter sei geborgen worden.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2026-12-28T13:32:51+01:00">13:32 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/russlands-staatschef-putin-empfaengt-slowakischen-premier-fico-im-kreml-100.html" rel="noopener">Unangekündigtes Treffen - Russlands Staatschef Putin empfängt slowakischen Premier Fico im Kreml</a></h3><p class="summary">Der russische Staatschef Putin hat den slowakischen Ministerpräsidenten Fico zu einem unangekündigten Treffen im Kreml empfangen.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2026-12-28T13:32:51+01:00">13:32 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/chronologie-von-us-interventionen-in-lateinamerika-100.html" rel="noopener">Kein Einzelfall - Chronologie von US-Interventionen in Lateinamerika</a></h3><p class="summary">Der US-Angriff auf das kommunistisch regierte Kuba reiht sich ein in eine jahrzehntelange Serie militärischer Interventionen Washingtons in Lateinamerika ein. Zum Teil wurde direkt eingegriffen, oder es wurden Umstürze unterstützt etwa mit Hilfe der CIA.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2026-12-28T13:32:51+01:00">13:32 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/premier-eisenkot-setzt-nach-erneuten-ausschreitungen-arbeitsgruppe-gegen-gewalt-ein-100.html" rel="noopener">Israel - Premier Eisenkot setzt nach erneuten Ausschreitungen Arbeitsgruppe gegen Gewalt ein</a></h3><p class="summary">Der israelische Ministerpräsident Eisenkot hat nach erneuten Ausschreitungen von Regierungsgegnern die Einrichtung einer Kommission gegen &quot;Gewalt und Aufwiegelung&quot; angeordnet.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2026-12-28T13:32:51+01:00">13:32 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/vier-tote-bei-israelischen-angriffen-im-gazastreifen-108.html" rel="noopener">Zivilschutz - Vier Tote bei israelischen Angriffen im Gazastreifen</a></h3><p class="summary">Bei neuen israelischen Angriffen im Gazastreifen sind nach palästinensischen Angaben vier Menschen getötet worden.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2026-12-28T13:32:51+01:00">13:32 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/studentenlisten-kandidat-saicic-gewinnt-praesidentenwahl-in-serbien-116.html" rel="noopener">Abstimmung - Studentenlisten-Kandidat Saicic gewinnt Präsidentenwahl in Serbien</a></h3><p class="summary">In Serbien hat der Kandidat der Studentenliste, Saičić, die Präsidentschaftswahl gewonnen. Wie die Wahlkommission in Belgrad mitteilte, sind inzwischen fast alle Stimmen ausgezählt. Saičić erhielt demnach knapp 85 Prozent.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2026-12-28T13:32:51+01:00">13:32 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/fruehere-regierungschefin-von-bangladesch-an-rueckkehr-in-ihr-heimatland-gehindert-104.html" rel="noopener">Asien - Frühere Regierungschefin von Bangladesch an Rückkehr in ihr Heimatland gehindert</a></h3><p class="summary">Die vor zwei Jahren gestürzte Regierungschefin von Bangladesch, Hasina, ist nach eigenen Angaben an einer Rückkehr aus dem Exil gehindert worden.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2026-12-28T13:32:51+01:00">13:32 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/singapur-klagt-cloud-anbieter-megaspeed-an-100.html" rel="noopener">Mutmaßlicher Schmuggel von Nvidia-Chips - Singapur klagt Cloud-Anbieter Megaspeed an</a></h3><p class="summary">Im Zusammenhang mit der Spionage-Affäre beim US-Konzern Nvidia ist in Singapur Anklage gegen sieben Unternehmen erhoben worden.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2026-12-28T13:32:51+01:00">13:32 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/unser-blick-in-medien-weltweit-am-28-12-100.html" rel="noopener">Ungarn, Indien, Ghana - Unser Blick in Medien weltweit am 28.12.2026</a></h3><p class="summary">In Ungarn gibt es nach dem Tod einer Frau in der Notaufnahme eines Krankenhauses Morddrohungen gegen Ärzte. Die indische Präsidentin Droupadi Murmu hat Kinder und Jugendliche für besondere Leistungen mit einem nationalen Preis ausgezeichnet. Im westafrikanischen Ghana haben Ärzte 97 Menschen kostenlos an den Augen …</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2026-12-28T13:32:51+01:00">13:32 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/news/2026-12/28/43-kugelbomben-in-wohnung-mit-baby-entdeckt" rel="noopener">Illegales Feuerwerk: 43 Kugelbomben in Wohnung mit Baby entdeckt</a></h3><p class="summary">None</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2026-12-28T13:32:30+01:00">13:32 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/news/2026-12/28/mehrere-orte-mit-boellerverboten-zum-jahreswechsel" rel="noopener">Silvester: Mehrere Orte mit Böllerverboten zum Jahreswechsel</a></h3><p class="summary">None</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2026-12-28T13:32:19+01:00">13:32 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/politik/ausland/2026-12/miguel-diaz-canel-kuba-us-angriff-reaktion-gxe" rel="noopener">Miguel Díaz-Canel: Kubas Präsident will militärische Eskalation vermeiden</a></h3><p class="summary">Nach dem US-Angriff auf Kuba bezeichnet Präsident Díaz-Canel sein Land als »friedliebend« und plädiert gegen eine Eskalation. Er betont aber das Recht auf Verteidigung.</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2026-12-28T13:31:22+01:00">13:31 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/news/2026-12/28/grippe-und-corona-faelle-in-rheinland-pfalz-steigen-weiter" rel="noopener">Krankheitswelle: Grippe- und Corona-Fälle in Rheinland-Pfalz steigen weiter</a></h3><p class="summary">None</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2026-12-28T13:30:30+01:00">13:30 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/video/2026-12/leverkusen-einsturz-mehrfamilienhaus-herbert-reul" rel="noopener">Leverkusen: Wohnhaus in Leverkusen eingestürzt</a></h3><p class="summary">Im Leverkusener Stadtteil Alkenrath ist ein vierstöckiges Mehrfamilienhaus eingestürzt. Die Ursache des Einsturzes ist unklar.</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2026-12-28T13:28:31+01:00">13:28 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.spiegel.de/panorama/lake-ontario-in-lahr-baggersee-wird-zum-medienspektakel-und-soll-bleiben-a-0c703a59-09db-42ec-be3e-5f80d42f0929#ref=rss" rel="noopener">»Lake Ontario« in Lahr: Baggersee wird zum Medienspektakel – und soll bleiben</a></h3><p class="summary">Trump benennt den Ontariosee um, die Stadt Lahr schlägt mit satirischer Geste zurück. Aus Kanada kommt viel Zuspruch, in Deutschland sind Künstler und Amt gerührt. Seinen neuen Namen am Ufer soll der Baggersee wohl behalten.</p><div class="byline"><span class="source">SPIEGEL</span><time datetime="2026-12-28T13:28:00+01:00">13:28 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/politik/ausland/2026-12/easa-kuba-fluege-airlines-usa-gxe" rel="noopener">Europäische Agentur für Flugsicherheit: Europäische Airlines sollen Kuba-Flüge bis zum 4. Januar aussetzen</a></h3><p class="summary">Die EU-Agentur für Flugsicherheit rät europäischen Airlines, vorerst nicht nach Kuba zu fliegen. Weitere Angriffe sowie Flugabwehrsysteme stellten ein hohes Risiko dar.</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2026-12-28T13:27:47+01:00">13:27 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/us-angriff-kuba-maerkte-100.html" rel="noopener">Was der US-Angriff auf Kuba für die Finanzmärkte bedeutet</a></h3><p class="summary">Der US-Angriff auf Kuba verschärft die geopolitische Lage. Während der DAX recht robust bleibt, geraten Kryptowährungen unter Druck. Was bedeutet die Eskalation für die Finanzmärkte? Von Michelle Goddemeier.</p><div class="byline"><span class="source">tagesschau</span><time datetime="2026-12-28T13:23:34+01:00">13:23 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/news/2026-12/28/16-4-millionen-euro-fuer-kommunale-projekte-in-sachsen-anhalt" rel="noopener">Finanzen: 16,4 Millionen Euro für kommunale Projekte in Sachsen-Anhalt</a></h3><p class="summary">None</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2026-12-28T13:21:15+01:00">13:21 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html" rel="noopener">Angriffe der USA: Was Trump von Kuba verlangt</a></h3><p class="summary">Offiziell begründete US-Präsident Trump den Militärschlag gegen Kuba mit dessen Raketen- und Drohnenarsenal. Doch zwischen Washington und Havanna gibt es noch weitere Streitpunkte. Von Samuel Jackisch.</p><div class="byline"><span class="source">tagesschau</span><time datetime="2026-12-28T13:20:38+01:00">13:20 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.faz.net/aktuell/rhein-main/wirtschaft/schlechte-chefs-erkennen-diese-drei-typen-gibt-es-accg-201681694.html" rel="noopener">Tyrann auf Führungsebene: Woran erkenne ich einen schlechten Chef?</a></h3><p class="summary">Wutausbrüche, Entscheidungsunfähigkeit und großes Ego: Coachin Daniela Elsner über die verschiedenen Typen schlechter Chefs und Taktiken, mit ihnen umzugehen.</p><div class="byline"><span class="source">FAZ</span><time datetime="2026-12-28T13:20:30+01:00">13:20 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-kuba-militaerschlag-bundesregierung-reaktionen-li.3593852" rel="noopener">USA: Bundesregierung vermeidet direkte Kritik an USA – Zweifel an Rechtmäßigkeit des Angriffs</a></h3><p class="summary">Man gehe davon aus, dass die USA ihren Partnern die Hintergründe noch darlegen werden, heißt es aus Berlin. Kuba verurteilt die US-Luftangriffe als „ungerechtfertigten Aggressionsakt“.</p><div class="byline"><span class="source">Süddeutsche</span><time datetime="2026-12-28T13:19:03+01:00">13:19 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/news/2026-12/28/ueberfaelle-auf-tankstellen-verdaechtiger-in-untersuchungshaft" rel="noopener">Kriminalität: Überfälle auf Tankstellen: Verdächtiger in Untersuchungshaft</a></h3><p class="summary">None</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2026-12-28T13:18:55+01:00">13:18 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.faz.net/aktuell/sport/fussball/juergen-klopp-und-das-dfb-team-wie-sein-trick-2027-funktionieren-soll-accg-201796289.html" rel="noopener">DFB-Team unter Klopp: Fang mich, wenn du kannst</a></h3><p class="summary">Unter dem neuen Bundestrainer hat das Nationalteam kräftig beschleunigt. Bei der Frage, wie es 2027 weitergeht, wird es auf dieses Tempo ankommen – und darauf, wie ein Trick (weiter) funktioniert.</p><div class="byline"><span class="source">FAZ</span><time datetime="2026-12-28T13:18:34+01:00">13:18 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/news/2026-12/28/hessen-mobil-investiert-2026-halbe-milliarde-euro-in-strassen" rel="noopener">Verkehr: Hessen Mobil investiert 2026 halbe Milliarde Euro in Straßen</a></h3><p class="summary">None</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2026-12-28T13:18:29+01:00">13:18 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.spiegel.de/ausland/donald-trump-verkuendet-angriff-auf-kuba-zerstoerung-von-militaereinrichtungen-in-havanna-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss" rel="noopener">Liveticker: Bundesregierung äußert Zweifel an Einhaltung des Völkerrechts bei US-Angriff</a></h3><p class="summary">In einem dürren Statement geht die Bundesregierung auf Abstand zum US-Angriff gegen Kuba – völkerrechtliche Bedenken inklusive. Und: Exilkubaner in Florida feiern die Attacke. Alle Entwicklungen in der Live-Analyse.</p><div class="byline"><span class="source">SPIEGEL</span><time datetime="2026-12-28T13:17:00+01:00">13:17 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.sueddeutsche.de/panorama/leverkusen-explosion-hauseinsturz-vermisste-unglueck-li.3601878" rel="noopener">Leverkusen: Als wäre das Haus weggesprengt worden</a></h3><p class="summary">In Leverkusen ist ein vierstöckiges Haus explodiert, und es ist nichts mehr übrig, kein Fassadenrest, keine Mauerteile, nur Trümmer. Ein Mensch ist gestorben, mindestens elf werden vermisst. Den Nachbarn fällt nur ein Wort ein: „Schock“.</p><div class="byline"><span class="source">Süddeutsche</span><time datetime="2026-12-28T13:13:54+01:00">13:13 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.faz.net/aktuell/politik/usa-unter-trump/trump-greift-kuba-an-wie-begruendet-er-den-militaerschlag-auf-havanna-accg-201809182.html" rel="noopener">Fragen und Antworten: Warum Trump jetzt Kuba angreift</a></h3><p class="summary">Erstmals seit Jahrzehnten greifen die USA Kuba direkt an. Trump begründet das mit einer angeblichen Bedrohung durch kubanische Drohnen. Was steckt dahinter?</p><div class="byline"><span class="source">FAZ</span><time datetime="2026-12-28T13:13:27+01:00">13:13 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.n-tv.de/shopping-und-service/Leasingrate-fuer-Citroen-C5-Aircross-faellt-unter-200-Euro-article23100340.html" rel="noopener">Die Auto-Angebote der Woche: Leasingrate für Citroën C5 Aircross fällt unter 200 Euro</a></h3><p class="summary">Neues Auto gesucht? Dann ist Leasing eine Überlegung wert. Unter den aktuellen Top-Angeboten sind Modelle von VW, Fiat und Nissan.</p><div class="byline"><span class="source">n-tv</span><time datetime="2026-12-28T13:13:00+01:00">13:13 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.faz.net/video/tote-bei-ausschreitungen-hasina-an-grenze-abgewiesen-201809942.html" rel="noopener">Bangladesch: Tote bei Ausschreitungen: Hasina an Grenze abgewiesen</a></h3><p class="summary">Vor der Rückkehr der ehemaligen Regierungschefin ist es zu schweren Zusammenstößen gekommen.</p><div class="byline"><span class="source">FAZ</span><time datetime="2026-12-28T13:12:20+01:00">13:12 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html" rel="noopener">Liveblog: Mehrfamilienhaus in Leverkusen eingestürzt</a></h3><p class="summary">In Leverkusen ist ein Mehrfamilienhaus teilweise eingestürzt. Die Feuerwehr geht von elf Vermissten aus. Vor dem Einsturz wurden der Polizei Explosionsgeräusche gemeldet.</p><div class="byline"><span class="source">tagesschau</span><time datetime="2026-12-28T13:05:00+01:00">13:05 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.faz.net/aktuell/gesellschaft/tiere/hundewelpe-max-ist-neuer-mitbewohner-bei-papst-leo-xiv-accg-201809884.html" rel="noopener">Chow-Chow: Hundewelpe Max ist neuer Mitbewohner bei Papst Leo XIV.</a></h3><p class="summary">Eigentlich ist Tierhaltung im Vatikan verboten. Nun ist dort aber offenbar ein Hundewelpe namens Max eingezogen.</p><div class="byline"><span class="source">FAZ</span><time datetime="2026-12-28T13:03:30+01:00">13:03 Uhr</time></div></li></ol></section>
+<section id="wirtschaft"><h2>Wirtschaft &amp; Finanzen<span class="count">40 Meldungen</span></h2><ol class="stories"><li class="story"><h3><a href="https://www.manager-magazin.de/unternehmen/tech/sam-altman-baut-der-openai-chef-seine-ranch-in-kalifornien-zu-einer-doomsday-festung-um-a-09f8e6c2-9e50-4c3e-a33e-92bc27711cca#ref=rss" rel="noopener">Sam Altman: Baut der OpenAI-Chef seine Ranch in Kalifornien zu einer Doomsday-Festung um?</a></h3><p class="summary">Immer wieder warnt er vor den Gefahren künstlicher Intelligenz. Nun schildert die „New York Times“, wie OpenAI-Chef Sam Altman sein Anwesen in Kalifornien offenbar zu einer Prepper-Burg umbaut.</p><div class="byline"><span class="source">manager magazin</span><time datetime="2026-12-28T10:58:00+01:00">10:58 Uhr</time><span class="also">auch bei <a href="https://www.spiegel.de/wirtschaft/sam-altman-baut-der-openai-chef-seine-ranch-in-kalifornien-zu-einer-doomsday-festung-um-a-9219d756-b1e1-473a-9519-5705702c5fa6#ref=rss" rel="noopener">SPIEGEL Wirtschaft</a></span></div></li>
+<li class="story"><h3><a href="https://www.manager-magazin.de/finanzen/geldanlage/carl-icahn-grossinvestor-ist-offenbar-kein-milliardaer-mehr-a-8e09da09-fc35-466f-aa37-53681d3c4f39#ref=rss" rel="noopener">Carl Icahn: Großinvestor ist offenbar kein Milliardär mehr</a></h3><p class="summary">Einst stand er Pate für den skrupellosen Börsenspekulanten Gordon Gekko im Hollywoodstreifen „Wall Street“. Inzwischen hat der US-Amerikaner Carl Icahn offenbar den Großteil seines Vermögens verloren.</p><div class="byline"><span class="source">manager magazin</span><time datetime="2026-12-28T07:47:00+01:00">07:47 Uhr</time><span class="also">auch bei <a href="https://www.spiegel.de/wirtschaft/carl-icahn-grossinvestor-ist-offenbar-kein-milliardaer-mehr-a-6446ff4c-d6ed-4629-9a41-6e9b541799e5#ref=rss" rel="noopener">SPIEGEL Wirtschaft</a></span></div></li>
+<li class="story"><h3><a href="https://www.manager-magazin.de/unternehmen/mobilitaet/lufthansa-flugbegleiter-lehnen-vereinbarten-tarifvertrag-ab-a-8485e3e7-7de7-442a-89b3-ea6019b588e9#ref=rss" rel="noopener">Lufthansa: Flugbegleiter lehnen vereinbarten Tarifvertrag ab</a></h3><p class="summary">Es sollte ein langfristiger Tarifvertrag sein, auf den sich die Lufthansa mit der Kabinengewerkschaft Ufo Anfang Dezember geeinigt hatte. Doch nun votierten die Gewerkschaftsmitglieder dagegen.</p><div class="byline"><span class="source">manager magazin</span><time datetime="2026-12-28T13:36:00+01:00">13:36 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/unternehmen/industrie/fresenius-ex-vorstandschef-erringt-etappensieg-im-streit-um-millionen-boni/100280600.html" rel="noopener">Gerichtsurteil: Ex-Vorstandschef von Fresenius erringt Etappensieg im Streit um Millionen-Boni</a></h3><p class="summary">Fresenius wirft dem früheren Vorstand Stephan Sturm Pflichtverletzungen vor und behält Prämien ein. Nun gewinnt Sturm mit dem ersten Urteil. Das Unternehmen geht in Berufung.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2026-12-28T13:34:54+01:00">13:34 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/unternehmen/industrie/luftfahrt-lufthansa-kabinenpersonal-laesst-tarifpaket-scheitern/100280636.html" rel="noopener">Luftfahrt: Lufthansa-Kabinenpersonal lässt Tarifpaket scheitern</a></h3><p class="summary">Der Vergütungstarifvertrag sah eine Nullrunde für 2027 und eine Gehaltssteigerung von 2,5 Prozent ab März 2028 vor. Nur gut 30 Prozent der Mitglieder stimmten für den Vertrag.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2026-12-28T13:34:32+01:00">13:34 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1" rel="noopener">Trump says US has launched ‘precision strike’ on Cuba</a></h3><p class="summary">Havana denounces ‘limited but completely unjustified attack’</p><div class="byline"><span class="source">Financial Times</span><time datetime="2026-12-28T13:28:57+01:00">13:28 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/politik/deutschland/arbeitsmarkt-kosten-fuer-arbeitslosigkeit-2025-stark-gestiegen/100280631.html" rel="noopener">Arbeitsmarkt: Kosten für Arbeitslosigkeit 2025 stark gestiegen</a></h3><p class="summary">Die Kosten steigen damit das dritte Jahr in Folge deutlich an. Um sie wieder zu senken, bräuchte es eine „baldige Trendwende am Arbeitsmarkt“.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2026-12-28T13:28:43+01:00">13:28 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/politik/international/usa-us-militaer-hat-kuba-angegriffen-sorge-vor-weiteren-schritten/100280550.html" rel="noopener">Raketen auf Havanna: US-Militär hat Kuba angegriffen – Sorge vor weiteren Schritten</a></h3><p class="summary">US-Präsident Donald Trump bestätigt einen Militärschlag gegen den Karibikstaat und warnt Kuba vor Vergeltungsmaßnahmen. Sicherheitsexperten äußern Zweifel an der Begründung für den Angriff.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2026-12-28T13:22:38+01:00">13:22 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-sechster-gewinntag-in-folge-dax-gibt-tagesplus-wieder-her/100280554.html" rel="noopener">Dax aktuell: Sechster Gewinntag in Folge? Dax gibt Tagesplus wieder her</a></h3><p class="summary">Der Angriff der USA auf Kuba, das umstrittene Chip-Gesetz, die Lage im Libanon: eine lange Liste an geopolitischen Unsicherheitsfaktoren. Der Dax aber zeigt sich vorerst stabil.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2026-12-28T13:11:50+01:00">13:11 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/politik/international/usa-kubas-praesident-haelt-us-angriff-fuer-voellig-ungerechtfertigt/29669594.html" rel="noopener">+++ Newsblog USA +++: Kubanischer Präsident bezeichnet US-Angriff als „völlig ungerechtfertigt“</a></h3><p class="summary">Bundesregierung fordert Diplomatie und Deeskalation +++ Kuba weist US-Begründung für Angriff zurück +++ US-Luftfahrtbehörde erklärt kubanischen Luftraum für gesperrt +++ Der Newsblog.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2026-12-28T13:11:00+01:00">13:11 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/politik/ausland/krieg-usa-haben-kuba-angegriffen-internationale-kritik-wird-laut/100280552.html" rel="noopener">Krieg: USA haben Kuba angegriffen – internationale Kritik wird laut</a></h3><p class="summary">Die USA haben Ziele in Havanna angegriffen: Laut Donald Trump galt der Schlag Kubas Drohnenprogramm. Staatschef Díaz-Canel weist die Vorwürfe zurück.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2026-12-28T13:10:00+01:00">13:10 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/politik/deutschland/waffenlieferungen-sprunghafter-anstieg-der-ruestungsexporte-auf-rekordhoehe/100280498.html" rel="noopener">Waffenlieferungen: Sprunghafter Anstieg der Rüstungsexporte auf Rekordhöhe</a></h3><p class="summary">Die Bundesregierung hat in diesem Jahr Rüstungsexporte in einem Ausmaß genehmigt, dass es so noch nie gegeben hat. Das ruft auch Kritik aus der Koalition hervor.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2026-12-28T13:09:32+01:00">13:09 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/unternehmen/energie/energie-iran-krieg-bremst-oel-und-gasverbrauch-in-deutschland/100273113.html" rel="noopener">Energiewende: Der Iran-Krieg bremst den Ölverbrauch der Deutschen drastisch – ein langfristiger Trend?</a></h3><p class="summary">Die Bundesbürger haben 2026 elf Prozent weniger Mineralöl verbraucht, der Solarausbau übertraf die Ziele hingegen deutlich. Was Experten für 2027 erwarten.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2026-12-28T13:04:13+01:00">13:04 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/finanzen/steuern-recht/steuern/rente-wann-sich-das-altersvorsorgedepot-steuerlich-besonders-lohnt/100268247.html" rel="noopener">Geldanlage: Nachgerechnet: So hoch ist der Steuervorteil beim Altersvorsorgedepot wirklich</a></h3><p class="summary">Das neue staatlich geförderte Depot soll die Rente der Deutschen aufbessern. Doch ist es steuerlich günstiger als ein normales Depot? Exklusive Berechnungen zeigen, wer am Ende mehr behält.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2026-12-28T13:03:00+01:00">13:03 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1" rel="noopener">Bangladesh’s Sheikh Hasina blocked after attempting return from India</a></h3><p class="summary">Former prime minister vows to try again next month despite facing death sentence</p><div class="byline"><span class="source">Financial Times</span><time datetime="2026-12-28T12:58:30+01:00">12:58 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/video/politik/serbien-von-studentenbewegung-unterstuetzt-radomir-saicic-gewinnt-praesidentschaftswahl/100280623.html" rel="noopener">Serbien: Von Studentenbewegung unterstützt: Radomir Saicic gewinnt Präsidentschaftswahl</a></h3><p class="summary">Radomir Saicic hat laut offiziellen Angaben 80 Prozent der Stimmen bei der serbischen Präsidentschaftswahl erhalten. Der 65-jährige Chemieprofessor wird von der Studentenbewegung unterstützt, die auch die Parlamentswahl im Oktober gewonnen hatte.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2026-12-28T12:57:04+01:00">12:57 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.manager-magazin.de/finanzen/boerse/boerse-dax-unberuehrt-von-us-schlag-gegen-kuba-a-d9b00e73-8178-43e6-bdba-274cefe891c3#ref=rss" rel="noopener">USA-Angriff auf Kuba: Dax reduziert Gewinne nach US-Militärschlag – Börse</a></h3><p class="summary">Der Dax gibt seine Gewinne angesichts des US-Militärschlags gegen Kuba wieder ab. Gefragt sind wieder einmal Rüstungswerte wie Rheinmetall und Renk. Der Bitcoin sinkt dagegen.</p><div class="byline"><span class="source">manager magazin</span><time datetime="2026-12-28T12:56:00+01:00">12:56 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.manager-magazin.de/politik/weltwirtschaft/nvidia-skandal-donald-trump-verzichtet-auf-veto-schaerfere-exportregeln-ab-2027-a-2f9c9d9f-f645-4fc9-962f-ff8acf95845e#ref=rss" rel="noopener">Nvidia-Skandal: Donald Trump verzichtet auf Veto – schärfere Exportregeln ab 2027</a></h3><p class="summary">Der US-Präsident lehnt das Exportkontrollgesetz über KI-Chips ab und will es nicht unterschreiben. Weil Donald Trump zugleich auf ein Veto verzichtet, tritt das Gesetz dennoch am 1. Januar in Kraft. China hat bereits Gegenmaßnahmen angedroht.</p><div class="byline"><span class="source">manager magazin</span><time datetime="2026-12-28T12:38:00+01:00">12:38 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/politik/international/konflikt-eskalation-in-kuba-us-militaer-greift-an-trump-warnt/100280556.html" rel="noopener">Konflikt: Eskalation in Kuba: US-Militär greift an - Trump warnt</a></h3><p class="summary">Der sozialistische Karibikstaat Kuba war vielen US-Präsidenten ein Dorn im Auge. Jahrzehnte der Sanktionen haben keinen Politikwechsel erzwungen. Nun greift das US-Militär an - die Folgen sind unklar.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2026-12-28T12:12:21+01:00">12:12 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/politik/ausland/donald-trumps-angriff-auf-kuba-ein-gefaehrlicher-bruch-mit-der-maga-basis/100280607.html" rel="noopener">Militärschlag gegen Kuba: Donald Trumps Verrat an MAGA</a></h3><p class="summary">„Keine neuen Kriege“ war ein zentrales Wahlversprechen von Donald Trump. Nun ist unklar, wie er aus seinen Kriegen wieder herauskommen will. Ein Kommentar.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2026-12-28T12:09:36+01:00">12:09 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.manager-magazin.de/politik/deutschland/reichtum-und-demokratie-warum-eine-gesellschaft-von-couponschneidern-gefaehrlich-ist-a-57ded1c7-368c-410a-91ea-1218916c96d0#ref=rss" rel="noopener">Reichtum und Demokratie: Warum eine Gesellschaft von Couponschneidern gefährlich ist</a></h3><p class="summary">Über die Verteilung von Lebenschancen entscheidet zunehmend das Vermögen – Einkommen verliert dagegen an Bedeutung. Die wachsende Ungleichheit schwächt Volkswirtschaft und Demokratie. Vorschlag für eine kreative Reform.</p><div class="byline"><span class="source">manager magazin</span><time datetime="2026-12-28T11:53:00+01:00">11:53 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.manager-magazin.de/unternehmen/industrie/bayer-glyphosat-sammelvergleich-in-den-usa-wird-angefochten-a-22aefca6-0231-482f-89df-ef5b1276fb8a#ref=rss" rel="noopener">Bayer: Glyphosat-Sammelvergleich in den USA wird angefochten</a></h3><p class="summary">Bayer wird den jahrelangen Streit mit Glyphosat-Geschädigten in den USA nicht so schnell zu den Akten legen können. Anwälte in den USA haben Berufung gegen Bayers 7,25 Milliarden Dollar schweren Sammelvergleich eingelegt.</p><div class="byline"><span class="source">manager magazin</span><time datetime="2026-12-28T11:43:00+01:00">11:43 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.manager-magazin.de/unternehmen/mobilitaet/deutsche-bahn-stimmt-kunden-auf-zwei-weitere-harte-jahre-ein-a-a9abe051-34e5-41e2-aa09-412e767e3850#ref=rss" rel="noopener">Deutsche Bahn stimmt Kunden auf zwei weitere harte Jahre ein</a></h3><p class="summary">Die Kunden der Deutschen Bahn müssen sich im Zuge von Sanierungsarbeiten weiter auf erhebliche Störungen einstellen. Bahn-Manager Philipp Nagl spricht von 28.000 Baustellen im kommenden Jahr.</p><div class="byline"><span class="source">manager magazin</span><time datetime="2026-12-28T11:20:00+01:00">11:20 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/technologie/ki-in-der-konstruktion-werden-ingenieure-jetzt-ueberfluessig/100272635.html" rel="noopener">KI als Konstrukteur: Werden Ingenieure jetzt überflüssig?</a></h3><p class="summary">Start-ups und Softwareanbieter wollen mit KI-Modellen das Design revolutionieren. Die Vision: Auf Knopfdruck effizientere, bessere Produkte.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2026-12-28T11:19:04+01:00">11:19 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/politik/ausland/us-angriff-auf-kuba-warum-donald-trump-nun-zuschlaegt-experte-ordnet-ein/100280582.html" rel="noopener">US-Angriff auf Kuba: „Trump kann sich als Befreier Kubas inszenieren“</a></h3><p class="summary">Das US-Militär hat Ziele in Kuba angegriffen. Welche strategischen Motive Trump verfolgt und welche geopolitischen Auswirkungen der Angriff hat, erklärt Lateinamerika-Experte Günther Maihold.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2026-12-28T11:15:10+01:00">11:15 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/technologie/wirtschaft-von-oben/so-wohnen-sam-altman-elon-musk-co.-die-haeuser-der-ki-milliardaere-von-oben/100279031.html" rel="noopener">Wirtschaft von oben: Blick in die Gärten der Tech-Elite – wo Altman, Huang und Musk residieren</a></h3><p class="summary">Tech-Bros wie Jensen Huang, Sam Altman, Dario Amodei und Elon Musk sind die Könige des KI‑Booms. Satellitenbilder zeigen, wie sie wohnen und wie Altman eine Festung baut.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2026-12-28T10:47:00+01:00">10:47 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.manager-magazin.de/unternehmen/tech/anthropic-warum-verscherbelte-der-moonfare-ceo-anthropic-aktien-schon-im-fruehjahr-a-0bafb35f-27a3-4f6c-9707-bf7bf670bf87#ref=rss" rel="noopener">Anthropic: Warum verscherbelte der Moonfare-CEO Anthropic-Aktien schon im Frühjahr?</a></h3><p class="summary">Der ehemalige KKR-Deutschlandchef Steffen Pauls hatte mit seinem Fonds früh Anteile an der späteren Billionenfirma Anthropic ergattert – und eine Position schon im April verkauft, weit unter dem heutigen Wert. Anleger seiner Investmentplattform Moonfare verstehen die Welt nicht mehr.</p><div class="byline"><span class="source">manager magazin</span><time datetime="2026-12-28T10:33:00+01:00">10:33 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/politik/ausland/trumps-angriff-auf-kuba-was-die-us-regierung-erreichen-will/100280407.html" rel="noopener">Trumps nächste Front: Was wollen die USA in Kuba erreichen?</a></h3><p class="summary">Nach den US-Angriffen auf Kuba stellt sich die Frage nach Trumps Zielen: Geht es um einen Regimewechsel, Rohstoffe oder Floridas Exilkubaner? Der Überblick.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2026-12-28T10:09:00+01:00">10:09 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/politik/deutschland/wie-russlands-spione-versuchten-afd-und-bsw-bei-landtagswahlen-zu-staerken/100279841.html" rel="noopener">Geheimdienste: Wie Russlands Spione versuchten, die jüngsten Landtagswahlen zu beeinflussen</a></h3><p class="summary">Eine Abteilung des russischen Geheimdienstes wollte die Landtagswahlen in Ostdeutschland beeinflussen. Doch deutsche Dienste waren bereit zu kontern.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2026-12-28T09:37:00+01:00">09:37 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/finanzen/boerse/dax-aktien-fuer-die-ewigkeit-12-favoriten-als-basis-investment/100272290.html" rel="noopener">Dax-Aktien im Check I: Diese zwölf Dax-Aktien eignen sich als Basis-Investment</a></h3><p class="summary">Starke Marktposition, stabiles Geschäft, nicht überteuert und dazu teils gute Dividenden: Mehr als ein Viertel der Dax-Werte sind gute Langfrist-Anlagen.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2026-12-28T09:29:00+01:00">09:29 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/unternehmen/industrie/wolfgang-grupp-ueber-lebenskrise-comeback-und-ki-bei-trigema/100272171.html" rel="noopener">Wolfgang Grupp: „Wir machen jedes Jahr Gewinne – egal, ob die Politik Fehler macht“</a></h3><p class="summary">Wolfgang Grupp spricht im Interview über sein Comeback nach der Lebenskrise, die Rolle von KI bei Trigema, das Rentensystem und die Fehler der Politik.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2026-12-28T09:28:00+01:00">09:28 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/erfolg/beruf/job-crafting-warum-sie-im-job-jetzt-unbequemer-werden-muessen/100275544.html" rel="noopener">Sinn im Job: „Wir müssen alle unbequemer werden“</a></h3><p class="summary">Genervt vom Job? Dann verändern Sie ihn doch einfach! So sehen das Befürworter von Job Crafting. Aber ist das angesichts der Arbeitsmarktlage wirklich so leicht?</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2026-12-28T09:26:00+01:00">09:26 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5" rel="noopener">Cuba says US attack ‘violates’ international law</a></h3><p class="summary">US said overnight strike destroyed military facility and naval shipyard in Havana</p><div class="byline"><span class="source">Financial Times</span><time datetime="2026-12-28T09:22:18+01:00">09:22 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/finanzen/vorsorge/etf-rechner-altersvorsorge-reicht-das-vermoegen-fuer-die-rente/100240748.html" rel="noopener">Interaktiver Rechner: Reicht mein Vermögen lebenslang?</a></h3><p class="summary">Vor allem mit ETF-Sparplänen wollen sich viele eine private Zusatzrente aufbauen. Geht das Kalkül auf? Prüfen Sie es auf Basis realer Daten.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2026-12-28T09:22:00+01:00">09:22 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/finanzen/boerse/dax-aktien-2027-8-kaufkandidaten-nach-der-juengsten-korrektur/100272296.html" rel="noopener">Dax-Aktien im Check II: Acht Dax-Aktien, bei denen sich 2027 der Einstieg lohnen könnte</a></h3><p class="summary">Neben langfristigen Favoriten gibt es im Dax Aktien mit aussichtsreicher Entwicklung, die aber in Korrekturen stecken.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2026-12-28T09:19:00+01:00">09:19 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.manager-magazin.de/politik/weltwirtschaft/usa-greifen-kuba-militaerisch-an-a-dae6027a-a8de-494e-a715-b46187fd6ba4#ref=rss" rel="noopener">USA Angriff auf Kuba: Havana verurteilt US-Luftangriffe</a></h3><p class="summary">Die USA haben militärische Ziele in Kuba attackiert. Laut US-Präsident Donald Trump war der Angriff „komplett erfolgreich“. Die sozialistische Regierung in Havanna verurteilt die Angriffe.</p><div class="byline"><span class="source">manager magazin</span><time datetime="2026-12-28T09:01:00+01:00">09:01 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.manager-magazin.de/unternehmen/tech/nvidia-singapur-klagt-frueheren-kunden-megaspeed-an-a-3ae39892-5bca-4017-bf5c-27044880db03#ref=rss" rel="noopener">Nvidia: Singapur klagt früheren Kunden Megaspeed an</a></h3><p class="summary">Die Staatsanwaltschaft in Singapur hat Anklage gegen den Cloudanbieter Megaspeed erhoben. Dem Unternehmen wird vorgeworfen, ​beim Schmuggel von hochmodernen Chips des US-Konzerns Nvidia nach China geholfen zu haben.</p><div class="byline"><span class="source">manager magazin</span><time datetime="2026-12-28T08:43:00+01:00">08:43 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.spiegel.de/wirtschaft/trump-bezeichnet-us-notenbank-als-groessten-und-gefaehrlichsten-feind-der-usa-a-48356228-1ed3-4e9a-a891-5c19402fb5f5#ref=rss" rel="noopener">Fed: Donald Trump bezeichnet US-Notenbank als »größten und gefährlichsten Feind« der USA</a></h3><p class="summary">Die Klatsche bei den US-Wahlen zum Kongress hatte US-Präsident Trump zunächst zu etwas mehr Zurückhaltung veranlasst. Die Mäßigung hat jetzt ein Ende, wie die jüngste Attacke gegen die Fed zeigt.</p><div class="byline"><span class="source">SPIEGEL Wirtschaft</span><time datetime="2026-12-28T08:31:00+01:00">08:31 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.manager-magazin.de/unternehmen/industrie/deutsche-ruestungsexporte-auf-rekordhoch-a-843bd027-62f0-47fc-bd94-a3f4a25e3434#ref=rss" rel="noopener">Deutsche Rüstungsexporte auf Rekordhoch</a></h3><p class="summary">Deutschland exportierte bis Anfang Dezember Rüstungsgüter für fast 21 Milliarden Euro ins Ausland. Größter Empfänger war die Ukraine. Die Lieferungen nach Israel gelten politisch als heikel – die Bundesregierung verteidigt diese Exporte.</p><div class="byline"><span class="source">manager magazin</span><time datetime="2026-12-28T08:15:00+01:00">08:15 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.spiegel.de/wirtschaft/rente-kommissions-chef-warnt-vor-versagen-bei-reformen-a-e5e8ea7a-a4fd-4e4b-ad1d-9466968e6086#ref=rss" rel="noopener">Rente: Kommissions-Chef warnt vor »Versagen« bei Reformen</a></h3><p class="summary">Die Koalition wollte die Rentenreform noch vor Weihnachten durchs Kabinett bringen, doch der Zeitplan geriet ins Stocken. Nun wächst die Sorge vor einem historischen Versagen.</p><div class="byline"><span class="source">SPIEGEL Wirtschaft</span><time datetime="2026-12-28T08:01:00+01:00">08:01 Uhr</time></div></li></ol></section>
+<section id="tech"><h2>Tech &amp; IT<span class="count">40 Meldungen</span></h2><ol class="stories"><li class="story"><h3><a href="https://www.golem.de/news/ki-mistral-erleidet-hackerangriff-auf-sandboxes-von-kunden-2612-216771.html" rel="noopener">KI: Mistral erleidet Hackerangriff auf Sandboxes von Kunden</a></h3><p class="summary">Bei Mistral AI hat es einen Sicherheitsvorfall gegeben. Welche Daten kopiert wurden, kann das Unternehmen nicht genau feststellen. (Mistral, KI)</p><div class="byline"><span class="source">Golem</span><time datetime="2026-12-28T13:44:02+01:00">13:44 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/news/GitHub-Projekt-startet-macOS-27-nativ-auf-dem-Raspberry-Pi-5-11572479.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">GitHub-Projekt startet macOS 27 nativ auf dem Raspberry Pi 5</a></h3><p class="summary">Entwickler haben nach eigenen Angaben macOS 27.2.1 auf einem Raspberry Pi 5 zum Laufen gebracht. Der Port läuft ohne VM, aber mit deutlichen Einschränkungen.</p><div class="byline"><span class="source">heise online</span><time datetime="2026-12-28T13:38:00+01:00">13:38 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.golem.de/news/codeberg-grok-und-github-im-vergleich-drei-plattformen-drei-strategien-fuer-die-ki-integration-2612-216767.html" rel="noopener">(g+) Codeberg, Grok und Github im Vergleich: Drei Plattformen, drei Strategien für die ...</a></h3><p class="summary">Clevere Coding-Agenten schreiben und warten Software fast im Alleingang. Wir vergleichen, wie drei beliebte Entwicklungsplattformen KI integrieren. Eine Analyse von Tim Schürmann (Softwareentwicklung, KI)</p><div class="byline"><span class="source">Golem</span><time datetime="2026-12-28T13:30:02+01:00">13:30 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/news/40C3-Humanoide-Roboter-viel-Hype-geringe-Alltagstauglichkeit-11572445.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">40C3: Humanoide Roboter – viel Hype, geringe Alltagstauglichkeit</a></h3><p class="summary">Hamburger Forscher dämpfen Erwartungen an zweibeinige Roboter: Zwischen Fußballplatz, Haushalt und Fabrikhalle fehlen noch Daten, Safety und offene Hardware.</p><div class="byline"><span class="source">heise online</span><time datetime="2026-12-28T13:29:00+01:00">13:29 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.golem.de/news/slate-truck-produktion-des-e-pickups-ab-24-950-dollar-laeuft-2612-216770.html" rel="noopener">Slate Truck: Produktion des E-Pickups ab 24.950 Dollar läuft</a></h3><p class="summary">Slate Auto fertigt seinen elektrischen Pickup nun in Indiana. Der Einstiegspreis liegt bei 24.950 US-Dollar. (Elektroauto, Wirtschaft)</p><div class="byline"><span class="source">Golem</span><time datetime="2026-12-28T13:17:02+01:00">13:17 Uhr</time></div></li>
+<li class="story"><h3><a href="https://t3n.de/news/digitale-eu-brieftasche-warum-zum-stichtag-kein-einziger-mitgliedstaat-liefern-konnte-1780103/?utm_source=rss&amp;utm_medium=newsFeed&amp;utm_campaign=newsFeed" rel="noopener">Digitale EU-Brieftasche: Warum zum Stichtag kein einziger Mitgliedstaat liefern konnte</a></h3><p class="summary">Bis zum 24. Dezember 2026 sollte jeder EU-Staat eine digitale Identitäts-Wallet anbieten. Kein Land hat die Frist gehalten. Eine Expertin erklärt, woran das lag.weiterlesen auf t3n.de</p><div class="byline"><span class="source">t3n</span><time datetime="2026-12-28T13:00:44+01:00">13:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/" rel="noopener">TV Technica: Our picks for best 2026 shows</a></h3><p class="summary">Streaming television still reigns supreme, with Netflix and Prime Video dominating this year&#x27;s selection.</p><div class="byline"><span class="source">Ars Technica</span><time datetime="2026-12-28T13:00:05+01:00">13:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/news/macOS-ChatGPT-App-verliert-Intel-Unterstuetzung-11572275.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">macOS: ChatGPT-App verliert Intel-Unterstützung</a></h3><p class="summary">Künftig können Besitzer von x86-Apple-Rechnern die Desktop-App von OpenAI nicht mehr nutzen. Doch bei dieser Abkündigung bleibt es nicht.</p><div class="byline"><span class="source">heise online</span><time datetime="2026-12-28T12:46:00+01:00">12:46 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/news/Singapur-klagt-frueheren-Nvidia-Kunden-Megaspeed-an-11572437.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">Singapur klagt früheren Nvidia-Kunden Megaspeed an</a></h3><p class="summary">Sind trotz US-Exportkontrollen leistungsstarke KI-Chips nach China gelangt? Eine Schlüsselfirma der Affäre muss sich nun in Singapur vor Gericht verantworten.</p><div class="byline"><span class="source">heise online</span><time datetime="2026-12-28T12:40:00+01:00">12:40 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.golem.de/news/hackerangriff-coinbase-verliert-80-millionen-dollar-in-kryptowaehrungen-2612-216769.html" rel="noopener">Hackerangriff: Coinbase verliert 80 Millionen Dollar in Kryptowährungen</a></h3><p class="summary">Unbekannte greifen über eine Schwachstelle auf ein Einzahlungssystem der Kryptowährungsbörse Coinbase und erbeuten Unternehmensgelder. (Kryptowährung, Sicherheitslücke)</p><div class="byline"><span class="source">Golem</span><time datetime="2026-12-28T12:35:02+01:00">12:35 Uhr</time></div></li>
+<li class="story"><h3><a href="https://t3n.de/news/gemini-google-ki-guardrails-1780078/?utm_source=rss&amp;utm_medium=newsFeed&amp;utm_campaign=newsFeed" rel="noopener">Gemini: Auch Google verpasst seiner KI zusätzliche Guardrails</a></h3><p class="summary">Nach Anthropic und OpenAI: Jetzt hat auch Google seinen KI-Modellen freiwillig Sicherheitsrichtlinien auferlegt. Dabei geht es vor allem um Verschlüsselung. weiterlesen auf t3n.de</p><div class="byline"><span class="source">t3n</span><time datetime="2026-12-28T12:30:53+01:00">12:30 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.golem.de/news/nothing-phone-3a-und-4a-nothing-chef-will-mit-nutzern-ursache-fuer-naechtlichen-akkuverlust-finden-2612-216768.html" rel="noopener">Nothing Phone 3a und 4a: Nothing-Chef will mit Nutzern Ursache für nächtlichen Akkuverlust finden</a></h3><p class="summary">Betroffene Nothing-Nutzer sollen drei Nächte lang 5G, LTE und Flugmodus vergleichen. Eine Lösung steht noch aus. (Nothing, Smartphone)</p><div class="byline"><span class="source">Golem</span><time datetime="2026-12-28T12:18:01+01:00">12:18 Uhr</time></div></li>
+<li class="story"><h3><a href="https://t3n.de/news/klimarobuster-super-kakao-wie-gentechnik-mit-neuen-methoden-bessere-pflanzen-wachsen-lassen-will-1779649/?utm_source=rss&amp;utm_medium=newsFeed&amp;utm_campaign=newsFeed" rel="noopener">Klimarobuster „Super-Kakao“? Wie Gentechnik mit neuen Methoden bessere Pflanzen wachsen lassen soll</a></h3><p class="summary">Der Einsatz von Genscheren soll nicht nur neue medizinische Therapien, tierische Spenderorgane und klimafreundlichere Kühe ermöglichen, sondern auch robuste, klweiterlesen auf t3n.de</p><div class="byline"><span class="source">t3n</span><time datetime="2026-12-28T12:00:02+01:00">12:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/news/Webinar-Der-Q-Tag-rueckt-naeher-jetzt-quantensicher-werden-11565984.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">heise-Angebot: Webinar: Der Q-Tag rückt näher – jetzt quantensicher werden!</a></h3><p class="summary">Krypto-Bestandsaufnahme, TLS-Dienste umstellen und Bibliotheken auf Post-Quanten-Verfahren migrieren - unser Webinar zeigt, wie Sie diese Aufgaben angehen.</p><div class="byline"><span class="source">heise online</span><time datetime="2026-12-28T12:00:00+01:00">12:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/news/iPhone-Duo-Apple-warnt-vor-Dingen-die-Nutzer-nicht-tun-sollten-11572279.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">iPhone Duo: Apple warnt vor Dingen, die Nutzer nicht tun sollten</a></h3><p class="summary">Apples teuerstes iPhone überhaupt ist teilweise recht empfindlich. Die entsprechenden Bereiche trägt Apple in einem offiziellen Hilfsdokument zusammen.</p><div class="byline"><span class="source">heise online</span><time datetime="2026-12-28T11:54:00+01:00">11:54 Uhr</time></div></li>
+<li class="story"><h3><a href="https://ivysly.com/blog/i-give-up-on-games" rel="noopener">I Give Up on Games</a></h3><p class="summary">Article URL: https://ivysly.com/blog/i-give-up-on-games Comments URL: https://news.ycombinator.com/item?id=51085372 Points: 168 # Comments: 138</p><div class="byline"><span class="source">Hacker News</span><time datetime="2026-12-28T11:49:57+01:00">11:49 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.golem.de/news/playstation-5-sonys-plaene-zum-ki-training-mit-nutzerdaten-erregen-kritik-2612-216766.html" rel="noopener">Playstation 5: Sonys Pläne zum KI-Training mit Nutzerdaten erregen Kritik</a></h3><p class="summary">Ob Sony auch Daten aus Offline-Spielsitzungen mit der Playstation 5 für das KI-Training nutzen will, bleibt unklar. (Playstation 5, Sony)</p><div class="byline"><span class="source">Golem</span><time datetime="2026-12-28T11:49:01+01:00">11:49 Uhr</time></div></li>
+<li class="story"><h3><a href="https://t3n.de/news/hunderte-millionen-fake-rezensionen-blockiert-so-raeumt-amazon-auf-dem-marktplatz-auf-1780094/?utm_source=rss&amp;utm_medium=newsFeed&amp;utm_campaign=newsFeed" rel="noopener">Hunderte Millionen Fake-Rezensionen blockiert: So räumt Amazon auf dem Marktplatz auf</a></h3><p class="summary">Für Unternehmen sind im Netz nicht nur schlechte Rezensionen schädlich – sondern auch gefälschte positive Bewertungen. Stimmt die Rezension nicht mit der Realität überein, sind die Kunden vergrätzt.weiterlesen auf t3n.de</p><div class="byline"><span class="source">t3n</span><time datetime="2026-12-28T11:30:20+01:00">11:30 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.golem.de/news/windows-macos-anthropic-gibt-zu-trojaner-in-claude-desktop-eingebaut-zu-haben-2612-216765.html" rel="noopener">Windows, MacOS: Anthropic gibt zu, Trojaner in Claude Desktop eingebaut zu haben</a></h3><p class="summary">Die Datei kann diverse Informationen an Anthropic senden. Laut dem Unternehmen handelte es sich dabei um einen Test. (Anthropic, Virus)</p><div class="byline"><span class="source">Golem</span><time datetime="2026-12-28T11:15:04+01:00">11:15 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.golem.de/news/anzeige-fire-tv-sticks-noch-kurze-zeit-zum-jahresbestpreis-bei-amazon-im-angebot-2612-216764.html" rel="noopener">Anzeige: Fire TV Sticks noch kurze Zeit zum Jahresbestpreis bei Amazon im Angebot</a></h3><p class="summary">Schnell zugreifen: Wer noch ein externes Streamiggerät für den kleinen Taler sucht, wird bei Amazons Fire-TV-Produkten fündig. (Fire TV, Amazon)</p><div class="byline"><span class="source">Golem</span><time datetime="2026-12-28T11:11:01+01:00">11:11 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/news/40C3-Warum-ein-geknackter-Bahnfunk-noch-keinen-Zug-steuert-11572289.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">40C3: Warum ein geknackter Bahnfunk noch keinen Zug steuert</a></h3><p class="summary">Die GSM-R-Verschlüsselung ist geknackt, Fahrbefehle lassen sich damit nicht fälschen. Auf dem 40C3 erklären Forschende, warum – und was das für FRMCS heißt.</p><div class="byline"><span class="source">heise online</span><time datetime="2026-12-28T11:10:00+01:00">11:10 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/news/Trump-will-Gesetz-zu-Chip-Exporten-doch-nicht-unterzeichnen-11572415.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">Trump will Gesetz zu Chip-Exporten doch nicht unterzeichnen</a></h3><p class="summary">Der Kongress will Peking von den besten KI-Chips abschneiden. Trump bangt um die Beziehung zu China und macht bei dem Gesetzespaket einen Rückzieher.</p><div class="byline"><span class="source">heise online</span><time datetime="2026-12-28T11:02:00+01:00">11:02 Uhr</time></div></li>
+<li class="story"><h3><a href="https://t3n.de/news/windows-wartung-automatisieren-dism-sfc-speicherbereinigung-1764734/?utm_source=rss&amp;utm_medium=newsFeed&amp;utm_campaign=newsFeed" rel="noopener">Windows-Wartung automatisieren: So planst du DISM, SFC und Speicherbereinigung ein</a></h3><p class="summary">Windows bietet zahlreiche Tools, mit denen du Fehler frühzeitig erkennen und aus der Welt schaffen kannst, bevor sie zu einem Problem werden. Welche Werkzeuge sich dafür lohnen und wie oft du sie einsetzen solltest. weiterlesen auf t3n.de</p><div class="byline"><span class="source">t3n</span><time datetime="2026-12-28T11:00:00+01:00">11:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.golem.de/news/rockstar-games-start-von-gta-6-fuehrt-zu-fast-zwei-exabyte-an-downloadverkehr-2612-216763.html" rel="noopener">Rockstar Games: Start von GTA 6 führt zu fast zwei Exabyte an Downloadverkehr</a></h3><p class="summary">Knapp 2 Milliarden GByte an Spieldaten und zahlreiche DDoS-Angriffe: Akamai und Rockstar Games geben Einblick in den Start von GTA 6. (GTA 6, Rockstar)</p><div class="byline"><span class="source">Golem</span><time datetime="2026-12-28T10:57:02+01:00">10:57 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.golem.de/news/mobilitaet-gewinne-in-chinas-autobranche-brechen-um-fast-30-prozent-ein-2612-216762.html" rel="noopener">Mobilität: Gewinne in Chinas Autobranche brechen um fast 30 Prozent ein</a></h3><p class="summary">China exportiert so viele Autos wie nie zuvor. Doch auf dem Heimatmarkt steckt die Branche in einer tiefen Krise. (China, Elektroauto)</p><div class="byline"><span class="source">Golem</span><time datetime="2026-12-28T10:42:02+01:00">10:42 Uhr</time></div></li>
+<li class="story"><h3><a href="https://t3n.de/news/ki-bei-medizinischen-fragen-chatbots-koennen-richtige-antworten-geben-und-trotzdem-gefaehrlich-werden-1780085/?utm_source=rss&amp;utm_medium=newsFeed&amp;utm_campaign=newsFeed" rel="noopener">KI bei medizinischen Fragen: Chatbots können richtige Antworten geben – und trotzdem gefährlich werden</a></h3><p class="summary">Laut ihren Anbietern verfügen Chatbots über Sicherheitsvorkehrungen, um medizinische Fehlinformationen zu vermeiden und so die Nutzer:innen zu schützen. Dass diese nicht ausreichen, legt eine neue Studie nahe. weiterlesen auf t3n.de</p><div class="byline"><span class="source">t3n</span><time datetime="2026-12-28T10:40:04+01:00">10:40 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.golem.de/news/peer-to-peer-freenet-1-0-soll-eine-alternative-zum-internet-ohne-dns-sein-2612-216759.html" rel="noopener">Peer-to-Peer: Freenet 1.0 soll eine Alternative zum Internet ohne DNS sein</a></h3><p class="summary">Seit mehr als 25 Jahren arbeitet ein Team am dezentralen Freenet. Nun kann das Netzwerk in der Version 1.0 genutzt werden. (Freenet, P2P)</p><div class="byline"><span class="source">Golem</span><time datetime="2026-12-28T10:16:01+01:00">10:16 Uhr</time></div></li>
+<li class="story"><h3><a href="https://t3n.de/news/berlinale-chefin-ueber-ki-im-film-man-fuehlt-sich-als-waere-man-in-einem-videospiel-1780071/?utm_source=rss&amp;utm_medium=newsFeed&amp;utm_campaign=newsFeed" rel="noopener">Berlinale-Chefin über KI im Film: „Man fühlt sich, als wäre man in einem Videospiel&quot;</a></h3><p class="summary">Künstliche Intelligenz im Film, ja oder nein? Bei der Berlinale ist das kein Ausschlusskriterium. Festivalchefin Tuttle hat aber schon „einige schlechte Beispiele“ gesehen, wenn KI zum Einsatz kommt.weiterlesen auf t3n.de</p><div class="byline"><span class="source">t3n</span><time datetime="2026-12-28T10:15:40+01:00">10:15 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military" rel="noopener">U.S. Has Launched Military Strike on Cuba</a></h3><p class="summary">Article URL: https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military Comments URL: https://news.ycombinator.com/item?id=51084326 Points: 432 # Comments: 365</p><div class="byline"><span class="source">Hacker News</span><time datetime="2026-12-28T10:09:05+01:00">10:09 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/news/c-t-Webinar-Photovoltaik-fuer-Einsteiger-11559652.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">heise-Angebot: c’t-Webinar: Photovoltaik für Einsteiger</a></h3><p class="summary">Module, Wechselrichter, Speicher: Im Webinar lernen Einsteiger, wie sie ihre Photovoltaikanlage richtig planen und wirtschaftlich bewerten.</p><div class="byline"><span class="source">heise online</span><time datetime="2026-12-28T10:00:00+01:00">10:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://t3n.de/news/duzen-oder-siezen-im-job-wann-chefs-die-anrede-vorschreiben-duerfen-und-wann-nicht-1780065/?utm_source=rss&amp;utm_medium=newsFeed&amp;utm_campaign=newsFeed" rel="noopener">Duzen oder Siezen im Job: Wann Chefs die Anrede vorschreiben dürfen – und wann nicht</a></h3><p class="summary">„Wir sagen hier alle ‚Du‘ untereinander“ – kann man sich als Mitarbeiter oder Mitarbeiterin da verweigern? Und darf ein Duzen oder Siezen überhaupt vorgegeben werden?weiterlesen auf t3n.de</p><div class="byline"><span class="source">t3n</span><time datetime="2026-12-28T09:45:35+01:00">09:45 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.golem.de/news/schweiz-neue-akw-sind-laut-deloitte-ohne-staat-nicht-finanzierbar-2612-216757.html" rel="noopener">Schweiz: Neue AKW sind laut Deloitte ohne Staat nicht finanzierbar</a></h3><p class="summary">Kosten, Bauzeit und Stromerlöse sind zu unklar, warnt ein Gutachten für den Bund. Im Februar 2027 wird abgestimmt. (Atomkraft, Politik)</p><div class="byline"><span class="source">Golem</span><time datetime="2026-12-28T09:32:02+01:00">09:32 Uhr</time></div></li>
+<li class="story"><h3><a href="https://t3n.de/news/claude-skills-erstellen-workflows-automatisieren-job-1759940/?utm_source=rss&amp;utm_medium=newsFeed&amp;utm_campaign=newsFeed" rel="noopener">Vom Chatfenster zum Workflow: So richtest du deinen ersten Claude-Skill im Job ein</a></h3><p class="summary">Recherchen nach festen Kriterien auswerten, wiederkehrende Berichte in Form bringen: Was Claude über das Chatfenster hinaus übernimmt – und was der Einstieg voraussetzt.weiterlesen auf t3n.de</p><div class="byline"><span class="source">t3n</span><time datetime="2026-12-28T09:25:00+01:00">09:25 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/news/40C3-Forscher-zeigt-Weitergabe-und-Diebstahl-von-Identitaeten-bei-d-you-11572305.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">40C3: Forscher zeigt Weitergabe und Diebstahl von Identitäten bei d-you</a></h3><p class="summary">Martin Tschirsich hat auf dem 40C3 Schwächen der „d-you“-Wallet aufgezeigt. Mit nachgebauter App konnte er in der Sandbox fremde digitale Identitäten kapern.</p><div class="byline"><span class="source">heise online</span><time datetime="2026-12-28T08:42:00+01:00">08:42 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.ycombinator.com/item?id=51083345" rel="noopener">I&#x27;m Exhausted</a></h3><p class="summary">I&#x27;ll most likely end this post by blaming everything on AI, but I know very well that isn&#x27;t the case. Yes, a huge change is happening. I&#x27;ve been working in software for 15 years, and some habits need to change. The way we do our work is quite literally changing fast. The scary part is that this change is happening …</p><div class="byline"><span class="source">Hacker News</span><time datetime="2026-12-28T08:38:47+01:00">08:38 Uhr</time></div></li>
+<li class="story"><h3><a href="https://t3n.de/news/in-7-schritten-zur-eigenen-website-was-einsteiger-wissen-muessen-1780060/?utm_source=rss&amp;utm_medium=newsFeed&amp;utm_campaign=newsFeed" rel="noopener">In 7 Schritten zur eigenen Website: Was Einsteiger wissen müssen</a></h3><p class="summary">Präsent im Netz: Baukastensysteme ermöglichen eine eigene Webseite auch für Laien. Worauf es von der ersten Idee bis zum letzten Check ankommt – und wie man die Seite pflegt oder ausbaut.weiterlesen auf t3n.de</p><div class="byline"><span class="source">t3n</span><time datetime="2026-12-28T08:30:44+01:00">08:30 Uhr</time></div></li>
+<li class="story"><h3><a href="https://t3n.de/news/vergesst-digital-detox-welche-schritte-gegen-digitalem-stress-am-arbeitsplatz-wirklich-helfen-1778786/?utm_source=rss&amp;utm_medium=newsFeed&amp;utm_campaign=newsFeed" rel="noopener">Vergesst Digital Detox: Welche Schritte gegen digitalem Stress am Arbeitsplatz wirklich helfen</a></h3><p class="summary">Ein großer Teil von Stress durch Technologien und digitale Systeme entsteht oft bei Mitarbeiter:innen am Arbeitsplatz. Was können Teams und Führungskräfte tun, um Belastungen und Stress abzubauen?weiterlesen auf t3n.de</p><div class="byline"><span class="source">t3n</span><time datetime="2026-12-28T08:00:44+01:00">08:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/news/iX-Workshop-MS-Intune-Mobile-Endgeraete-und-Apps-sicher-in-der-Cloud-verwalten-11550439.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">heise-Angebot: iX-Workshop MS Intune: Mobile Endgeräte und Apps sicher in der Cloud verwalten</a></h3><p class="summary">Mobile Endgeräte sicher und effektiv verwalten, Sicherheitsrichtlinien festlegen und Unternehmensanwendungen verteilen.</p><div class="byline"><span class="source">heise online</span><time datetime="2026-12-28T08:00:00+01:00">08:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://t3n.de/news/beste-android-launcher-vergleich-491576/?utm_source=rss&amp;utm_medium=newsFeed&amp;utm_campaign=newsFeed" rel="noopener">Die 12 besten Android-Launcher: Von Minimalismus bis Windows-Phone-Feeling</a></h3><p class="summary">Wer im Play-Store nach Android-Launchern sucht, wird von den vielen Optionen beinahe erschlagen. Um euch einen kleinen Überblick zu liefern, haben wir 12 der besten Launcher-Apps herausgesucht.weiterlesen auf t3n.de</p><div class="byline"><span class="source">t3n</span><time datetime="2026-12-28T07:50:00+01:00">07:50 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/meinung/Pro-Schnellladefaehigkeit-Fortschritt-laesst-sich-nicht-verhindern-11547334.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">Elektroautos: Warum Schnellladen unausweichlich ist</a></h3><p class="summary">E-Autos laden immer schneller: Christoph M. Schwarzer kommentiert, warum dieser Trend unausweichlich ist und was er für Infrastruktur und Ölkonzerne bedeutet.</p><div class="byline"><span class="source">heise online</span><time datetime="2026-12-28T07:33:00+01:00">07:33 Uhr</time></div></li></ol></section>
+<footer class="page"><h2>Quellen-Status</h2><ul class="status"><li>dpa (5)</li><li>Reuters (DE) (1)</li><li>Reuters (EN) (30)</li><li class="failed">AFP – Feed enthielt keine Artikel</li><li>tagesschau (61)</li><li>SPIEGEL (23)</li><li>ZEIT ONLINE (15)</li><li>n-tv (49)</li><li>Süddeutsche (15)</li><li>FAZ (165)</li><li>Deutschlandfunk (38)</li><li>Handelsblatt (50)</li><li>SPIEGEL Wirtschaft (20)</li><li>manager magazin (25)</li><li>WirtschaftsWoche (20)</li><li>Financial Times (9)</li><li>heise online (150)</li><li>Golem (40)</li><li>t3n (20)</li><li>Hacker News (16)</li><li>Ars Technica (20)</li></ul><p>Automatisch erzeugt am 28.12.2026 um 13:46 Uhr (CET). Alle Rechte an den verlinkten Inhalten liegen bei den jeweiligen Anbietern. <a href="archiv/index.html">Archiv</a></p></footer>
+</main></body></html>
