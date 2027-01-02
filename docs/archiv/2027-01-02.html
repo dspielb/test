@@ -1,0 +1,452 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Nachrichten – 02.01.2027</title><style>:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --surface-alt: #f0f2f5;
+  --border: #dfe3e8;
+  --text: #14181d;
+  --text-muted: #5b6672;
+  --text-faint: #8a939e;
+  --accent: #a03c2f;
+  --accent-soft: #f5e7e4;
+  --shadow: 0 1px 2px rgba(16, 22, 28, 0.06), 0 4px 12px rgba(16, 22, 28, 0.04);
+  --radius: 10px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14171b;
+    --surface: #1c2026;
+    --surface-alt: #232830;
+    --border: #303740;
+    --text: #e8ebef;
+    --text-muted: #a3adb9;
+    --text-faint: #78828e;
+    --accent: #e8836f;
+    --accent-soft: #33231f;
+    --shadow: none;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.wrap {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 20px 72px;
+}
+
+/* --- Kopfbereich --- */
+
+header.page {
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+  margin-bottom: 28px;
+}
+
+header.page .wrap { padding-top: 34px; padding-bottom: 22px; }
+
+h1 {
+  margin: 0;
+  font-size: 1.9rem;
+  letter-spacing: -0.02em;
+}
+
+.dateline {
+  margin: 6px 0 0;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.meta {
+  margin: 14px 0 0;
+  color: var(--text-faint);
+  font-size: 0.82rem;
+}
+
+nav.categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+nav.categories a {
+  display: inline-block;
+  padding: 5px 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface-alt);
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+nav.categories a:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* --- Abschnitte --- */
+
+section { margin-bottom: 40px; scroll-margin-top: 16px; }
+
+h2 {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0 0 4px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--text);
+  font-size: 1.2rem;
+  letter-spacing: -0.01em;
+}
+
+h2 .count {
+  margin-left: auto;
+  color: var(--text-faint);
+  font-size: 0.78rem;
+  font-weight: 400;
+}
+
+.section-note {
+  margin: 8px 0 14px;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+/* --- Artikel --- */
+
+ol.stories {
+  list-style: none;
+  margin: 14px 0 0;
+  padding: 0;
+}
+
+li.story {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+li.story:last-child { border-bottom: none; }
+
+li.story h3 {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+li.story h3 a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+li.story h3 a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+p.summary {
+  margin: 6px 0 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.byline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  font-size: 0.78rem;
+  color: var(--text-faint);
+}
+
+.source {
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: var(--surface-alt);
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.also {
+  color: var(--text-faint);
+}
+
+.also a {
+  color: var(--text-faint);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.also a:hover { color: var(--accent); }
+
+/* --- Top-Themen --- */
+
+section.top {
+  padding: 20px 22px;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+section.top h2 {
+  border-bottom-color: var(--accent);
+  color: var(--accent);
+}
+
+section.top li.story { border-bottom-color: var(--border); }
+
+.badge {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* --- Fuß --- */
+
+footer.page {
+  margin-top: 48px;
+  padding-top: 22px;
+  border-top: 1px solid var(--border);
+  color: var(--text-faint);
+  font-size: 0.82rem;
+}
+
+footer.page h2 {
+  border: none;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  padding-bottom: 0;
+}
+
+ul.status {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+}
+
+ul.status li::before {
+  content: "●";
+  margin-right: 6px;
+  color: #3f9a52;
+}
+
+ul.status li.failed::before { color: #c2503f; }
+
+.empty {
+  margin: 14px 0;
+  padding: 16px;
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* --- Archiv --- */
+
+ul.archive {
+  list-style: none;
+  margin: 20px 0 0;
+  padding: 0;
+}
+
+ul.archive li {
+  padding: 11px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+ul.archive a {
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+ul.archive a:hover { color: var(--accent); }
+
+ul.archive .weekday {
+  margin-left: 8px;
+  color: var(--text-faint);
+  font-weight: 400;
+  font-size: 0.85rem;
+}
+
+a.back {
+  display: inline-block;
+  margin-top: 6px;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 560px) {
+  h1 { font-size: 1.5rem; }
+  .wrap { padding: 0 16px 48px; }
+}
+
+@media print {
+  body { background: #fff; }
+  nav.categories, footer.page { display: none; }
+  li.story { break-inside: avoid; }
+}
+</style></head><body>
+<header class="page"><div class="wrap"><h1>Nachrichtenüberblick</h1><p class="dateline">Samstag, 2. Januar 2027 · Stand 12:03 Uhr</p><p class="meta">132 Meldungen aus 21 Quellen · Zeitfenster 24 Stunden</p><nav class="categories"><a href="#agenturen">Agenturen</a><a href="#deutschland">Deutschland &amp; Welt</a><a href="#wirtschaft">Wirtschaft &amp; Finanzen</a><a href="#tech">Tech &amp; IT</a></nav></div></header>
+<main class="wrap">
+<section class="top" id="top-themen"><h2>Top-Themen</h2><p class="section-note">Meldungen, über die mehrere Quellen gleichzeitig berichten.</p><ol class="stories"><li class="story"><h3><a href="https://www.golem.de/news/anthropic-claude-gibt-infos-jahrelang-an-sift-weiter-2701-216865.html" rel="noopener">Anthropic: Claude gibt Infos jahrelang an Sift weiter</a></h3><p class="summary">2,5 Jahre lang sind Chat-Titel aus Claude-Chats an den Betrugspräventionsanbieter Sift geflossen. Anthropic bestätigt die Übermittlung und lässt nachprüfen. (Anthropic, KI)</p><div class="byline"><span class="source">Golem</span><span class="badge">2 Quellen</span><time datetime="2027-01-02T11:59:01+01:00">11:59 Uhr</time><span class="also">auch bei <a href="https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">heise online</a></span></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/news/2027-01/02/berichte-explosionen-in-maschhad-und-teheran" rel="noopener">Iran-Krieg: Neue Phase im Iran-Krieg - Oberster Führer im Visier</a></h3><p class="summary">None</p><div class="byline"><span class="source">ZEIT ONLINE</span><span class="badge">2 Quellen</span><time datetime="2027-01-02T11:33:14+01:00">11:33 Uhr</time><span class="also">auch bei <a href="https://www.faz.net/aktuell/politik/ausland/khamenei-getoetet-was-die-usa-und-israel-in-iran-erreichen-wollen-accg-201820563.html" rel="noopener">FAZ</a></span></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPb3BnQjl4dVVrdFR6Uml0NWhqdks2NmxtLW0tMTVLdGI1bUhVYUdhZXFkWUJBLWxlczFRdURMTlVTMFhEdTdDUGZkUHd5OWlPaF9ob0liQkFYZk1Zc21YNlRYTHY2UmhzMUItczZQLWduc1B2cVRaMHF2MXhBWXcxWTRjRmlGdWozZUhzT3BSazAyZ0dnLUc4OC1YdU1yeDBsSDUxeGVUZWNJY01CR2poVU04enVMLWV6bEUwcjB3?oc=5" rel="noopener">Gensource Potash Corporation (GSP) Appoints Deborah Morsky CFO - TradingView</a></h3><p class="summary">Gensource Potash Corporation (GSP) Appoints Deborah Morsky CFO TradingView</p><div class="byline"><span class="source">dpa</span><span class="badge">2 Quellen</span><time datetime="2027-01-02T01:00:00+01:00">01:00 Uhr</time><span class="also">auch bei <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPb3BnQjl4dVVrdFR6Uml0NWhqdks2NmxtLW0tMTVLdGI1bUhVYUdhZXFkWUJBLWxlczFRdURMTlVTMFhEdTdDUGZkUHd5OWlPaF9ob0liQkFYZk1Zc21YNlRYTHY2UmhzMUItczZQLWduc1B2cVRaMHF2MXhBWXcxWTRjRmlGdWozZUhzT3BSazAyZ0dnLUc4OC1YdU1yeDBsSDUxeGVUZWNJY01CR2poVU04enVMLWV6bEUwcjB3?oc=5" rel="noopener">Reuters (DE)</a></span></div></li></ol></section>
+<section id="agenturen"><h2>Agenturen<span class="count">13 Meldungen</span></h2><ol class="stories"><li class="story"><h3><a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPb3BnQjl4dVVrdFR6Uml0NWhqdks2NmxtLW0tMTVLdGI1bUhVYUdhZXFkWUJBLWxlczFRdURMTlVTMFhEdTdDUGZkUHd5OWlPaF9ob0liQkFYZk1Zc21YNlRYTHY2UmhzMUItczZQLWduc1B2cVRaMHF2MXhBWXcxWTRjRmlGdWozZUhzT3BSazAyZ0dnLUc4OC1YdU1yeDBsSDUxeGVUZWNJY01CR2poVU04enVMLWV6bEUwcjB3?oc=5" rel="noopener">Gensource Potash Corporation (GSP) Appoints Deborah Morsky CFO - TradingView</a></h3><p class="summary">Gensource Potash Corporation (GSP) Appoints Deborah Morsky CFO TradingView</p><div class="byline"><span class="source">dpa</span><time datetime="2027-01-02T01:00:00+01:00">01:00 Uhr</time><span class="also">auch bei <a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxPb3BnQjl4dVVrdFR6Uml0NWhqdks2NmxtLW0tMTVLdGI1bUhVYUdhZXFkWUJBLWxlczFRdURMTlVTMFhEdTdDUGZkUHd5OWlPaF9ob0liQkFYZk1Zc21YNlRYTHY2UmhzMUItczZQLWduc1B2cVRaMHF2MXhBWXcxWTRjRmlGdWozZUhzT3BSazAyZ0dnLUc4OC1YdU1yeDBsSDUxeGVUZWNJY01CR2poVU04enVMLWV6bEUwcjB3?oc=5" rel="noopener">Reuters (DE)</a></span></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTFBCejhTQUd1bTRDM0JqY0V0UWdoX0hxR2ItMnVCdnZVRTZ6NzVMaXZLSklfMEVlSk9aOENnUlJhc2V5WDBLS2g2d19KaHhUQQ?oc=5" rel="noopener">Iran rejects US claims of chemical weapons programme, assassination plot - bdnews24.com</a></h3><p class="summary">Iran rejects US claims of chemical weapons programme, assassination plot bdnews24.com</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2027-01-02T11:32:24+01:00">11:32 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLWZ6NlJiWDNNbDY2eVhKTWdNdFh6Nk1QQlBNYVdUV1l6MUZjNTMzUndRWnVKREV4dWFOYnd2SHIzbWoxbFgwdHAxWFlQNjV0bHk4NHVCQ2M1VWZ6OWRGelRBa3N1UzZfNnY3bm5IMVVmSlA0OERsSS10SENmUE1sMnA1RjJnYmp1ZW84X1lldnZoYThWWHdSd2F2cUFLaVktTERhUXpFdFR2N3c?oc=5" rel="noopener">„50:50, vielleicht 70:30“: Trump hält Tod von Irans Führer Chamenei nach Angriff in Maschhad für möglich - Merkur.de</a></h3><p class="summary">„50:50, vielleicht 70:30“: Trump hält Tod von Irans Führer Chamenei nach Angriff in Maschhad für möglich Merkur.de</p><div class="byline"><span class="source">AFP</span><time datetime="2027-01-02T09:30:47+01:00">09:30 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxNNGViQ2xhUkJudEREeFE0UncwWVlMeVlSd1NFa1hvUWpFS1g3cHd6Sk5PekEyNEU5aU10MHE1dEpDM09Wdm1Fa1ZMQ205UmRoU3VoUzg3MVA2eHNqS3ZDSWdzSGlQZnk5Y19GcnF4alZpandKQjFGRC1ENkc1cjZTZjM3eGlvQVc5dmhGOVFFMnF5ZWtyNmx4YXh2OEctdDg0RFpveGJKcWM0TnhwSFdYSmp0bw?oc=5" rel="noopener">Paul George stars but gets hurt as streaking Celtics top Jazz - Reuters</a></h3><p class="summary">Paul George stars but gets hurt as streaking Celtics top Jazz Reuters</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2027-01-02T06:40:24+01:00">06:40 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxQTTVsZVlKbzlUVFkwRWJNOVlEU0xDOFVJblp3MG9yRldnRThvZTRlbnZCd3hZQVhCVFh4aUpBTWJuaVUyM3VLdXUycU1sM3lhdVVPR3gwQkp6RVhGbnd0MWtjalJKMFdZZ0F0N3BuRnBrWjZaSUpYY3lVY1RQYW1NUWU2UHlCTUg4Um4zeHFnQ1FhYXBDZ0J4VWQ1VVhpZkJoQ1JiaFBfbWJvNlBSS29QTzNXQlRpUFhYTk8zMFByNmNHd0hXYmc?oc=5" rel="noopener">Iran&#x27;s effort to weaponize fentanyl started after February US-Israeli attacks, sources say - Reuters</a></h3><p class="summary">Iran&#x27;s effort to weaponize fentanyl started after February US-Israeli attacks, sources say Reuters</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2027-01-02T05:59:34+01:00">05:59 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPeXUxRXB4c2VyTGNGWlNnellpVy01WElEWXVTZEJHMVZvYVVzaFRwMHRMcV9NZm0wZEtnTkFOUVhsUkFSTFhRRk9fT2ttc3A3eXRPSnIzVE9VbFBmTkhyazdXMVhFZmNyUWpOODFJTzR6LTdzRFdZbDJXNlEweFJVUlduQUtLX0ViaVoyUFdTdVRPRjdJTEgyWF9IZmFlQmVqcC03MExvaHhqRmpJNHBlS0o4ZXUxQjRPenltbg?oc=5" rel="noopener">Collin Murray-Boyles&#x27; career game guides Raptors past Clippers - Reuters</a></h3><p class="summary">Collin Murray-Boyles&#x27; career game guides Raptors past Clippers Reuters</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2027-01-02T05:38:24+01:00">05:38 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxOOVpfbmUwVHVieWg5czlQOXFJaWV1S3hqVEt4LXlWOGJWMVN3bmNfNW9QQzlKNTRjc2FweUdPSFR0WDRhMm9rRk53cTBObUZVeDFnSWZLbHNYa3dKS251VGdzZUN5aTZOYTVsUTd0WVJaN3J6SHc5TGtKVWd5azY0dks3VjZ3RldTZlZYN2NLcTFBYkljYzB2dXN3aElrZUZKUlVGeXBmbVREdVJidW03OG5LYnB4TzFBa1B4XzFzTXJxbFFlLWc?oc=5" rel="noopener">US restricts China’s access to AI chips following Nvidia scandal By Reuters - Investing.com</a></h3><p class="summary">US restricts China’s access to AI chips following Nvidia scandal By Reuters Investing.com</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2027-01-02T05:36:34+01:00">05:36 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNQm8xTlpjM25aU05FbGUzc3hRSGNFX3JvOV83TGJGRENPZGh0Y1NZRk5KeVR0cDBkaDRMLUtDbGhzalNJUWRpQW94eGpNa2JzY0hKRjE2dWRERDAyOHZnQ0lfYVN6VTdlYjVMYTcza2VPQ0xwZGdwQ01xQ2NlZ2FWX3JCWmNVcG9sV0RjMWNLRlRscjdzUGIybXpLQ0ZHS191bWFmMlM5SjJqWlBFRm4yVXFtMjBPVmc?oc=5" rel="noopener">Balanced Pistons down Magic to extend winning streak to 4 games - Reuters</a></h3><p class="summary">Balanced Pistons down Magic to extend winning streak to 4 games Reuters</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2027-01-02T04:34:29+01:00">04:34 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZNGtQbzNUVzF6bHV5SExic3NnV3Y3M3JveXlka2dSUjhCc0VndmFCVFZsU2d2TVhGUU9tc2U1OWZ1d3BDejBkMEQ4Mm1hSXY0LXc?oc=5" rel="noopener">Iran threatens global economic crisis if US strikes again, Reuters reports - Digg</a></h3><p class="summary">Iran threatens global economic crisis if US strikes again, Reuters reports Digg</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2027-01-02T04:20:51+01:00">04:20 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxOQmNRNFgzRGF0TnpNejlDeU5Ncy01dWZfWEwwbWdTbVJrX3BhZkZvVGVhcDd5ZEF6Zzh4V3VYUDNJcEhYOXQ5YkRuU3I3dUhmcVlCYzFVVkVTcEtDX0k4alc1cm1HUEpISk9PZS1DMDBkcnBGcUJkNXh5cXc4SlBUa0p1cmZ4aEYwWWVIdHVGOHJyamlEbkZ6dF9iOWR5Rk5id2ZCQnpTaWNuZjNWUlE?oc=5" rel="noopener">Incoming US House speaker Jeffries urges AI pause, FT reports - The Straits Times</a></h3><p class="summary">Incoming US House speaker Jeffries urges AI pause, FT reports The Straits Times</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2027-01-02T01:40:00+01:00">01:40 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE94R2ZpNlRhSnZYeXRXM0d6ZlFRc1IzZDlXSkpLdVhEUExKYW9xM20tOVVKZHZ2SjR5SXNSLVc4bE1ZVzVqdndmbkF0Qzg0RTJxSkE?oc=5" rel="noopener">Mojtaba Khamenei targeted in strikes on Iran, fate unknown – Reuters - Iran International</a></h3><p class="summary">Mojtaba Khamenei targeted in strikes on Iran, fate unknown – Reuters Iran International</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2027-01-02T01:29:17+01:00">01:29 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSXI2dlVVcml3Z2EzNTRpckd2Z1gzNkp5MWJhd2pNMUZfWXRNQThDZFFWUW9mY3JGYXZsMVRNZk1SS2FBc0NKdnQ4U1AyanpVLUJRTjNmamRWcTByTXVjdVRhYmFNOVltZjVyQlFOSUYxNHBVTndLYkUyNTEzZzZOQWVaVEJkcVFJZTZ6LXd5UUoxM1JoNDFrN3hpQ3RaelBUaGVfcUxQU0ctTzJ5dzE3ZTJpT2ZiblpP0gGzAUFVX3lxTFBJSjNDUjdabkV5LWROU2RuaGx5U2dTOHlsOEliX2JwY19uRmU3ZmJ0WUhtZXpQRDZZYzk1Q3JhamNOcC1TN3dzRFZlc1ZYMzBBVWVUbFl4bWlMbGlCUkRMcDBTd0NQVUMzeDluYmxpMFdOS19fcnFNaXUxZXRldk1WMUZhTkcxTW10dk16WkpIclRmcnhkRFNqQlFNLVk1YXZOS0MwYkFPbjlxWmk5UG81MXVF?oc=5" rel="noopener">US, Israel launch fresh strikes on Iran — report - GMA Network</a></h3><p class="summary">US, Israel launch fresh strikes on Iran — report GMA Network</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2027-01-01T23:56:43+01:00">23:56 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNUTJLM2tzYUdiZ0N1TC1XSkJWMXlPTkZxNUxlVTJfbVVLWW43THpXQnByZEI2UUs3Q0lMa2RhVFAxeTdQOW5QcXQ0OVlWNE9GS2xkNGt5cFVMc0l4MFdaVXBmLV9yYmVMdW93WFl3NFlCdFZQRU14NXFNQzhrME1Ma0I4YnN6WGFsOGxreElhd2JsWGdvdDVwY1NHeE5DbngtVDFsRUVHalRsUmxDbTNOOXlR?oc=5" rel="noopener">Trump, Israel&#x27;s Eisenkot discuss Iran as US weighs new strikes - The Standard (HK)</a></h3><p class="summary">Trump, Israel&#x27;s Eisenkot discuss Iran as US weighs new strikes The Standard (HK)</p><div class="byline"><span class="source">Reuters (EN)</span><time datetime="2027-01-01T21:40:40+01:00">21:40 Uhr</time></div></li></ol></section>
+<section id="deutschland"><h2>Deutschland &amp; Welt<span class="count">40 Meldungen</span></h2><ol class="stories"><li class="story"><h3><a href="https://www.zeit.de/news/2027-01/02/berichte-explosionen-in-maschhad-und-teheran" rel="noopener">Iran-Krieg: Neue Phase im Iran-Krieg - Oberster Führer im Visier</a></h3><p class="summary">None</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2027-01-02T11:33:14+01:00">11:33 Uhr</time><span class="also">auch bei <a href="https://www.faz.net/aktuell/politik/ausland/khamenei-getoetet-was-die-usa-und-israel-in-iran-erreichen-wollen-accg-201820563.html" rel="noopener">FAZ</a></span></div></li>
+<li class="story"><h3><a href="https://www.tagesschau.de/ausland/asien/angriffe-iran-interview-scheller-100.html" rel="noopener">Nahost-Expertin Scheller zu Angriffen auf Iran: &quot;Keine klaren Ziele formuliert&quot;</a></h3><p class="summary">Was politisch und strategisch mit den neuen Angriffen auf Iran erreicht werden soll, sei völlig unklar, sagt Nahost-Expertin Scheller. Zumal US-Präsident Trump und Israels Premier Eisenkot aus unterschiedlichen Motiven handelten.</p><div class="byline"><span class="source">tagesschau</span><time datetime="2027-01-02T11:57:38+01:00">11:57 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.faz.net/aktuell/sport/mehr-sport/darts-wm-halbfinalist-ryan-joyce-will-abnehmen-bin-zu-fett-accg-201820934.html" rel="noopener">„mag keinen Salat“: Halbfinalist bei Darts-WM will abnehmen: „Bin zu fett“</a></h3><p class="summary">Nach seinem Einzug ins Viertelfinale isst Ryan Joyce Pizza, Pasta und Kartoffeln. Im neuen Jahr möchte er etwas disziplinierter leben – beginnt er seine Diät als Darts-Weltmeister?</p><div class="byline"><span class="source">FAZ</span><time datetime="2027-01-02T11:56:41+01:00">11:56 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/digital/mobil/2026-12/d-you-wallet-app-personalausweis-brieftasche" rel="noopener">d-you: Ab sofort können Sie sich mit dem Smartphone ausweisen</a></h3><p class="summary">In der digitalen Brieftasche d-you können Bundesbürger ihre Personalausweise hinterlegen. Was die App kann und wie sicher sie ist – Antworten auf die wichtigsten Fragen.</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2027-01-02T11:56:12+01:00">11:56 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/news/2027-01/02/iran-krieg-lufthansa-setzt-fluege-in-krisenregion-aus" rel="noopener">Flugannullierung: Iran-Krieg: Lufthansa setzt Flüge in Krisenregion aus</a></h3><p class="summary">None</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2027-01-02T11:55:35+01:00">11:55 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live" rel="noopener">Irankrieg: Irans Präsident droht USA und Israel mit »vernichtender Antwort«</a></h3><p class="summary">Sein Land werde sich nicht den USA und Israel beugen, sagt Irans Präsident Massud Peseschkian. Die Bundesregierung ruft zu Verhandlungen auf. Das Liveblog</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2027-01-02T11:53:13+01:00">11:53 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/2027/01/otmar-issing-ezb-euro-waehrung-inflation-alice-weidel" rel="noopener">Otmar Issing: »Was Frau Weidel will, ist unverantwortlich und gefährlich«</a></h3><p class="summary">Otmar Issing sorgte als EZB-Chefökonom dafür, dass der Euro ein Erfolg wurde. Reich hat ihn der Job nicht gemacht, glücklich schon. Hier zeichnet er seine Lebenslinien.</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2027-01-02T11:53:09+01:00">11:53 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/news/2027-01/02/victoria-carl-laeuft-bei-der-tour-de-ski-auf-platz-drei" rel="noopener">Langlauf: Victoria Carl läuft bei der Tour de Ski auf Platz drei</a></h3><p class="summary">None</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2027-01-02T11:52:15+01:00">11:52 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.spiegel.de/wirtschaft/soziales/nebentaetigkeiten-von-bundesbediensteten-mehr-als-10-000-haben-zweitjobs-a-9b5e74e3-9e93-40d2-aa0a-b78b4b795184#ref=rss" rel="noopener">Nebentätigkeiten von Bundesbediensteten: Mehr als 10.000 haben Zweitjobs</a></h3><p class="summary">Zahlreiche Bedienstete von Bundesbehörden gehen neben ihrem Hauptjob noch einer weiteren Tätigkeit nach. Der Linkenpolitiker Dietmar Bartsch warnt vor Lobbyeinfluss und fordert »maximale Transparenz«.</p><div class="byline"><span class="source">SPIEGEL</span><time datetime="2027-01-02T11:52:00+01:00">11:52 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/2027/01/openai-ki-agenten-chip-optimierung-poesie-kunst" rel="noopener">OpenAI: Das muss Liebe sein</a></h3><p class="summary">Eine KI, die dichtet und komponiert, statt Chips zu testen – kann das sein? Und was hat das mit mir als Schriftsteller zu tun?</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2027-01-02T11:50:43+01:00">11:50 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/news/2027-01/02/erste-lifte-im-harz-in-betrieb" rel="noopener">Rodelbahnen geöffnet: Erste Lifte im Harz in Betrieb</a></h3><p class="summary">None</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2027-01-02T11:50:19+01:00">11:50 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.tagesschau.de/newsticker/liveblog-iran-108.html" rel="noopener">Liveblog: ++ Viele Flugausfälle wegen Lage im Nahen Osten ++</a></h3><p class="summary">Lufthansa und andere Airlines haben zahlreiche Flüge in die Region annulliert. Die US-Botschaft in Riad ist laut Diplomaten von Drohnen getroffen worden. Demnach ist im Gebäude ein Brand ausgebrochen.</p><div class="byline"><span class="source">tagesschau</span><time datetime="2027-01-02T11:49:48+01:00">11:49 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/us-israelische-grossoffensive-gegen-den-iran-staatsmedien-melden-mindestens-25-tote-100.html" rel="noopener">Nahost - US-israelische Großoffensive gegen den Iran - Staatsmedien melden mindestens 25 Tote</a></h3><p class="summary">Die USA und Israel haben eine erneute Großoffensive auf den Iran gestartet. Begründet werden die Angriffe mit einer anhaltenden atomaren Bedrohung durch den Iran. Nach Angaben iranischer Staatsmedien wurden mindestens 25 Menschen getötet.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2027-01-02T11:49:13+01:00">11:49 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/internationale-besorgnis-nach-eskalation-im-nahen-osten-eu-fordert-rueckkehr-zur-diplomatie-100.html" rel="noopener">Großoffensive gegen Iran - Internationale Besorgnis nach Eskalation im Nahen Osten - EU fordert Rückkehr zur Diplomatie</a></h3><p class="summary">Die Eskalation im Nahen Osten hat international Besorgnis ausgelöst.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2027-01-02T11:49:13+01:00">11:49 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/bundesregierung-ruft-zu-zurueckhaltung-auf-100.html" rel="noopener">Newsblog zur Lage im Nahen Osten - Bundesregierung ruft zu Zurückhaltung auf</a></h3><p class="summary">+++ Die Bundesregierung beruft nach den erneuten Angriffen der USA und Israels auf den Iran das Sicherheitskabinett ein. +++ Die EU hat zu einer Rückkehr zu diplomatischen Gesprächen aufgerufen. +++ Der iranische Präsident Peseschkian hat den USA und Israel mit einer &quot;vernichtenden Antwort&quot; auf die Angriffe gedroht …</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2027-01-02T11:49:13+01:00">11:49 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/csu-landesgruppe-fordert-kopftuchverbot-an-deutschen-schulen-100.html" rel="noopener">Parteien - CSU-Landesgruppe fordert Kopftuchverbot an deutschen Schulen</a></h3><p class="summary">Die CSU-Landesgruppe im Bundestag fordert ein Kopftuchverbot in deutschen Schulen für Mädchen unter 14 Jahren. Das geht aus einem Beschlusspapier für die CSU-Klausur im bayerischen Kloster Seeon hervor, das dem Deutschlandfunk vorliegt.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2027-01-02T11:49:13+01:00">11:49 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/droege-gruene-wirft-merz-gestuemper-im-kanzleramt-vor-102.html" rel="noopener">Bundespolitik - Dröge (Grüne) wirft Merz &quot;Gestümper&quot; im Kanzleramt vor</a></h3><p class="summary">Die Fraktionsvorsitzende der Grünen, Dröge, hat Bundeskanzler Merz vorgeworfen, er agiere als Regierungschef dilettantisch.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2027-01-02T11:49:13+01:00">11:49 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/mehr-als-10-000-bundesbedienstete-haben-nebentaetigkeit-102.html" rel="noopener">Anfrage - Mehr als 10.000 Bundesbedienstete haben Nebentätigkeit</a></h3><p class="summary">Mehr als 10.000 Bundesbedienstete bei Ministerien und Polizeibehörden gehen neben ihrer eigentlichen Arbeit noch einer Nebentätigkeit nach.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2027-01-02T11:49:13+01:00">11:49 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/frauenanteil-in-dax-vorstaenden-steigt-auf-hoechststand-bleibt-jedoch-unter-30-prozent-100.html" rel="noopener">Gleichstellung - Frauenanteil in Dax-Vorständen steigt auf Höchststand - bleibt jedoch unter 30 Prozent</a></h3><p class="summary">Der Frauenanteil in den Vorständen der Dax-Konzerne ist auf einen Höchststand gestiegen.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2027-01-02T11:49:13+01:00">11:49 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/ueberschwemmungen-und-schlammlawinen-im-us-bundesstaat-kalifornien-100.html" rel="noopener">Wintersturm - Überschwemmungen und Schlammlawinen im US-Bundesstaat Kalifornien</a></h3><p class="summary">Ein seit mehreren Tagen andauernder Wintersturm hat im US-Bundesstaat Kalifornien zu Überschwemmungen und Schlammlawinen geführt.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2027-01-02T11:49:13+01:00">11:49 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/neujahrs-waffenruhe-in-der-ukraine-endet-luftalarm-ausgerufen-116.html" rel="noopener">Russlands Krieg - Neujahrs-Waffenruhe in der Ukraine endet - Luftalarm ausgerufen</a></h3><p class="summary">Nach dem Ende der Neujahrs-Waffenruhe zwischen dem ukrainischen und russischen Militär ist in der Ukraine umgehend Luftalarm ausgelöst worden.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2027-01-02T11:49:13+01:00">11:49 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/vda-erwartet-2027-deutlich-mehr-neue-elektroautos-100.html" rel="noopener">Wirtschaft - VDA erwartet 2027 deutlich mehr neue Elektroautos</a></h3><p class="summary">Der Verband der Automobilindustrie rechnet damit, dass in diesem Jahr die Zahl der Zulassungen von Elektroautos deutlich steigen wird.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2027-01-02T11:49:13+01:00">11:49 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/verfassungsschutz-warnt-vor-cyberangriffen-in-ungekanntem-ausmass-100.html" rel="noopener">Digitales - Verfassungsschutz warnt vor Cyberangriffen &quot;in ungekanntem Ausmaß&quot;</a></h3><p class="summary">Das Bundesamt für Verfassungsschutz warnt einem Bericht zufolge vor größeren Cyberangriffen, die durch den Einsatz Künstlicher Intelligenz möglich werden.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2027-01-02T11:49:13+01:00">11:49 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.deutschlandfunk.de/digitale-brieftasche-d-you-startet-funktionen-noch-eingeschraenkt-100.html" rel="noopener">Mit Ausweisfunktion - Digitale Brieftasche &quot;d-you&quot; startet - Funktionen noch eingeschränkt</a></h3><p class="summary">Ab heute ist die digitale Brieftasche - eine Smartphone-App namens &quot;d-you&quot; - verfügbar. Verbraucher können darin ihren Personalausweis und ihren Führerschein hinterlegen. Noch sind die Funktionen eingeschränkt, im Laufe der Zeit sollen aber weitere Möglichkeiten hinzukommen.</p><div class="byline"><span class="source">Deutschlandfunk</span><time datetime="2027-01-02T11:49:13+01:00">11:49 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/news/2027-01/02/hertha-leiht-moerstedt-von-hoffenheim-aus" rel="noopener">2. Fußball-Bundesliga: Hertha leiht Hoffenheimer Moerstedt aus - Lum nach Duisburg</a></h3><p class="summary">None</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2027-01-02T11:48:51+01:00">11:48 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.faz.net/aktuell/politik/inland/afd-verbot-zwei-lager-und-ein-riss-in-der-cdu-201782043.html" rel="noopener">AfD-Verbot: Der Streit über ein AfD-Verbot bringt die CDU in Bedrängnis</a></h3><p class="summary">Die Diskussion um ein AfD-Verbot hat neue, unversöhnliche Lager geschaffen. Dieser Riss gefährdet nicht nur die Koalition, sondern auch die CDU.</p><div class="byline"><span class="source">FAZ</span><time datetime="2027-01-02T11:48:26+01:00">11:48 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.tagesschau.de/video/video-1709646.html" rel="noopener">Stefan Niemann, ehem. Leiter ARD-Studio Washington, mit Einschätzungen zu dem Iran-Konflikt</a></h3><p class="summary">Stefan Niemann, ehem. Leiter ARD-Studio Washington, mit Einschätzungen zu dem Iran-Konflikt</p><div class="byline"><span class="source">tagesschau</span><time datetime="2027-01-02T11:48:25+01:00">11:48 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html" rel="noopener">Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels</a></h3><p class="summary">Der Nahost-Krieg eskaliert erneut: In der Nacht haben die USA und Israel Iran angegriffen, das dortige Regime reagierte mit Gegenschlägen. US-Präsident Trump sagte, er sei nicht mehr an Verhandlungen interessiert.</p><div class="byline"><span class="source">tagesschau</span><time datetime="2027-01-02T11:48:12+01:00">11:48 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.spiegel.de/sport/laura-dahlmeier-zdf-dokumentation-ueber-den-bergunfall-mit-ihrer-mutter-a-ead99b1b-f1d7-4615-a994-222c2adebb0e#ref=rss" rel="noopener">Laura Dahlmeier: ZDF-Dokumentation mit ihrer Mutter Susi Dahlmeier über den Bergunfall</a></h3><p class="summary">»Ich sitze ehrfürchtig vor diesem Riesen«: Für eine ZDF-Dokumentation steigt Laura Dahlmeiers Mutter Susi auf den Laila Peak. Und kommt der Stelle, wo ihre Tochter tödlich verunglückte, beklemmend nah.</p><div class="byline"><span class="source">SPIEGEL</span><time datetime="2027-01-02T11:47:00+01:00">11:47 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/news/2027-01/02/schnee-und-glatteis-verursachen-unfaelle-in-hessen" rel="noopener">Winterwetter: Schnee und Glatteis verursachen Unfälle in Hessen</a></h3><p class="summary">None</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2027-01-02T11:46:00+01:00">11:46 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.faz.net/aktuell/feuilleton/debatten/das-unrecht-der-maechtigen-als-thema-der-rabbinischen-tradition-accg-201765347.html" rel="noopener">Rabbinische politische Ethik: Wenn die Gerechten schweigen</a></h3><p class="summary">Ein Tyrann herrscht niemals allein, lehrt die rabbinische Literatur. Gefahr droht der Demokratie, wenn sich die Zustimmung zu einer Person schrittweise in die Zustimmung zu ihren Befehlen verwandelt.</p><div class="byline"><span class="source">FAZ</span><time datetime="2027-01-02T11:42:05+01:00">11:42 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.faz.net/aktuell/besser-leben/essen/veggie-rezept-gemuesecreme-mit-topinambur-birne-und-pilzen-accg-201340586.html" rel="noopener">Rezept ohne Fleisch: So geht Gemüse mit Charakter</a></h3><p class="summary">Fleisch ist bei diesem Rezept nicht nötig – und fehlt auch nicht: Aus verschiedenem Gemüse und einer Birne entsteht dieses herrliche Gericht mit verschiedenen Texturen. Die Kolumne Katrin kocht.</p><div class="byline"><span class="source">FAZ</span><time datetime="2027-01-02T11:40:52+01:00">11:40 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.faz.net/aktuell/gesellschaft/smalltalk/ueber-crowdfunding-echt-fans-koennen-band-doku-kaufen-accg-201820905.html" rel="noopener">Über Crowdfunding: Echt-Fans können Band-Doku kaufen</a></h3><p class="summary">Mit Songs wie „Du trägst keine Liebe in dir“ feierte die Band Echt einst Erfolge. Eine 2023 veröffentlichte Doku ist nun nicht mehr in der ARD-Mediathek erhältlich – ein Crowdfunding soll sie den Fans zurückgeben.</p><div class="byline"><span class="source">FAZ</span><time datetime="2027-01-02T11:39:30+01:00">11:39 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.faz.net/video/usa-und-israel-greifen-ziele-in-iran-an-201820852.html" rel="noopener">Krieg mit Iran: USA und Israel greifen Ziele in Iran an</a></h3><p class="summary">Nach Monaten relativer Ruhe greifen die USA und Israel wieder massiv Ziele in Iran an. Das Schicksal des obersten Führers Moshtaba Khamenei ist ungewiss – und Teheran schlägt zurück.</p><div class="byline"><span class="source">FAZ</span><time datetime="2027-01-02T11:38:39+01:00">11:38 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.n-tv.de/panorama/Sturmtief-Eric-erreicht-Sueddeutschland-und-Tirol-ein-Toter-id31694911.html" rel="noopener">Nach Unwetter in Frankreich: Sturmtief &quot;Eric&quot; erreicht Süddeutschland und Tirol - ein Toter</a></h3><p class="summary">Im Süden Deutschlands und in Österreich wütet in der vergangenen Nacht ein heftiger Sturm. Die Auswirkungen bekommen vor allem Autofahrer und Bahnreisende zu spüren. Polizei und Feuerwehr werden zu Hunderten Einsätzen gerufen. In Tirol kann ein Mann nicht mehr gerettet werden.</p><div class="byline"><span class="source">n-tv</span><time datetime="2027-01-02T11:37:52+01:00">11:37 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/news/2027-01/02/ki-storch-bringt-landeslogo-strampler-fuer-neugeborene" rel="noopener">Geschenk für Neugeborene: KI-Storch bringt Landeslogo-Strampler für Neugeborene</a></h3><p class="summary">None</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2027-01-02T11:33:06+01:00">11:33 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.zeit.de/news/2027-01/02/holstein-kiel-holt-heidenheimer-luca-kerber" rel="noopener">2. Fußball-Bundesliga: Holstein Kiel holt Heidenheimer Luca Kerber</a></h3><p class="summary">None</p><div class="byline"><span class="source">ZEIT ONLINE</span><time datetime="2027-01-02T11:32:09+01:00">11:32 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.spiegel.de/ausland/iran-krieg-neue-us-angriffe-schlag-auf-ajatollah-khamenei-bruecken-und-flughaefen-zerstoert-a-4bb66704-85ac-4a66-bd6b-31d50d623df2#ref=rss" rel="noopener">Iran-Krieg: Neue US-Angriffe – Schlag auf Ajatollah Khamenei, Brücken und Flughäfen zerstört</a></h3><p class="summary">Der Irankrieg ist mit den US-Luftschlägen wieder aufgeflammt: Die Streitkräfte haben unter anderem den obersten Führer Khamenei ins Visier genommen. Iran reagiert mit Drohnen auf amerikanische Botschaften in der Region. Die Live-Analyse.</p><div class="byline"><span class="source">SPIEGEL</span><time datetime="2027-01-02T11:32:00+01:00">11:32 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.n-tv.de/politik/Autos-rollen-ueber-die-Krim-Zugbruecke-id31694906.html" rel="noopener">Aufnahmen zeigen große Schäden: Russland verlegt Verkehr: Autos rollen über Eisenbahnteil der Krim-Brücke</a></h3><p class="summary">Russland hat den direkten Autoverkehr aus der russischen Region Krasnodar auf die besetzte ukrainische Halbinsel Krim mittels einer Behelfslösung teilweise wiederhergestellt. Möglich wird dies durch die Nutzung der noch intakten Eisenbahn-Brücke.</p><div class="byline"><span class="source">n-tv</span><time datetime="2027-01-02T11:25:22+01:00">11:25 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.spiegel.de/kultur/musik/hamburg-zehn-jahre-elbphilharmonie-der-wohltuende-klang-des-staubs-a-232b6a24-9e16-4860-9f9e-0cf86c7001dc#ref=rss" rel="noopener">Hamburg: Zehn Jahre Elbphilharmonie - der wohltuende Klang des Staubs</a></h3><p class="summary">Die Hamburger Elbphilharmonie ist seit zehn Jahren das Wahrzeichen der Hansestadt. Drinnen überzeugt sie mit einem Klang, der im Lauf der Jahre sogar noch besser wurde. Dafür gibt es nun eine Erklärung.</p><div class="byline"><span class="source">SPIEGEL</span><time datetime="2027-01-02T11:17:00+01:00">11:17 Uhr</time></div></li></ol></section>
+<section id="wirtschaft"><h2>Wirtschaft &amp; Finanzen<span class="count">39 Meldungen</span></h2><ol class="stories"><li class="story"><h3><a href="https://www.handelsblatt.com/politik/international/nahost-konflikt-us-militaer-setzt-superbombe-moab-im-iran-ein/100136895.html" rel="noopener">+++ Nahost-Konflikt +++: US-Militär setzt „Superbombe“ MOAB im Iran ein</a></h3><p class="summary">Iran meldet Tote bei Angriffen auf Anlagen der Petrochemie +++ Kiesewetter warnt vor Anschlagsgefahr in Deutschland +++ China und Russland verurteilen Angriffe +++ Der Newsblog.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2027-01-02T11:59:00+01:00">11:59 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/unternehmen/dienstleister/berater-wirtschaftspruefer-buhlen-um-diese-topmandate-von-dax-konzernen/100273517.html" rel="noopener">Berater: Wirtschaftsprüfer buhlen um diese Topmandate von Dax-Konzernen</a></h3><p class="summary">Mehrere Dax-Konzerne wechseln im kommenden Jahr ihre Wirtschaftsprüfer, wie das exklusive Handelsblatt-Ranking zeigt. Die beiden lukrativsten Mandate dürften an zwei Gesellschaften gehen.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2027-01-02T11:57:46+01:00">11:57 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/politik/deutschland/flugannullierung-iran-krieg-lufthansa-setzt-fluege-in-krisenregion-aus/100281484.html" rel="noopener">Flugannullierung: Iran-Krieg: Lufthansa setzt Flüge in Krisenregion aus</a></h3><p class="summary">Der Iran-Krieg wirkt sich auf den Flugverkehr ab Frankfurt aus: Neben Lufthansa sagen auch andere Airlines Verbindungen in die Region ab.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2027-01-02T11:55:35+01:00">11:55 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.spiegel.de/wirtschaft/soziales/nebentaetigkeiten-von-bundesbediensteten-mehr-als-10-000-haben-zweitjobs-a-9b5e74e3-9e93-40d2-aa0a-b78b4b795184#ref=rss" rel="noopener">Nebentätigkeiten von Bundesbediensteten: Mehr als 10.000 haben Zweitjobs</a></h3><p class="summary">Zahlreiche Bedienstete von Bundesbehörden gehen neben ihrem Hauptjob noch einer weiteren Tätigkeit nach. Der Linkenpolitiker Dietmar Bartsch warnt vor Lobbyeinfluss und fordert »maximale Transparenz«.</p><div class="byline"><span class="source">SPIEGEL Wirtschaft</span><time datetime="2027-01-02T11:52:00+01:00">11:52 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/politik/ausland/iran-krieg-usa-und-israel-greifen-iran-an-vergeltungsangriffe-folgen/100281466.html" rel="noopener">Iran-Krieg: USA und Israel greifen Iran an – Vergeltungsangriffe folgen</a></h3><p class="summary">Nachdem der Krieg mit dem Iran einige Zeit geruht hat, eskaliert die Gewalt wieder. Die EU fordert beide Seiten zum Ende der Kampfhandlungen auf.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2027-01-02T11:50:00+01:00">11:50 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/politik/ausland/ki-chips-us-chipgesetz-gegen-china-tritt-in-kraft/100281490.html" rel="noopener">KI-Chips: US-Chipgesetz gegen China tritt in Kraft</a></h3><p class="summary">US-Präsident Donald Trump kritisierte das Gesetz, blockierte es aber nicht. Die chinesische Regierung droht mit Gegenmaßnahmen.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2027-01-02T11:37:21+01:00">11:37 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/politik/international/iran-krieg-neue-phase-im-iran-krieg-oberster-fuehrer-im-visier/100281425.html" rel="noopener">Iran-Krieg: Neue Phase im Iran-Krieg - Oberster Führer im Visier</a></h3><p class="summary">Nach Monaten relativer Ruhe greifen die USA und Israel wieder massiv Ziele im Iran an. Der oberste Führer Modschtaba Chamenei war auch Ziel - sein Zustand ist ungewiss.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2027-01-02T11:33:14+01:00">11:33 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/politik/international/santiago-abascal-der-vox-chef-moechte-spanien-abschotten.-wie-weit-kommt-er/100276707.html" rel="noopener">Migration: Vox-Chef Santiago Abascal will Spanien abschotten – Wie weit kann er damit kommen?</a></h3><p class="summary">Vox will keinen einzigen Migranten mehr ins Land lassen. Migration und Außenpolitik sind heikle Punkte in den Verhandlungen über eine neue Regierung. Es droht eine turbulente Legislatur.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2027-01-02T11:30:43+01:00">11:30 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/politik/international/handelsstreit-us-chipgesetz-gegen-china-tritt-in-kraft/100281489.html" rel="noopener">Handelsstreit: US-Chipgesetz gegen China tritt in Kraft – Peking droht mit Gegenmaßnahmen</a></h3><p class="summary">Die neuen Exportregeln der USA für KI-Chips können nach Worten von US-Präsident Trump das Verhältnis zu Peking zerrütten. Er unterschrieb das Gesetz nicht, blockierte es aber auch nicht.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2027-01-02T11:28:47+01:00">11:28 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/meinung/kommentare/kommentar-angriff-auf-iran-trump-will-sich-als-kriegspraesident-vollenden/100281471.html" rel="noopener">Kommentar: Trump will sich als Kriegspräsident vollenden – auf Kosten der Weltwirtschaft</a></h3><p class="summary">Der Präsident verschafft sich nach dem Machtwechsel im Kongress mit Kriegen Geltungsdrang. Den USA droht im Iran erneut ein Fiasko – und enorme wirtschaftliche Schäden.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2027-01-02T11:26:37+01:00">11:26 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/unternehmen/auto/autoindustrie-byd-waechst-trotz-auslandsbooms-kaum-noch/100281488.html" rel="noopener">Autoindustrie: BYD wächst trotz Auslandsbooms kaum noch</a></h3><p class="summary">Im europäischen Raum erfreut sich BYD an Bliebtheit. Auf dem chinesischen Heimatmarkt dagegen hat der Hersteller mit einer schwachen Nachfrage zu kämpfen.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2027-01-02T11:17:47+01:00">11:17 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/politik/international/iran-krieg-iran-krieg-bundesregierung-ruft-zu-verhandlungen-auf/100281434.html" rel="noopener">Iran-Krieg: Iran-Krieg: Bundesregierung ruft zu Verhandlungen auf</a></h3><p class="summary">Der Konflikt im Iran eskaliert erneut. Die Bundesregierung zeigt sich sehr besorgt.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2027-01-02T11:02:56+01:00">11:02 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1" rel="noopener">Attacks severely disrupt Gulf air travel</a></h3><p class="summary">Emirates and other carriers cancel dozens of flights at height of holiday season</p><div class="byline"><span class="source">Financial Times</span><time datetime="2027-01-02T10:54:57+01:00">10:54 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/meinung/kommentare/kommentar-aus-der-ki-blase-ist-laengst-die-luft-raus/100280790.html" rel="noopener">Kommentar: Aus der KI-Blase ist längst die Luft raus</a></h3><p class="summary">Die Entzauberung des Hypes rund um Künstliche Intelligenz ist eine gute Nachricht für die Börsen. Aber die Risiken sind noch immer mindestens so groß wie die Chancen.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2027-01-02T10:52:54+01:00">10:52 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/politik/international/naher-osten-israel-und-die-usa-starten-neue-angriffswelle-gegen-den-iran/100281432.html" rel="noopener">Naher Osten: Israel und die USA greifen den Iran massiv an – Oberster religiöser Führer im Visier</a></h3><p class="summary">Nach Explosionen in Teheran und Maschhad bestätigen Israel und die USA eine neue Angriffswelle auf den Iran. Die Demokraten wollen dem US-Präsidenten unterdessen Einhalt gebieten.</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2027-01-02T10:50:25+01:00">10:50 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/technologie/digitale-welt/digitalisierung-personalausweis-auf-dem-handy-was-die-d-you-app-bringt/100281480.html" rel="noopener">Digitalisierung: Personalausweis auf dem Handy – was die „d-you“-App bringt</a></h3><p class="summary">Ob Pakete abholen oder Verträge abschließen: Die „d-you“-App mit dem Personalausweis auf dem Smartphone verspricht neue Möglichkeiten. Anfangs sind diese aber noch begrenzt.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2027-01-02T10:48:04+01:00">10:48 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1" rel="noopener">US and Israel launch strikes against Iran to reignite Middle East conflict</a></h3><p class="summary">Tehran retaliates with strikes against Israel and Gulf countries after Supreme Leader Mojtaba Khamenei is targeted</p><div class="byline"><span class="source">Financial Times</span><time datetime="2027-01-02T10:38:19+01:00">10:38 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.handelsblatt.com/politik/international/iran-trumps-eskalation-im-iran-krieg-warum-gerade-jetzt/100281453.html" rel="noopener">Iran: Trumps Eskalation im Iran-Krieg: Warum gerade jetzt?</a></h3><p class="summary">Seit Monaten scheint ein diplomatischer Durchbruch zwischen Washington und Teheran in weiter Ferne - und die Angriffe auf Handelsschiffe nahmen zu. Warum folgt ausgerechnet jetzt die Offensive?</p><div class="byline"><span class="source">Handelsblatt</span><time datetime="2027-01-02T10:34:03+01:00">10:34 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/finanzen/boerse/geschlechterparitaet-frauenanteil-in-dax-vorstaenden-steigt-auf-rekordhoch/100281477.html" rel="noopener">Geschlechterparität: Frauenanteil in Dax-Vorständen steigt auf Rekordhoch</a></h3><p class="summary">Seit 2021 sind börsennotierte Unternehmen verpflichtet, mehr Frauen in die Chefetagen zu befördern. Bei Dax-Konzernen hat das den erhofften Effekt.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2027-01-02T10:17:49+01:00">10:17 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.spiegel.de/wirtschaft/unternehmen/gleichstellung-frauenanteil-in-dax-vorstaenden-erreicht-rekordhoch-a-417468b9-2804-461c-b506-34bfb8a4f301#ref=rss" rel="noopener">Gleichstellung: Frauenanteil in Dax-Vorständen erreicht Rekordhoch</a></h3><p class="summary">In den Vorständen der Dax-Konzerne gibt es so viele Frauen wie nie – Männer bleiben jedoch in der Überzahl. In der zweiten Börsenliga sinkt der Frauenanteil in der Chefetage sogar.</p><div class="byline"><span class="source">SPIEGEL Wirtschaft</span><time datetime="2027-01-02T09:48:00+01:00">09:48 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.manager-magazin.de/unternehmen/industrie/heraeus-skandal-wie-die-unternehmerfamilie-ihr-image-beschaedigte-a-334cc119-bed2-4a07-802e-75bffe285d13#ref=rss" rel="noopener">Heraeus-Skandal: Wie die Unternehmerfamilie ihr Image beschädigte</a></h3><p class="summary">In der Edelmetallhütte verschwand über Jahre Platin im Wert von Millionen Euro – an der Aufklärung zeigte der Familienkonzern lange wenig Interesse.</p><div class="byline"><span class="source">manager magazin</span><time datetime="2027-01-02T09:19:00+01:00">09:19 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/unternehmen/dienstleister/flugpreise-steigen-warum-airlines-trotz-teurer-tickets-bangen/100279259.html" rel="noopener">Fluglinien: „Wir nennen es den Big Squeeze“</a></h3><p class="summary">Nach vier Boomjahren kommen Europas Fluglinien unter Druck – durch teures Kerosin, eigene Fehler und weil sie weitere Preiserhöhungen kaum durchsetzen können.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2027-01-02T08:46:48+01:00">08:46 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1" rel="noopener">Trump gambles against battle-hardened Iran</a></h3><p class="summary">Regime has become more dogmatic and militaristic since the killing of the late supreme leader</p><div class="byline"><span class="source">Financial Times</span><time datetime="2027-01-02T07:19:12+01:00">07:19 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1" rel="noopener">Trump’s $12bn critical minerals scheme struggles to land import deals</a></h3><p class="summary">Project Vault has had limited impact on metals markets despite worry over strategic supplies</p><div class="byline"><span class="source">Financial Times</span><time datetime="2027-01-02T06:00:21+01:00">06:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1" rel="noopener">Penguin Random House owner targets AI earnings boost</a></h3><p class="summary">Bertelsmann’s outgoing CEO Thomas Rabe expects the technology to deliver huge cost savings</p><div class="byline"><span class="source">Financial Times</span><time datetime="2027-01-02T06:00:20+01:00">06:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.ft.com/content/c063dd3b-804a-4a0e-bfba-290677cf3e12?syn-25a6b1a6=1" rel="noopener">Western brands confront new reality in China</a></h3><p class="summary">Multinationals grapple with rising domestic competition, a sluggish economy and far more discerning customers</p><div class="byline"><span class="source">Financial Times</span><time datetime="2027-01-02T06:00:10+01:00">06:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0?syn-25a6b1a6=1" rel="noopener">Brussels set to shake up EU copyright laws for the age of AI</a></h3><p class="summary">The European Commission is planning a review of the bloc’s legislation to ensure publishers, musicians and other rights holders get a fair deal</p><div class="byline"><span class="source">Financial Times</span><time datetime="2027-01-02T06:00:10+01:00">06:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1" rel="noopener">Trump pins legacy on revival of Iran war</a></h3><p class="summary">President defies public opposition to conflict with sweeping new offensive days before Democrats take power on Capitol Hill</p><div class="byline"><span class="source">Financial Times</span><time datetime="2027-01-02T05:08:13+01:00">05:08 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e?syn-25a6b1a6=1" rel="noopener">Iran tests the Democrats’ power</a></h3><p class="summary">From Iran to impeachment: the looming disputes between the Democrats and the president</p><div class="byline"><span class="source">Financial Times</span><time datetime="2027-01-02T04:53:24+01:00">04:53 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1" rel="noopener">US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes</a></h3><p class="summary">Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components</p><div class="byline"><span class="source">Financial Times</span><time datetime="2027-01-01T22:57:45+01:00">22:57 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/unternehmen/industrie/humanoide-roboter-wie-nah-ist-der-echte-einsatz-im-alltag/100278964.html" rel="noopener">Roboter: Fabrikkollege und Haushaltshelfer – kommen jetzt die Humanoiden?</a></h3><p class="summary">Roboter kicken, skateboarden, laufen Marathon. Hersteller machen gerade so schnelle Fortschritte wie nie zuvor. Aber wann halten die elektrischen Kollegen Einzug in den Alltag?</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2027-01-01T17:38:00+01:00">17:38 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.spiegel.de/wirtschaft/unternehmen/bmw-und-mercedes-rueckruf-von-fast-800-000-autos-in-china-a-738c706c-3382-451f-923a-629d8b605c4d#ref=rss" rel="noopener">BMW und Mercedes: Rückruf von fast 800.000 Autos in China</a></h3><p class="summary">Ein potenziell undichter Stecker, ein rissanfälliger Schlauch: Wegen möglicher Sicherheitsmängel müssen die deutschen Premiumhersteller BMW und Mercedes in China Hunderttausende Fahrzeuge in die Werkstätten holen.</p><div class="byline"><span class="source">SPIEGEL Wirtschaft</span><time datetime="2027-01-01T15:25:00+01:00">15:25 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1" rel="noopener">Trump, Cuba and a recipe for global conflict</a></h3><p class="summary">Dividing the world into spheres of influence and ignoring international law will backfire on the US and the western alliance</p><div class="byline"><span class="source">Financial Times</span><time datetime="2027-01-01T15:19:19+01:00">15:19 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/unternehmen/dienstleister/hbo-max-kosten-2026-preise-der-basis-standard-und-premium-abos/100191474.html" rel="noopener">HBO-Max-Kosten 2027: Basis, Standard oder Premium: Die HBO-Max-Abos im Überblick</a></h3><p class="summary">Was kostet HBO Max 2027? Alle Tarife für Basis, Standard und Premium im Überblick – inklusive RTL+-Bundles, Account-Sharing-Regeln und Kündigung.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2027-01-01T14:55:00+01:00">14:55 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/technologie/digitale-welt/fitnesstracker-im-vergleich-9-modelle-fuer-sport-und-erholung/100277105.html" rel="noopener">Tech &amp; Tools: Neun Fitnesstracker, mit denen Sie 2027 durchstarten können</a></h3><p class="summary">Mehr Bewegung, bessere Gesundheit, ein ruhigerer Schlaf: Neun Fitnesstracker, die Ihnen den Start in ein fitteres neues Jahr ebnen.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2027-01-01T14:30:00+01:00">14:30 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.spiegel.de/wirtschaft/service/spritpreise-ende-des-tankrabatts-laesst-preise-ueber-nacht-steigen-a-fd59b10f-0ce4-44b5-bcd3-2ea014097bd8#ref=rss" rel="noopener">Benzin und Diesel: Ende des Tankrabatts lässt Preise über Nacht steigen</a></h3><p class="summary">Die Preise für Benzin und Diesel sind laut ADAC mit dem Jahreswechsel um etwa 17 Cent pro Liter gestiegen. Der Tankstellen-Interessenverband wirft den Mineralölkonzernen »Abzocke« vor.</p><div class="byline"><span class="source">SPIEGEL Wirtschaft</span><time datetime="2027-01-01T13:28:00+01:00">13:28 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.manager-magazin.de/unternehmen/industrie/china-immobilienkonzern-country-garden-stoppt-zahlungen-im-ausland-a-e51e4796-790a-424d-b838-0512f0a39ec4#ref=rss" rel="noopener">China: Immobilienkonzern Country Garden stoppt Zahlungen im Ausland</a></h3><p class="summary">Die Krise am chinesischen Immobilienmarkt bleibt virulent. An Silvester erklärte ein Gericht die wichtigste Immobilientochter des einstigen Branchenriesen Evergrande formell für bankrott. Ex- Konkurrent Country Garden setzt indes erneut Zahlungen auf seine Auslandsschulden aus.</p><div class="byline"><span class="source">manager magazin</span><time datetime="2027-01-01T13:16:00+01:00">13:16 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.manager-magazin.de/unternehmen/mobilitaet/byd-absatz-stagniert-expansion-nach-europa-a-42609e12-ae25-4706-b1cb-e26d2417d9cf#ref=rss" rel="noopener">BYD: Absatz stagniert – Exporte stabilisieren Geschäft</a></h3><p class="summary">Der chinesische Autobauer BYD hat nur aufgrund massiv wachsender Exporte seinen Absatz im abgelaufenen Jahr stabil halten können. Nun will er nach Europa expandieren.</p><div class="byline"><span class="source">manager magazin</span><time datetime="2027-01-01T12:58:00+01:00">12:58 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.wiwo.de/politik/deutschland/politik-2027-auf-diese-koepfe-und-personalien-kommt-es-an/100277734.html" rel="noopener">Politischer Ausblick auf 2027: Wer in der Politik bald wichtig wird</a></h3><p class="summary">Frischer Wind durch die erste Bundespräsidentin, ein neuer Generalinspekteur der Bundeswehr und mehr – achten Sie 2027 auf diese Köpfe.</p><div class="byline"><span class="source">WirtschaftsWoche</span><time datetime="2027-01-01T12:46:34+01:00">12:46 Uhr</time></div></li></ol></section>
+<section id="tech"><h2>Tech &amp; IT<span class="count">40 Meldungen</span></h2><ol class="stories"><li class="story"><h3><a href="https://www.golem.de/news/anthropic-claude-gibt-infos-jahrelang-an-sift-weiter-2701-216865.html" rel="noopener">Anthropic: Claude gibt Infos jahrelang an Sift weiter</a></h3><p class="summary">2,5 Jahre lang sind Chat-Titel aus Claude-Chats an den Betrugspräventionsanbieter Sift geflossen. Anthropic bestätigt die Übermittlung und lässt nachprüfen. (Anthropic, KI)</p><div class="byline"><span class="source">Golem</span><time datetime="2027-01-02T11:59:01+01:00">11:59 Uhr</time><span class="also">auch bei <a href="https://www.heise.de/news/Claude-Anthropic-schickte-Chattitel-jahrelang-an-Betrugsschutzdienst-Sift-11574149.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">heise online</a></span></div></li>
+<li class="story"><h3><a href="https://www.golem.de/news/server-mit-amd-epyc-9006-venice-asus-server-verteilt-192-pcie-leitungen-ueber-kupferkabel-2701-216869.html" rel="noopener">Server mit AMD Epyc 9006 Venice: Asus-Server verteilt 192 PCIe-Leitungen über Kupferkabel</a></h3><p class="summary">Statt klassischer PCIe-Steckplätze verwendet das Asus-K16-SP8-DD32-Mainboard MCIO- und MXIO-Anschlüsse. (Mainboard, Prozessor)</p><div class="byline"><span class="source">Golem</span><time datetime="2027-01-02T11:25:02+01:00">11:25 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/news/D-You-Wallet-der-Bundesregierung-offiziell-gestartet-11574342.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">D-You-Wallet der Bundesregierung offiziell gestartet</a></h3><p class="summary">Die umstrittene offizielle digitale Brieftasche der Bundesregierung ist seit dem Morgen in den iOS- und Android-App Stores verfügbar.</p><div class="byline"><span class="source">heise online</span><time datetime="2027-01-02T11:22:00+01:00">11:22 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.golem.de/news/kernel-patch-fuer-amd-zen-1-bis-zen-4-linux-beschleunigt-speicherfreigabe-auf-amd-cpus-2701-216867.html" rel="noopener">Kernel-Patch für AMD Zen 1 bis Zen 4: Linux beschleunigt Speicherfreigabe auf AMD-CPUs</a></h3><p class="summary">Nur 67 gelöschte Codezeilen bringen in einem Einzeltest bis zu acht Prozent mehr Leistung, doch nicht alle Ryzen-Nutzer profitieren. (Linux, Prozessor)</p><div class="byline"><span class="source">Golem</span><time datetime="2027-01-02T10:44:02+01:00">10:44 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.golem.de/news/google-gemini-diebstahl-von-ki-code-laesst-das-fbi-einschreiten-2701-216866.html" rel="noopener">Google Gemini: Diebstahl von KI-Code lässt das FBI einschreiten</a></h3><p class="summary">Google meldet einen schweren Cyberangriff, bei dem Code aus zwei Gemini-Modellen kopiert wurde. Nun ermittelt das FBI. (Gemini, Google)</p><div class="byline"><span class="source">Golem</span><time datetime="2027-01-02T10:16:02+01:00">10:16 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.golem.de/news/diy-projekt-mit-dem-esp32-eine-messstation-fuer-luftqualitaet-licht-und-laerm-selbst-bauen-2701-216844.html" rel="noopener">(g+) DIY-Projekt mit dem ESP32: Eine Messstation für Luftqualität, Licht und Lärm selbst bauen</a></h3><p class="summary">Fünf Sensoren für fünf bis 15 Euro und ein ESP32: Damit messen wir sieben Umweltgrößen und zeigen, worauf es bei der Erfassung der Daten ankommt. Eine Anleitung von Michael Bröde (DIY - Do it yourself, Server)</p><div class="byline"><span class="source">Golem</span><time datetime="2027-01-02T10:00:01+01:00">10:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/news/iX-Workshop-IT-Umgebungen-mit-Microsoft-Defender-XDR-vor-Angriffen-schuetzen-11550541.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">heise-Angebot: iX-Workshop: IT-Umgebungen mit Microsoft Defender XDR vor Angriffen schützen</a></h3><p class="summary">XDR ist ein unverzichtbarer Bestandteil moderner Sicherheitsstrategien ‒ Prävention, Erkennung und Abwehr von Cyberangriffen mit Microsoft Defender XDR.</p><div class="byline"><span class="source">heise online</span><time datetime="2027-01-02T10:00:00+01:00">10:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.golem.de/news/vorschau-spielejahr-mit-gta-6-geht-es-2027-so-richtig-los-2701-216774.html" rel="noopener">Vorschau Spielejahr: Mit GTA 6 geht es 2027 so richtig los</a></h3><p class="summary">Mit Metro 2039, Fable und Tomb Raider startet das Jahr 2027. Hinzu kommen GTA Online, neue Konsolen und die Rückkehr eines alten Hexers. Von Peter Steinlechner (GTA 6, Tomb Raider)</p><div class="byline"><span class="source">Golem</span><time datetime="2027-01-02T07:30:01+01:00">07:30 Uhr</time></div></li>
+<li class="story"><h3><a href="https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1" rel="noopener">Blood language: More sweat and tears than proper benchmarking</a></h3><p class="summary">Article URL: https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1 Comments URL: https://news.ycombinator.com/item?id=51156787 Points: 253 # Comments: 108</p><div class="byline"><span class="source">Hacker News</span><time datetime="2027-01-02T06:49:21+01:00">06:49 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/news/Ein-Jahr-Digital-Independence-Day-live-vom-40C3-c-t-uplink-11574185.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">Ein Jahr Digital Independence Day – live vom 40C3 | c’t uplink</a></h3><p class="summary">Seit einem Jahr helfen Freiwillige beim Umstieg auf unabhängige Software und Dienste. Im c’t uplink live vom 40C3 berichten sie von ihren Erfahrungen.</p><div class="byline"><span class="source">heise online</span><time datetime="2027-01-02T06:30:00+01:00">06:30 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/tests/Speed-Racer-im-4K-Heimkinotest-Wie-eine-neue-KI-den-Farbenrausch-aufbrezelte-11551437.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus" rel="noopener">heise+ | Speed Racer im 4K-Heimkinotest: Wie eine neue KI den Farbenrausch aufbrezelte</a></h3><p class="summary">Digital gedrehte Filme aus den 2000er-Jahren sind nur schwer zu restaurieren. Wie gut schlägt sich die KI SamurAI bei diesem trashigen Manga-Spektakel?</p><div class="byline"><span class="source">heise online</span><time datetime="2027-01-02T06:02:00+01:00">06:02 Uhr</time></div></li>
+<li class="story"><h3><a href="https://ghost.hack.build" rel="noopener">StarCraft Ghost Full Game Restored (Mostly)</a></h3><p class="summary">Article URL: https://ghost.hack.build Comments URL: https://news.ycombinator.com/item?id=51156201 Points: 185 # Comments: 60</p><div class="byline"><span class="source">Hacker News</span><time datetime="2027-01-02T05:13:42+01:00">05:13 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html" rel="noopener">Stewart Brand has died</a></h3><p class="summary">https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra..., https://archive.ph/U14RQ http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.ht... Comments URL: https://news.ycombinator.com/item?id=51155532 Points: 547 # Comments: 96</p><div class="byline"><span class="source">Hacker News</span><time datetime="2027-01-02T03:42:33+01:00">03:42 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.petervijeh.com/projects/iran-strike" rel="noopener">174 new Polymarket accounts bet 18.6x normal before the Iran strike</a></h3><p class="summary">Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 315 # Comments: 172</p><div class="byline"><span class="source">Hacker News</span><time datetime="2027-01-02T02:59:26+01:00">02:59 Uhr</time></div></li>
+<li class="story"><h3><a href="https://simonwillison.net/2027/Jan/1/2026-in-llms/" rel="noopener">2026 in LLMs: The year of tools in a loop</a></h3><p class="summary">Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 276 # Comments: 135</p><div class="byline"><span class="source">Hacker News</span><time datetime="2027-01-02T02:14:47+01:00">02:14 Uhr</time></div></li>
+<li class="story"><h3><a href="https://spacexsi.com/legal/terms-of-service" rel="noopener">Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work</a></h3><p class="summary">Article URL: https://spacexsi.com/legal/terms-of-service Comments URL: https://news.ycombinator.com/item?id=51152617 Points: 152 # Comments: 26</p><div class="byline"><span class="source">Hacker News</span><time datetime="2027-01-01T22:44:14+01:00">22:44 Uhr</time></div></li>
+<li class="story"><h3><a href="https://arxiv.org/abs/2612.49265" rel="noopener">Detecting speech without AI in just 18 KiB of C</a></h3><p class="summary">Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 240 # Comments: 44</p><div class="byline"><span class="source">Hacker News</span><time datetime="2027-01-01T21:54:03+01:00">21:54 Uhr</time></div></li>
+<li class="story"><h3><a href="https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/" rel="noopener">The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader</a></h3><p class="summary">Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 230 # Comments: 74</p><div class="byline"><span class="source">Hacker News</span><time datetime="2027-01-01T21:14:16+01:00">21:14 Uhr</time></div></li>
+<li class="story"><h3><a href="https://t3n.de/news/social-media-verbot-griechenland-fuehrt-als-erstes-land-der-eu-ein-mindestalter-fuer-instagram-und-co-ein-1780319/?utm_source=rss&amp;utm_medium=newsFeed&amp;utm_campaign=newsFeed" rel="noopener">Social-Media-Verbot: Griechenland führt als erstes Land der EU ein Mindestalter für Instagram und Co. ein</a></h3><p class="summary">Dass soziale Medien die psychische Gesundheit negativ beeinflussen können, wurde mehrfach bestätigt. Ein EU-Mitgliedsstaat ergreift jetzt erstmals konkrete Maßnahmen, um Kinder und Jugendliche zu schützen. weiterlesen auf t3n.de</p><div class="byline"><span class="source">t3n</span><time datetime="2027-01-01T20:44:27+01:00">20:44 Uhr</time></div></li>
+<li class="story"><h3><a href="https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/" rel="noopener">Exotic quantum vortexes can be modeled with soap bubbles</a></h3><p class="summary">Math describing a soap solution flowing past an obstacle matches quantum behavior.</p><div class="byline"><span class="source">Ars Technica</span><time datetime="2027-01-01T20:01:50+01:00">20:01 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/bestenlisten/testsieger/ueber-100-e-scooter-getestet-das-sind-die-besten-guenstigen-e-roller-bis-300-euro/wzwnpn9?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag#id-16-15-xiaomi-mi-scooter-pro-2" rel="noopener">Über 100 E-Scooter getestet: Das sind die besten günstigen E-Roller bis 300 €</a></h3><p class="summary">Ein guter E-Scooter muss nicht teuer sein. Wir haben über 100 Modelle getestet und zeigen die drei besten günstigen E-Roller bis 300 Euro mit Straßenzulassung.</p><div class="byline"><span class="source">heise online</span><time datetime="2027-01-01T20:00:00+01:00">20:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://news.ycombinator.com/item?id=51150413" rel="noopener">Tell HN: Travis CI shutting down by July 2027</a></h3><p class="summary">I&#x27;ve been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions. The competitive landscape has changed …</p><div class="byline"><span class="source">Hacker News</span><time datetime="2027-01-01T19:48:35+01:00">19:48 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/news/Stromerzeugung-2026-Solar-ueberholt-Kohle-knapp-11574223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">Wie Deutschland 2026 seinen Strom erzeugte</a></h3><p class="summary">Photovoltaikanlagen haben 2026 in Deutschland etwas mehr Strom erzeugt als Braun- und Steinkohlekraftwerke zusammen. Teures Gas trieb den Strompreis nach oben.</p><div class="byline"><span class="source">heise online</span><time datetime="2027-01-01T18:18:00+01:00">18:18 Uhr</time></div></li>
+<li class="story"><h3><a href="https://t3n.de/news/solarstrom-ueberholt-kohle-stromnetz-2026-1780314/?utm_source=rss&amp;utm_medium=newsFeed&amp;utm_campaign=newsFeed" rel="noopener">Solarstrom überholt in Deutschland erstmals Kohle – doch im Stromnetz liegt Kohle weiter vorn</a></h3><p class="summary">Lädt Solarstrom vom Hausdach ein Elektroauto, zeigt die App der Anlage mehr Strom an als der Zähler für das öffentliche Netz. Bundesweit summiert führt dieser Unterschied in der Strombilanz für das Jahr 2026 zu zwei gegensätzlichen Ranglisten. weiterlesen auf t3n.de</p><div class="byline"><span class="source">t3n</span><time datetime="2027-01-01T18:10:43+01:00">18:10 Uhr</time></div></li>
+<li class="story"><h3><a href="https://microsoft.github.io/TRELLIS.3/" rel="noopener">TRELLIS.3</a></h3><p class="summary">Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 805 # Comments: 253</p><div class="byline"><span class="source">Hacker News</span><time datetime="2027-01-01T18:06:58+01:00">18:06 Uhr</time></div></li>
+<li class="story"><h3><a href="https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/" rel="noopener">Bacterial debris can reset cells&#x27; internal clocks</a></h3><p class="summary">Different cells respond differently, and we don&#x27;t know what mediates the effect.</p><div class="byline"><span class="source">Ars Technica</span><time datetime="2027-01-01T18:01:02+01:00">18:01 Uhr</time></div></li>
+<li class="story"><h3><a href="https://t3n.de/news/anthropic-claude-chattitel-weitergabe-sift-1780306/?utm_source=rss&amp;utm_medium=newsFeed&amp;utm_campaign=newsFeed" rel="noopener">Anthropic gab Claude-Chattitel weiter – was sie über private Gespräche verraten</a></h3><p class="summary">Im App-Zwischenspeicher auf seinem Mac fand David Bellamy ein Bild, das gerade einmal einen Pixel groß war. Die Internetadresse dieses Bildes verriet, worüber sich Bellamy zuvor mit dem KI-Chatbot Claude unterhalten hatte. weiterlesen auf t3n.de</p><div class="byline"><span class="source">t3n</span><time datetime="2027-01-01T17:39:52+01:00">17:39 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking" rel="noopener">Newer Claude seems more willing to implement user tracking</a></h3><p class="summary">Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 310 # Comments: 111</p><div class="byline"><span class="source">Hacker News</span><time datetime="2027-01-01T17:38:30+01:00">17:38 Uhr</time></div></li>
+<li class="story"><h3><a href="https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/" rel="noopener">Meet the NSA&#x27;s top secret hidden figures: the Queens of Code</a></h3><p class="summary">Eileen Buckholtz&#x27;s new book tells the stories of NSA&#x27;s computing women from the &#x27;60s, &#x27;70s, and &#x27;80s</p><div class="byline"><span class="source">Ars Technica</span><time datetime="2027-01-01T17:21:15+01:00">17:21 Uhr</time></div></li>
+<li class="story"><h3><a href="https://t3n.de/news/mit-der-ki-in-den-tag-starten-1772873/?utm_source=rss&amp;utm_medium=newsFeed&amp;utm_campaign=newsFeed" rel="noopener">Mit der KI in den Tag starten: Wie ein Autor sich einen persönlichen Assistenten gebaut hat</a></h3><p class="summary">Dass nur der Chef einen persönlichen Assistenten hat, gilt heute nicht mehr: Unser Autor hat ausprobiert, ob er sich mit KI einen Sparringspartner und Coach bauweiterlesen auf t3n.de</p><div class="byline"><span class="source">t3n</span><time datetime="2027-01-01T17:00:00+01:00">17:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/" rel="noopener">What if the bottleneck is software demand, not supply?</a></h3><p class="summary">Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 616 # Comments: 534</p><div class="byline"><span class="source">Hacker News</span><time datetime="2027-01-01T16:43:02+01:00">16:43 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/news/Cyberangriff-auf-franzoesische-Auweisbehoerde-11574219.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">Cyberangriff auf französische Ausweisbehörde</a></h3><p class="summary">Frankreichs Behörde für Ausweise und Führerscheine hat ihre Onlinedienste abgeschaltet. Ein Angreifer bietet angeblich 45 GByte erbeutete Daten an.</p><div class="byline"><span class="source">heise online</span><time datetime="2027-01-01T16:16:00+01:00">16:16 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/news/Mutmasslicher-Cyberangriff-Landtage-in-Deutschland-betroffen-11574201.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">Mutmaßlicher Cyberangriff: Landtage in Deutschland betroffen</a></h3><p class="summary">Mehrere Landtage sind möglicherweise indirekt von einem Hackerangriff betroffen. Brandenburg nahm einen Teil seiner Internetangebote vorsorglich vom Netz.</p><div class="byline"><span class="source">heise online</span><time datetime="2027-01-01T15:46:00+01:00">15:46 Uhr</time></div></li>
+<li class="story"><h3><a href="https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/" rel="noopener">Disney rings in the new year with full trailer for Ahsoka S2</a></h3><p class="summary">&quot;I had a vision. I saw gods, wars, and the dark side.&quot;</p><div class="byline"><span class="source">Ars Technica</span><time datetime="2027-01-01T15:11:07+01:00">15:11 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.heise.de/news/Tesla-zeigt-Optimus-3-Bis-Fussballbundesliga-Niveau-ist-s-noch-ein-Stueck-11574159.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag" rel="noopener">Tesla zeigt Optimus 3: Bis Fußballbundesliga-Niveau ist&#x27;s noch ein Stück</a></h3><p class="summary">Tesla hat Videos veröffentlicht, in denen Modelle des humanoiden Roboters Optimus Gen 3 Fußball spielen. Die Bewegungen wirken recht geschmeidig.</p><div class="byline"><span class="source">heise online</span><time datetime="2027-01-01T14:17:00+01:00">14:17 Uhr</time></div></li>
+<li class="story"><h3><a href="https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/" rel="noopener">Strange prehistoric squid was the chunkiest of its kind</a></h3><p class="summary">A &quot;relict branch&quot; of the squid family tree bulked up in a new environment.</p><div class="byline"><span class="source">Ars Technica</span><time datetime="2027-01-01T14:00:00+01:00">14:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://t3n.de/news/gesunde-grenzen-setzen-was-sich-aeltere-im-job-von-der-gen-z-abschauen-koennen-1780300/?utm_source=rss&amp;utm_medium=newsFeed&amp;utm_campaign=newsFeed" rel="noopener">Gesunde Grenzen setzen: Was sich Ältere im Job von der Gen Z abschauen können</a></h3><p class="summary">Faul, unambitioniert und verwöhnt: Über die Gen Z kursieren viele Klischees. Dabei gibt es laut Expertin einige Angewohnheiten, von denen auch Mitarbeiter:innen mit mehr Berufserfahrung profitieren könnten. weiterlesen auf t3n.de</p><div class="byline"><span class="source">t3n</span><time datetime="2027-01-01T13:49:31+01:00">13:49 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.golem.de/news/mobilitaet-bahn-will-mit-ki-das-durchsagechaos-an-bahnhoefen-beenden-2701-216862.html" rel="noopener">Mobilität: Bahn will mit KI das Durchsagechaos an Bahnhöfen beenden</a></h3><p class="summary">Bei Störungen prasseln oft zahlreiche Ansagen auf Bahnreisende ein. Bahn-Chefin Palla will das mit individuellen Informationen per KI ändern. (Deutsche Bahn, KI)</p><div class="byline"><span class="source">Golem</span><time datetime="2027-01-01T13:37:02+01:00">13:37 Uhr</time></div></li>
+<li class="story"><h3><a href="https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/" rel="noopener">Physical AI’s big year came with warning signs of a possible slowdown</a></h3><p class="summary">Physical AI trends to watch are remaking work, war, and robotics supply chains.</p><div class="byline"><span class="source">Ars Technica</span><time datetime="2027-01-01T13:00:59+01:00">13:00 Uhr</time></div></li>
+<li class="story"><h3><a href="https://www.golem.de/news/netz-ausgerechnet-4chan-verbietet-pornos-mit-realen-menschen-2701-216863.html" rel="noopener">Netz: Ausgerechnet 4chan verbietet Pornos mit realen Menschen</a></h3><p class="summary">Ein neues Gesetz in Kalifornien dürfte das für seine ungefilterte Internetkultur bekannte Imageboard 4chan zum Umdenken gezwungen haben. (Jugendschutz, Zensur)</p><div class="byline"><span class="source">Golem</span><time datetime="2027-01-01T12:58:01+01:00">12:58 Uhr</time></div></li></ol></section>
+<footer class="page"><h2>Quellen-Status</h2><ul class="status"><li>dpa (1)</li><li>Reuters (DE) (1)</li><li>Reuters (EN) (20)</li><li>AFP (1)</li><li>tagesschau (58)</li><li>SPIEGEL (17)</li><li>ZEIT ONLINE (15)</li><li>n-tv (49)</li><li>Süddeutsche (15)</li><li>FAZ (160)</li><li>Deutschlandfunk (23)</li><li>Handelsblatt (50)</li><li>SPIEGEL Wirtschaft (20)</li><li>manager magazin (24)</li><li>WirtschaftsWoche (20)</li><li>Financial Times (11)</li><li>heise online (150)</li><li>Golem (40)</li><li>t3n (20)</li><li>Hacker News (19)</li><li>Ars Technica (20)</li></ul><p>Automatisch erzeugt am 02.01.2027 um 12:03 Uhr (CET). Alle Rechte an den verlinkten Inhalten liegen bei den jeweiligen Anbietern. <a href="archiv/index.html">Archiv</a></p></footer>
+</main></body></html>
